@@ -29,6 +29,7 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <KSharedConfig>
+#include <kconfig_version.h>
 
 #include <QGpgME/KeyListJob>
 
@@ -526,7 +527,11 @@ KeySelectionDialog::~KeySelectionDialog()
     KConfigGroup dialogConfig(KSharedConfig::openStateConfig(), QStringLiteral("Key Selection Dialog"));
     dialogConfig.writeEntry("Dialog size", size());
     dialogConfig.writeEntry("header", mKeyListView->header()->saveState());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    dialogConfig.syncNow();
+#else
     dialogConfig.sync();
+#endif
 }
 
 void KeySelectionDialog::setText(const QString &text)

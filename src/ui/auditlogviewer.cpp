@@ -19,6 +19,7 @@
 #include <KMessageBox>
 #include <KSharedConfig>
 #include <KStandardGuiItem>
+#include <kconfig_version.h>
 
 #include <QTextEdit>
 
@@ -183,7 +184,11 @@ void AuditLogViewer::writeConfig()
 {
     KConfigGroup group(KSharedConfig::openConfig(), QStringLiteral("AuditLogViewer"));
     group.writeEntry("Size", size());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 #include "moc_auditlogviewer.cpp"

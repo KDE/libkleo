@@ -20,6 +20,7 @@
 #include <KLocalizedString>
 #include <KSharedConfig>
 #include <KShell>
+#include <kconfig_version.h>
 
 #include <QByteArray>
 #include <QCoreApplication>
@@ -432,5 +433,9 @@ void ChecksumDefinition::setDefaultChecksumDefinition(const std::shared_ptr<Chec
     }
     KConfigGroup group(KSharedConfig::openConfig(), QStringLiteral("ChecksumOperations"));
     group.writeEntry(CHECKSUM_DEFINITION_ID_ENTRY, checksumDefinition->id());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }

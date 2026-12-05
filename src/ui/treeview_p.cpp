@@ -14,6 +14,7 @@
 #include <KLocalizedString>
 #include <KSharedConfig>
 #include <KStandardActions>
+#include <kconfig_version.h>
 
 #include <QClipboard>
 #include <QContextMenuEvent>
@@ -191,7 +192,11 @@ void TreeViewPrivate::saveColumnLayout(const QString &stateGroupName)
     } else {
         config.writeEntry("SortColumn", -1);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 bool TreeViewPrivate::restoreColumnLayout(const QString &stateGroupName)

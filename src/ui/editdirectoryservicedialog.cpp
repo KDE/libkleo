@@ -22,6 +22,7 @@
 #include <KPasswordLineEdit>
 #include <KSharedConfig>
 #include <KStandardGuiItem>
+#include <kconfig_version.h>
 
 #include <QButtonGroup>
 #include <QCheckBox>
@@ -388,7 +389,11 @@ private:
     {
         KConfigGroup configGroup{KSharedConfig::openStateConfig(), QLatin1StringView("EditDirectoryServiceDialog")};
         configGroup.writeEntry("Size", q->size());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        configGroup.syncNow();
+#else
         configGroup.sync();
+#endif
     }
 
     void restoreLayout()
