@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-10-20 14:10+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -19,52 +19,52 @@ msgstr ""
 "X-Generator: Lokalize 26.08.2\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: kleo/checksumdefinition.cpp:84
+#: kleo/checksumdefinition.cpp:85
 #, kde-format
 msgid "Error in checksum definition %1: %2"
 msgstr "Fout in controlesomdefinitie %1: %2"
 
-#: kleo/checksumdefinition.cpp:144
+#: kleo/checksumdefinition.cpp:145
 #, kde-format
 msgid "Cannot use both %f and | in '%1'"
 msgstr "%f en | in '%1' kunnen niet beiden worden gebruikt"
 
-#: kleo/checksumdefinition.cpp:156
+#: kleo/checksumdefinition.cpp:157
 #, kde-format
 msgid "Quoting error in '%1' entry"
 msgstr "In de invoer '%1' zit een fout in de aanhalingstekens"
 
-#: kleo/checksumdefinition.cpp:159
+#: kleo/checksumdefinition.cpp:160
 #, kde-format
 msgid "'%1' too complex (would need shell)"
 msgstr "'%1' is te complex (zou een shell nodig hebben)"
 
-#: kleo/checksumdefinition.cpp:163
+#: kleo/checksumdefinition.cpp:164
 #, kde-format
 msgid "'%1' entry is empty/missing"
 msgstr "Invoer '%1' is leeg/ontbreekt"
 
-#: kleo/checksumdefinition.cpp:172
+#: kleo/checksumdefinition.cpp:173
 #, kde-format
 msgid "'%1' empty or not found"
 msgstr "'%1' is leeg of niet gevonden"
 
-#: kleo/checksumdefinition.cpp:211
+#: kleo/checksumdefinition.cpp:212
 #, kde-format
 msgid "'id' entry is empty/missing"
 msgstr "'id' item is leeg/ontbreekt"
 
-#: kleo/checksumdefinition.cpp:214
+#: kleo/checksumdefinition.cpp:215
 #, kde-format
 msgid "'output-file' entry is empty/missing"
 msgstr "'output-file' item is leeg/ontbreekt"
 
-#: kleo/checksumdefinition.cpp:217
+#: kleo/checksumdefinition.cpp:218
 #, kde-format
 msgid "'file-patterns' entry is empty/missing"
 msgstr "'file-patterns' item is leeg/ontbreekt"
 
-#: kleo/checksumdefinition.cpp:400
+#: kleo/checksumdefinition.cpp:401
 #, kde-format
 msgid "Caught unknown exception in group %1"
 msgstr "Onbekende uitzondering gevangen in groep %1"
@@ -1117,7 +1117,7 @@ msgstr "niet van toepassing"
 #: models/useridlistmodel.cpp:86 models/useridlistmodel.cpp:87
 #: models/useridlistmodel.cpp:88 models/useridlistmodel.cpp:89
 #: models/useridlistmodel.cpp:90 models/useridlistmodel.cpp:91
-#: ui/keyselectiondialog.cpp:191 utils/formatting.cpp:461
+#: ui/keyselectiondialog.cpp:192 utils/formatting.cpp:461
 #: utils/formatting.cpp:471
 #, kde-format
 msgid "User ID"
@@ -1153,36 +1153,36 @@ msgstr "Tags"
 msgid "Trust Signature For"
 msgstr "Ondertekening vertrouwen voor"
 
-#: ui/auditlogviewer.cpp:44
+#: ui/auditlogviewer.cpp:45
 #, kde-format
 msgctxt "@title:window"
 msgid "View GnuPG Audit Log"
 msgstr "GnuPG Audit-log tonen"
 
-#: ui/auditlogviewer.cpp:47
+#: ui/auditlogviewer.cpp:48
 #, kde-format
 msgctxt "@action:button"
 msgid "&Copy to Clipboard"
 msgstr "Naar klembord &kopieren"
 
-#: ui/auditlogviewer.cpp:52
+#: ui/auditlogviewer.cpp:53
 #, kde-format
 msgctxt "@action:button"
 msgid "&Save to Disk..."
 msgstr "Naar schijf op&slaan..."
 
-#: ui/auditlogviewer.cpp:94
+#: ui/auditlogviewer.cpp:95
 #, kde-format
 msgid "Your system does not have support for GnuPG Audit Logs"
 msgstr "Uw bestandssysteem biedt geen ondersteuning voor GnuPG Audit-logs"
 
-#: ui/auditlogviewer.cpp:94
+#: ui/auditlogviewer.cpp:95
 #, kde-format
 msgctxt "@title:window"
 msgid "System Error"
 msgstr "Systeemfout"
 
-#: ui/auditlogviewer.cpp:99
+#: ui/auditlogviewer.cpp:100
 #, kde-format
 msgid ""
 "An error occurred while trying to retrieve the GnuPG Audit Log:\n"
@@ -1191,44 +1191,44 @@ msgstr ""
 "Ertrad een fout op bij de poging om de GnuPG-auditLog op te halen:\n"
 "%1"
 
-#: ui/auditlogviewer.cpp:100
+#: ui/auditlogviewer.cpp:101
 #, kde-format
 msgid "GnuPG Audit Log Error"
 msgstr "Fout in GnuPG-auditlog"
 
-#: ui/auditlogviewer.cpp:104
+#: ui/auditlogviewer.cpp:105
 #, kde-format
 msgid "No GnuPG Audit Log available for this operation."
 msgstr "Geen GnuPG Audit-log beschikbaar voor deze operatie."
 
-#: ui/auditlogviewer.cpp:104
+#: ui/auditlogviewer.cpp:105
 #, kde-format
 msgctxt "@title:window"
 msgid "No GnuPG Audit Log"
 msgstr "Geen GnuPG Audit-log"
 
-#: ui/auditlogviewer.cpp:110
+#: ui/auditlogviewer.cpp:111
 #, kde-format
 msgctxt "@title:window"
 msgid "GnuPG Audit Log Viewer"
 msgstr "GnuPG Audit-logviewer"
 
-#: ui/auditlogviewer.cpp:126
+#: ui/auditlogviewer.cpp:127
 #, kde-format
 msgid "Choose File to Save GnuPG Audit Log to"
 msgstr "Kies het bestand om de GnuPG Audit-log in op te slaan"
 
-#: ui/auditlogviewer.cpp:129
+#: ui/auditlogviewer.cpp:130
 #, kde-format
 msgid "HTML files (*.html)"
 msgstr "HTML-bestanden (*.html)"
 
-#: ui/auditlogviewer.cpp:153
+#: ui/auditlogviewer.cpp:154
 #, kde-format
 msgid "Could not save to file \"%1\": %2"
 msgstr "Kon niet opslaan naar bestand \"%1\": %2"
 
-#: ui/auditlogviewer.cpp:154
+#: ui/auditlogviewer.cpp:155
 #, kde-format
 msgctxt "@title:window"
 msgid "File Save Error"
@@ -1522,12 +1522,12 @@ msgstr "Naar onderaan verplaatsen"
 msgid "current attribute order"
 msgstr "huidige attribuutvolgorde"
 
-#: ui/editdirectoryservicedialog.cpp:100
+#: ui/editdirectoryservicedialog.cpp:101
 #, kde-format
 msgid "Host:"
 msgstr "Host:"
 
-#: ui/editdirectoryservicedialog.cpp:101
+#: ui/editdirectoryservicedialog.cpp:102
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1536,19 +1536,19 @@ msgstr ""
 "Voer de naam of het IP-adres in van de server waarop de directory service "
 "wordt aangeboden."
 
-#: ui/editdirectoryservicedialog.cpp:110
+#: ui/editdirectoryservicedialog.cpp:111
 #, kde-format
 msgctxt "@info:label"
 msgid "Error: Enter a hostname in the correct format, like ldap.example.com."
 msgstr ""
 "Fout: voer een hostnaam in in het juiste formaat, zoals ldap.example.com."
 
-#: ui/editdirectoryservicedialog.cpp:114
+#: ui/editdirectoryservicedialog.cpp:115
 #, kde-format
 msgid "Port:"
 msgstr "Poort:"
 
-#: ui/editdirectoryservicedialog.cpp:117
+#: ui/editdirectoryservicedialog.cpp:118
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1558,38 +1558,38 @@ msgstr ""
 "<b>(Optioneel, de standaard is in de meeste gevallen prima)</b> Kies het "
 "poortnummer waarop de directory service luistert."
 
-#: ui/editdirectoryservicedialog.cpp:120
+#: ui/editdirectoryservicedialog.cpp:121
 #, kde-format
 msgid "Use default"
 msgstr "Gebruik standaard"
 
-#: ui/editdirectoryservicedialog.cpp:126
+#: ui/editdirectoryservicedialog.cpp:127
 #, kde-format
 msgid "Authentication"
 msgstr "Authenticatie"
 
-#: ui/editdirectoryservicedialog.cpp:130
+#: ui/editdirectoryservicedialog.cpp:131
 #, kde-format
 msgid "Anonymous"
 msgstr "Anoniem"
 
-#: ui/editdirectoryservicedialog.cpp:131
+#: ui/editdirectoryservicedialog.cpp:132
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Use an anonymous LDAP server that does not require authentication."
 msgstr "Gebruik een anonieme LDAP-server die geen authenticatie vereist."
 
-#: ui/editdirectoryservicedialog.cpp:137
+#: ui/editdirectoryservicedialog.cpp:138
 #, kde-format
 msgid "Authenticate via Active Directory"
 msgstr "Authenticeren via Active Directory"
 
-#: ui/editdirectoryservicedialog.cpp:139
+#: ui/editdirectoryservicedialog.cpp:140
 #, kde-format
 msgid "Authenticate via Active Directory (requires GnuPG 2.2.28 or later)"
 msgstr "Authenticeer via Active Directory (vereist GnuPG 2.2.28 of later)"
 
-#: ui/editdirectoryservicedialog.cpp:142
+#: ui/editdirectoryservicedialog.cpp:143
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1599,23 +1599,23 @@ msgstr ""
 "Op Windows, authenticeer op de LDAP-server met gebruik van de Active "
 "Directory met de huidige gebruiker."
 
-#: ui/editdirectoryservicedialog.cpp:147
+#: ui/editdirectoryservicedialog.cpp:148
 #, kde-format
 msgid "Authenticate with user and password"
 msgstr "Authenticeer met gebruikersnaam en wachtwoord"
 
-#: ui/editdirectoryservicedialog.cpp:148
+#: ui/editdirectoryservicedialog.cpp:149
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Authenticate to the LDAP server with your LDAP credentials."
 msgstr "Authenticeer naar de LDAP-server met uw LDAP-credentials."
 
-#: ui/editdirectoryservicedialog.cpp:158
+#: ui/editdirectoryservicedialog.cpp:159
 #, kde-format
 msgid "User:"
 msgstr "Gebruiker:"
 
-#: ui/editdirectoryservicedialog.cpp:159
+#: ui/editdirectoryservicedialog.cpp:160
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1624,12 +1624,12 @@ msgstr ""
 "Voer uw LDAP gebruikersnaam resp. bind-DN in voor authenticeren naar de LDAP-"
 "server."
 
-#: ui/editdirectoryservicedialog.cpp:163
+#: ui/editdirectoryservicedialog.cpp:164
 #, kde-format
 msgid "Password:"
 msgstr "Wachtwoord:"
 
-#: ui/editdirectoryservicedialog.cpp:165
+#: ui/editdirectoryservicedialog.cpp:166
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1641,22 +1641,22 @@ msgstr ""
 "wachtwoord zal zichtbaar opgeslagen worden in een configuratiebestand in uw "
 "persoonlijke map.</warning>"
 
-#: ui/editdirectoryservicedialog.cpp:175
+#: ui/editdirectoryservicedialog.cpp:176
 #, kde-format
 msgid "Connection Security"
 msgstr "Beveiliging van verbinding"
 
-#: ui/editdirectoryservicedialog.cpp:177
+#: ui/editdirectoryservicedialog.cpp:178
 #, kde-format
 msgid "Connection Security (requires GnuPG 2.2.28 or later)"
 msgstr "Beveiliging van verbinding  (vereist GnuPG 2.2.28 of later)"
 
-#: ui/editdirectoryservicedialog.cpp:182
+#: ui/editdirectoryservicedialog.cpp:183
 #, kde-format
 msgid "Use default connection (probably not TLS secured)"
 msgstr "Standaard verbinding gebruiken (waarschijnlijk niet TLS beveiligd)"
 
-#: ui/editdirectoryservicedialog.cpp:184
+#: ui/editdirectoryservicedialog.cpp:185
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1667,12 +1667,12 @@ msgstr ""
 "en eerder gebruiken een gewone, niet met TLS beveiligde verbinding. <b>(Niet "
 "aanbevolen)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:192
+#: ui/editdirectoryservicedialog.cpp:193
 #, kde-format
 msgid "Do not use a TLS secured connection"
 msgstr "Geen TLS-beveiligde verbinding gebruiken"
 
-#: ui/editdirectoryservicedialog.cpp:194
+#: ui/editdirectoryservicedialog.cpp:195
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1682,12 +1682,12 @@ msgstr ""
 "Een gewone, niet met TLS beveiligde verbinding, gebruiken om met de LDAP-"
 "server te verbinden. <b>(Niet aanbevolen)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:200
+#: ui/editdirectoryservicedialog.cpp:201
 #, kde-format
 msgid "Use TLS secured connection"
 msgstr "Met TLS beveiligde verbinding gebruiken"
 
-#: ui/editdirectoryservicedialog.cpp:202
+#: ui/editdirectoryservicedialog.cpp:203
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1697,12 +1697,12 @@ msgstr ""
 "Een standaard, met TLS beveiligde verbinding, gebruiken (geïnitieerd met "
 "STARTTLS) om met de LDAP-server te verbinden. <b>(Aanbevolen)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:209
+#: ui/editdirectoryservicedialog.cpp:210
 #, kde-format
 msgid "Tunnel LDAP through a TLS connection"
 msgstr "LDAP tunnelen door een TLS verbinding"
 
-#: ui/editdirectoryservicedialog.cpp:211
+#: ui/editdirectoryservicedialog.cpp:212
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1712,17 +1712,17 @@ msgstr ""
 "Een met TLS beveiligde verbinding gebruiken, waardoor de verbinding naar de "
 "LDAP-server is getunneld. <b>(Niet aanbevolen)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:220
+#: ui/editdirectoryservicedialog.cpp:221
 #, kde-format
 msgid "Advanced Settings"
 msgstr "Geavanceerde instellingen"
 
-#: ui/editdirectoryservicedialog.cpp:225
+#: ui/editdirectoryservicedialog.cpp:226
 #, kde-format
 msgid "Base DN:"
 msgstr "Basis-DN:"
 
-#: ui/editdirectoryservicedialog.cpp:227
+#: ui/editdirectoryservicedialog.cpp:228
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1733,12 +1733,12 @@ msgstr ""
 "voor deze LDAP-server om het zoeken te beperken tot alleen de subtak van de "
 "directory."
 
-#: ui/editdirectoryservicedialog.cpp:233
+#: ui/editdirectoryservicedialog.cpp:234
 #, kde-format
 msgid "Additional flags:"
 msgstr "Additionele vlaggen:"
 
-#: ui/editdirectoryservicedialog.cpp:235
+#: ui/editdirectoryservicedialog.cpp:236
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1751,7 +1751,7 @@ msgstr ""
 "bijvoorbeeld <code>ldaps</code> om een met TLS beveiligde verbinding aan te "
 "vragen."
 
-#: ui/editdirectoryservicedialog.cpp:408
+#: ui/editdirectoryservicedialog.cpp:413
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Directory Service"
@@ -1878,12 +1878,12 @@ msgctxt "@action:button"
 msgid "Change..."
 msgstr "Wijzigen..."
 
-#: ui/keyrequester.cpp:221 ui/keyselectiondialog.cpp:217
+#: ui/keyrequester.cpp:221 ui/keyselectiondialog.cpp:218
 #, kde-kuit-format
 msgid "<placeholder>unknown</placeholder>"
 msgstr "<placeholder>onbekend</placeholder>"
 
-#: ui/keyrequester.cpp:244 ui/keyselectiondialog.cpp:674
+#: ui/keyrequester.cpp:244 ui/keyselectiondialog.cpp:679
 #, kde-format
 msgid ""
 "<qt><p>An error occurred while fetching the keys from the backend:</p><p><b>"
@@ -1893,7 +1893,7 @@ msgstr ""
 "het backend:</p><p><b>%1</b></p></qt>"
 
 #: ui/keyrequester.cpp:249 ui/keyrequester.cpp:282 ui/keyrequester.cpp:304
-#: ui/keyselectiondialog.cpp:643 ui/keyselectiondialog.cpp:679
+#: ui/keyselectiondialog.cpp:648 ui/keyselectiondialog.cpp:684
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Listing Failed"
@@ -1956,135 +1956,135 @@ msgstr "%1 <%2>"
 msgid "Loading keys ..."
 msgstr "Sleutels aan het laden..."
 
-#: ui/keyselectiondialog.cpp:71
+#: ui/keyselectiondialog.cpp:72
 #, kde-format
 msgid "The key is not valid."
 msgstr "De sleutel is niet geldig."
 
-#: ui/keyselectiondialog.cpp:79
+#: ui/keyselectiondialog.cpp:80
 #, kde-format
 msgid "The key is expired."
 msgstr "De sleutel is verlopen."
 
-#: ui/keyselectiondialog.cpp:83
+#: ui/keyselectiondialog.cpp:84
 #, kde-format
 msgid "The key is revoked."
 msgstr "De sleutel is ingetrokken."
 
-#: ui/keyselectiondialog.cpp:87
+#: ui/keyselectiondialog.cpp:88
 #, kde-format
 msgid "The key is disabled."
 msgstr "De sleutel is uitgeschakeld."
 
-#: ui/keyselectiondialog.cpp:94
+#: ui/keyselectiondialog.cpp:95
 #, kde-format
 msgid "The key is not designated for encryption."
 msgstr "De sleutel is niet bestemd voor versleuteling."
 
-#: ui/keyselectiondialog.cpp:99
+#: ui/keyselectiondialog.cpp:100
 #, kde-format
 msgid "The key is not designated for signing."
 msgstr "De sleutel is niet bestemd voor ondertekening."
 
-#: ui/keyselectiondialog.cpp:104
+#: ui/keyselectiondialog.cpp:105
 #, kde-format
 msgid "The key is not designated for certifying."
 msgstr "De sleutel is niet bestemd voor certificeren."
 
-#: ui/keyselectiondialog.cpp:109
+#: ui/keyselectiondialog.cpp:110
 #, kde-format
 msgid "The key is not designated for authentication."
 msgstr "De sleutel is niet bestemd voor authenticatie."
 
-#: ui/keyselectiondialog.cpp:115
+#: ui/keyselectiondialog.cpp:116
 #, kde-format
 msgid "The key is not secret."
 msgstr "De key is niet geheim."
 
-#: ui/keyselectiondialog.cpp:126 ui/keyselectiondialog.cpp:137
+#: ui/keyselectiondialog.cpp:127 ui/keyselectiondialog.cpp:138
 #, kde-format
 msgid "The key can be used."
 msgstr "De sleutel kan gebruikt worden."
 
-#: ui/keyselectiondialog.cpp:131
+#: ui/keyselectiondialog.cpp:132
 #, kde-format
 msgid "The key is not trusted enough."
 msgstr "De sleutel is niet voldoende vertrouwd."
 
-#: ui/keyselectiondialog.cpp:189 utils/formatting.cpp:489
+#: ui/keyselectiondialog.cpp:190 utils/formatting.cpp:489
 #, kde-format
 msgid "Key ID"
 msgstr "Sleutel-id"
 
-#: ui/keyselectiondialog.cpp:263 ui/keyselectiondialog.cpp:265
-#: ui/keyselectiondialog.cpp:274 ui/keyselectiondialog.cpp:276
+#: ui/keyselectiondialog.cpp:264 ui/keyselectiondialog.cpp:266
+#: ui/keyselectiondialog.cpp:275 ui/keyselectiondialog.cpp:277
 #, kde-format
 msgid "unknown"
 msgstr "onbekend"
 
-#: ui/keyselectiondialog.cpp:263
+#: ui/keyselectiondialog.cpp:264
 #, kde-format
 msgid "OpenPGP key for <b>%1</b>"
 msgstr "OpenPGP sleutel voor <b>%1</b>"
 
-#: ui/keyselectiondialog.cpp:265
+#: ui/keyselectiondialog.cpp:266
 #, kde-format
 msgid "S/MIME key for <b>%1</b>"
 msgstr "S/MIME sleutel voor <b>%1</b>"
 
-#: ui/keyselectiondialog.cpp:272 utils/formatting.cpp:475
+#: ui/keyselectiondialog.cpp:273 utils/formatting.cpp:475
 #, kde-format
 msgid "Valid from"
 msgstr "Geldig van"
 
-#: ui/keyselectiondialog.cpp:273 utils/formatting.cpp:478
+#: ui/keyselectiondialog.cpp:274 utils/formatting.cpp:478
 #, kde-format
 msgid "Valid until"
 msgstr "Geldig tot"
 
-#: ui/keyselectiondialog.cpp:274
+#: ui/keyselectiondialog.cpp:275
 #, kde-format
 msgctxt "Key fingerprint"
 msgid "Fingerprint"
 msgstr "Vingerafdruk"
 
-#: ui/keyselectiondialog.cpp:276
+#: ui/keyselectiondialog.cpp:277
 #, kde-format
 msgctxt "Key issuer"
 msgid "Issuer"
 msgstr "Uitgever"
 
-#: ui/keyselectiondialog.cpp:278
+#: ui/keyselectiondialog.cpp:279
 #, kde-format
 msgctxt "Key status"
 msgid "Status"
 msgstr "Status"
 
-#: ui/keyselectiondialog.cpp:280
+#: ui/keyselectiondialog.cpp:281
 #, kde-format
 msgctxt "Compliance of key"
 msgid "Compliance"
 msgstr "Voldoet aan standaarden"
 
-#: ui/keyselectiondialog.cpp:420
+#: ui/keyselectiondialog.cpp:421
 #, kde-format
 msgctxt "@action:button"
 msgid "Search for &External Certificates"
 msgstr "Naar externe certificaten zoeken"
 
-#: ui/keyselectiondialog.cpp:434
+#: ui/keyselectiondialog.cpp:435
 #, kde-format
 msgctxt "@label:textbox"
 msgid "&Search for:"
 msgstr "&Zoeken naar:"
 
-#: ui/keyselectiondialog.cpp:459
+#: ui/keyselectiondialog.cpp:460
 #, kde-format
 msgctxt "@option:check"
 msgid "&Remember choice"
 msgstr "&Keuze onthouden"
 
-#: ui/keyselectiondialog.cpp:462
+#: ui/keyselectiondialog.cpp:463
 #, kde-format
 msgid ""
 "<qt><p>If you check this box your choice will be stored and you will not be "
@@ -2093,47 +2093,47 @@ msgstr ""
 "<qt><p>Wanneer u dit selecteert zal uw keuze opgeslagen worden en zal het u "
 "niet meer gevraagd worden.</p></qt>"
 
-#: ui/keyselectiondialog.cpp:476
+#: ui/keyselectiondialog.cpp:477
 #, kde-format
 msgctxt "@action:button"
 msgid "&Reread Keys"
 msgstr "&Sleutels herlezen"
 
-#: ui/keyselectiondialog.cpp:481
+#: ui/keyselectiondialog.cpp:482
 #, kde-format
 msgctxt "@action:button"
 msgid "&Start Certificate Manager"
 msgstr "Certificaatbeheer &starten"
 
-#: ui/keyselectiondialog.cpp:641
+#: ui/keyselectiondialog.cpp:646
 #, kde-format
 msgid "No backends found for listing keys. Check your installation."
 msgstr ""
 "Geen backends gevonden om een sleuteluitdraai te kunnen maken. Controleer uw "
 "installatie."
 
-#: ui/keyselectiondialog.cpp:659
+#: ui/keyselectiondialog.cpp:664
 #, kde-format
 msgid "Could not start certificate manager; please check your installation."
 msgstr "Kon het certificaatbeheer niet starten, controleer uw installatie."
 
-#: ui/keyselectiondialog.cpp:661
+#: ui/keyselectiondialog.cpp:666
 #, kde-format
 msgctxt "@title:window"
 msgid "Certificate Manager Error"
 msgstr "Fout certificaatbeheer"
 
-#: ui/keyselectiondialog.cpp:718
+#: ui/keyselectiondialog.cpp:723
 #, kde-format
 msgid "Checking selected keys..."
 msgstr "Geselecteerde sleutels aan het controleren..."
 
-#: ui/keyselectiondialog.cpp:718
+#: ui/keyselectiondialog.cpp:723
 #, kde-format
 msgid "Fetching keys..."
 msgstr "Sleutels aan het ophalen..."
 
-#: ui/keyselectiondialog.cpp:750
+#: ui/keyselectiondialog.cpp:755
 #, kde-format
 msgid ""
 "<qt>One backend returned truncated output.<p>Not all available keys are "
@@ -2148,12 +2148,12 @@ msgstr[1] ""
 "<qt>%1 backends gaven een onvolledige uitvoer.<p>Niet alle beschikbare "
 "sleutels worden getoond.</p></qt>"
 
-#: ui/keyselectiondialog.cpp:755
+#: ui/keyselectiondialog.cpp:760
 #, kde-format
 msgid "Key List Result"
 msgstr "Resultaat sleuteluitdraai"
 
-#: ui/keyselectiondialog.cpp:877
+#: ui/keyselectiondialog.cpp:882
 #, kde-format
 msgid "Recheck Key"
 msgstr "Sleutel opnieuw controleren"
@@ -2544,37 +2544,37 @@ msgctxt "@item:inlistbox"
 msgid "Custom reader ID or port number"
 msgstr "Aangepaste lezer-ID of poortnummer"
 
-#: ui/treeview_p.cpp:43
+#: ui/treeview_p.cpp:44
 #, kde-format
 msgctxt "@title:menu"
 msgid "View Columns"
 msgstr "Kolommen tonen"
 
-#: ui/treeview_p.cpp:76
+#: ui/treeview_p.cpp:77
 #, kde-format
 msgctxt "@title:menu title for a list of table columns to choose for sorting"
 msgid "Sort by"
 msgstr "Sorteren op"
 
-#: ui/treeview_p.cpp:90
+#: ui/treeview_p.cpp:91
 #, kde-format
 msgctxt "@title:menu"
 msgid "Sort Direction"
 msgstr "Sorteerrichting"
 
-#: ui/treeview_p.cpp:91
+#: ui/treeview_p.cpp:92
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Ascending"
 msgstr "Oplopend"
 
-#: ui/treeview_p.cpp:99
+#: ui/treeview_p.cpp:100
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Descending"
 msgstr "Aflopend"
 
-#: ui/treeview_p.cpp:291
+#: ui/treeview_p.cpp:296
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy cell contents to clipboard"

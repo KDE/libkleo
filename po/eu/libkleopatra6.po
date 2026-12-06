@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-08-27 01:48+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -30,52 +30,52 @@ msgstr ""
 "X-Generator: Lokalize 26.08.0\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: kleo/checksumdefinition.cpp:84
+#: kleo/checksumdefinition.cpp:85
 #, kde-format
 msgid "Error in checksum definition %1: %2"
 msgstr "Errorea %1 egiaztapen-baturaren definizioan: %2"
 
-#: kleo/checksumdefinition.cpp:144
+#: kleo/checksumdefinition.cpp:145
 #, kde-format
 msgid "Cannot use both %f and | in '%1'"
 msgstr "Ezin dira %f eta | biak '%1'(e)an erabili"
 
-#: kleo/checksumdefinition.cpp:156
+#: kleo/checksumdefinition.cpp:157
 #, kde-format
 msgid "Quoting error in '%1' entry"
 msgstr "Aipu errorea '%1' sarreran"
 
-#: kleo/checksumdefinition.cpp:159
+#: kleo/checksumdefinition.cpp:160
 #, kde-format
 msgid "'%1' too complex (would need shell)"
 msgstr "'%1' korapilotsuegia (oskola beharko luke)"
 
-#: kleo/checksumdefinition.cpp:163
+#: kleo/checksumdefinition.cpp:164
 #, kde-format
 msgid "'%1' entry is empty/missing"
 msgstr "'%1' sarrera hutsik dago/falta da"
 
-#: kleo/checksumdefinition.cpp:172
+#: kleo/checksumdefinition.cpp:173
 #, kde-format
 msgid "'%1' empty or not found"
 msgstr "'%1' hutsik dago edo ez da aurkitu"
 
-#: kleo/checksumdefinition.cpp:211
+#: kleo/checksumdefinition.cpp:212
 #, kde-format
 msgid "'id' entry is empty/missing"
 msgstr "'id' sarrera hutsik dago/falta da"
 
-#: kleo/checksumdefinition.cpp:214
+#: kleo/checksumdefinition.cpp:215
 #, kde-format
 msgid "'output-file' entry is empty/missing"
 msgstr "'output-file' sarrera hutsik dago/falta da"
 
-#: kleo/checksumdefinition.cpp:217
+#: kleo/checksumdefinition.cpp:218
 #, kde-format
 msgid "'file-patterns' entry is empty/missing"
 msgstr "'file-patterns' sarrera hutsik dago/falta da"
 
-#: kleo/checksumdefinition.cpp:400
+#: kleo/checksumdefinition.cpp:401
 #, kde-format
 msgid "Caught unknown exception in group %1"
 msgstr "Salbuespen ezezaguna harrapatu da %1 taldean"
@@ -1127,7 +1127,7 @@ msgstr "ez da aplikagarria"
 #: models/useridlistmodel.cpp:86 models/useridlistmodel.cpp:87
 #: models/useridlistmodel.cpp:88 models/useridlistmodel.cpp:89
 #: models/useridlistmodel.cpp:90 models/useridlistmodel.cpp:91
-#: ui/keyselectiondialog.cpp:191 utils/formatting.cpp:461
+#: ui/keyselectiondialog.cpp:192 utils/formatting.cpp:461
 #: utils/formatting.cpp:471
 #, kde-format
 msgid "User ID"
@@ -1163,36 +1163,36 @@ msgstr "Etiketak"
 msgid "Trust Signature For"
 msgstr "Konfiantzazko sinaduraren domeinua"
 
-#: ui/auditlogviewer.cpp:44
+#: ui/auditlogviewer.cpp:45
 #, kde-format
 msgctxt "@title:window"
 msgid "View GnuPG Audit Log"
 msgstr "Ikusi GnuPG auditoretza egunkaria"
 
-#: ui/auditlogviewer.cpp:47
+#: ui/auditlogviewer.cpp:48
 #, kde-format
 msgctxt "@action:button"
 msgid "&Copy to Clipboard"
 msgstr "&Kopiatu arbelean"
 
-#: ui/auditlogviewer.cpp:52
+#: ui/auditlogviewer.cpp:53
 #, kde-format
 msgctxt "@action:button"
 msgid "&Save to Disk..."
 msgstr "&Gorde diskoan..."
 
-#: ui/auditlogviewer.cpp:94
+#: ui/auditlogviewer.cpp:95
 #, kde-format
 msgid "Your system does not have support for GnuPG Audit Logs"
 msgstr "Zure sistemak ez du GnuPG auditoretza egunkarietarako euskarririk"
 
-#: ui/auditlogviewer.cpp:94
+#: ui/auditlogviewer.cpp:95
 #, kde-format
 msgctxt "@title:window"
 msgid "System Error"
 msgstr "Sistemaren errorea"
 
-#: ui/auditlogviewer.cpp:99
+#: ui/auditlogviewer.cpp:100
 #, kde-format
 msgid ""
 "An error occurred while trying to retrieve the GnuPG Audit Log:\n"
@@ -1201,45 +1201,45 @@ msgstr ""
 "Errore bat gertatu da GnuPG auditoretza egunkaria eskuratzen saiatzean:\n"
 "%1"
 
-#: ui/auditlogviewer.cpp:100
+#: ui/auditlogviewer.cpp:101
 #, kde-format
 msgid "GnuPG Audit Log Error"
 msgstr "GnuPG auditoretza egunkariaren errorea"
 
-#: ui/auditlogviewer.cpp:104
+#: ui/auditlogviewer.cpp:105
 #, kde-format
 msgid "No GnuPG Audit Log available for this operation."
 msgstr ""
 "Ez dago eragiketa horretarako GnuPG auditoretza egunkaririk erabilgarri."
 
-#: ui/auditlogviewer.cpp:104
+#: ui/auditlogviewer.cpp:105
 #, kde-format
 msgctxt "@title:window"
 msgid "No GnuPG Audit Log"
 msgstr "Ez dago GnuPG auditoretza egunkaririk"
 
-#: ui/auditlogviewer.cpp:110
+#: ui/auditlogviewer.cpp:111
 #, kde-format
 msgctxt "@title:window"
 msgid "GnuPG Audit Log Viewer"
 msgstr "GnuPG auditoretza-egunkariaren erakuslea"
 
-#: ui/auditlogviewer.cpp:126
+#: ui/auditlogviewer.cpp:127
 #, kde-format
 msgid "Choose File to Save GnuPG Audit Log to"
 msgstr "Hautatu GnuPG auditoretza egunkaria gordetzeko fitxategia"
 
-#: ui/auditlogviewer.cpp:129
+#: ui/auditlogviewer.cpp:130
 #, kde-format
 msgid "HTML files (*.html)"
 msgstr "HTML fitxategiak (*.html)"
 
-#: ui/auditlogviewer.cpp:153
+#: ui/auditlogviewer.cpp:154
 #, kde-format
 msgid "Could not save to file \"%1\": %2"
 msgstr "Ezin izan du \"%1\" fitxategian gorde: %2"
 
-#: ui/auditlogviewer.cpp:154
+#: ui/auditlogviewer.cpp:155
 #, kde-format
 msgctxt "@title:window"
 msgid "File Save Error"
@@ -1535,12 +1535,12 @@ msgstr "Eraman beheraino"
 msgid "current attribute order"
 msgstr "atributuen uneko hurrenkera"
 
-#: ui/editdirectoryservicedialog.cpp:100
+#: ui/editdirectoryservicedialog.cpp:101
 #, kde-format
 msgid "Host:"
 msgstr "Ostalaria:"
 
-#: ui/editdirectoryservicedialog.cpp:101
+#: ui/editdirectoryservicedialog.cpp:102
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1549,19 +1549,19 @@ msgstr ""
 "Sartu direktorio zerbitzua ostatatzen duen zerbitzariaren izena edo IP "
 "helbidea."
 
-#: ui/editdirectoryservicedialog.cpp:110
+#: ui/editdirectoryservicedialog.cpp:111
 #, kde-format
 msgctxt "@info:label"
 msgid "Error: Enter a hostname in the correct format, like ldap.example.com."
 msgstr ""
 "Errorea: Sartu ostalari-izen bat formatu egokian, ldap.example.com adibidez."
 
-#: ui/editdirectoryservicedialog.cpp:114
+#: ui/editdirectoryservicedialog.cpp:115
 #, kde-format
 msgid "Port:"
 msgstr "Ataka:"
 
-#: ui/editdirectoryservicedialog.cpp:117
+#: ui/editdirectoryservicedialog.cpp:118
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1571,41 +1571,41 @@ msgstr ""
 "<b>(Hautazkoa, lehenetsitakoa ondo dago kasu gehienetan)</b> Aukeratu "
 "direktorio-zerbitzua entzuten ari den ataka-zenbakia."
 
-#: ui/editdirectoryservicedialog.cpp:120
+#: ui/editdirectoryservicedialog.cpp:121
 #, kde-format
 msgid "Use default"
 msgstr "Erabili lehenetsia"
 
-#: ui/editdirectoryservicedialog.cpp:126
+#: ui/editdirectoryservicedialog.cpp:127
 #, kde-format
 msgid "Authentication"
 msgstr "Autentifikazioa"
 
-#: ui/editdirectoryservicedialog.cpp:130
+#: ui/editdirectoryservicedialog.cpp:131
 #, kde-format
 msgid "Anonymous"
 msgstr "Anonimoa"
 
-#: ui/editdirectoryservicedialog.cpp:131
+#: ui/editdirectoryservicedialog.cpp:132
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Use an anonymous LDAP server that does not require authentication."
 msgstr ""
 "Erabili autentifikaziorik eskatzen ez duen LDAP zerbitzari anonimo bat."
 
-#: ui/editdirectoryservicedialog.cpp:137
+#: ui/editdirectoryservicedialog.cpp:138
 #, kde-format
 msgid "Authenticate via Active Directory"
 msgstr "Autentifikazioa Direktorio Aktiboaren bidez"
 
-#: ui/editdirectoryservicedialog.cpp:139
+#: ui/editdirectoryservicedialog.cpp:140
 #, kde-format
 msgid "Authenticate via Active Directory (requires GnuPG 2.2.28 or later)"
 msgstr ""
 "Autentifikazioa Direktorio Aktiboaren bidez (GnuPG 2.2.23 edo berriagoa "
 "behar du)"
 
-#: ui/editdirectoryservicedialog.cpp:142
+#: ui/editdirectoryservicedialog.cpp:143
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1615,23 +1615,23 @@ msgstr ""
 "«Windows»en, egiaztatu LDAP zerbitzarian uneko erabiltzailearekin Direktorio "
 "Aktiboa erabiliz."
 
-#: ui/editdirectoryservicedialog.cpp:147
+#: ui/editdirectoryservicedialog.cpp:148
 #, kde-format
 msgid "Authenticate with user and password"
 msgstr "Autentifikazioa erabiltzaile eta pasahitza erabiliz"
 
-#: ui/editdirectoryservicedialog.cpp:148
+#: ui/editdirectoryservicedialog.cpp:149
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Authenticate to the LDAP server with your LDAP credentials."
 msgstr "Egiaztatu LDAP zerbitzarian zure LDAP egiaztagiriekin."
 
-#: ui/editdirectoryservicedialog.cpp:158
+#: ui/editdirectoryservicedialog.cpp:159
 #, kde-format
 msgid "User:"
 msgstr "Erabiltzailea:"
 
-#: ui/editdirectoryservicedialog.cpp:159
+#: ui/editdirectoryservicedialog.cpp:160
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1639,12 +1639,12 @@ msgid ""
 msgstr ""
 "Sartu zure LDAP zerbitzarian egiaztatzeko erabiltzailearekin lotutako DN. "
 
-#: ui/editdirectoryservicedialog.cpp:163
+#: ui/editdirectoryservicedialog.cpp:164
 #, kde-format
 msgid "Password:"
 msgstr "Pasahitza:"
 
-#: ui/editdirectoryservicedialog.cpp:165
+#: ui/editdirectoryservicedialog.cpp:166
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1656,22 +1656,22 @@ msgstr ""
 "konfiguratzeko fitxategi batean zifratu gabe gordeko da zure etxeko "
 "direktorioan.</warning>"
 
-#: ui/editdirectoryservicedialog.cpp:175
+#: ui/editdirectoryservicedialog.cpp:176
 #, kde-format
 msgid "Connection Security"
 msgstr "Konexioaren segurtasuna"
 
-#: ui/editdirectoryservicedialog.cpp:177
+#: ui/editdirectoryservicedialog.cpp:178
 #, kde-format
 msgid "Connection Security (requires GnuPG 2.2.28 or later)"
 msgstr "Konexioaren segurtasuna (GnuPG 2.2.28 edo berriagoa behar du)"
 
-#: ui/editdirectoryservicedialog.cpp:182
+#: ui/editdirectoryservicedialog.cpp:183
 #, kde-format
 msgid "Use default connection (probably not TLS secured)"
 msgstr "Erabili konexio lehenetsia (ziurrenik TLS bidez segurtatu gabe)"
 
-#: ui/editdirectoryservicedialog.cpp:184
+#: ui/editdirectoryservicedialog.cpp:185
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1682,12 +1682,12 @@ msgstr ""
 "lehenetsian, GnuPG 2.3 eta aurrekoek agerikoa, TLS bidez segurtatu gabeko "
 "konexioa erabiltzen dute. <b>(Ez gomendatua)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:192
+#: ui/editdirectoryservicedialog.cpp:193
 #, kde-format
 msgid "Do not use a TLS secured connection"
 msgstr "Ez erabili TLS bidez segurtatutako konexioa"
 
-#: ui/editdirectoryservicedialog.cpp:194
+#: ui/editdirectoryservicedialog.cpp:195
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1697,12 +1697,12 @@ msgstr ""
 "Erabili agerikoa, TLS bidez segurtatu gabeko konexioa LDAP zerbitzarira "
 "konektatzeko. <b>(Ez gomendatua)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:200
+#: ui/editdirectoryservicedialog.cpp:201
 #, kde-format
 msgid "Use TLS secured connection"
 msgstr "Erabili TLS bidez segurtatutako konexioa"
 
-#: ui/editdirectoryservicedialog.cpp:202
+#: ui/editdirectoryservicedialog.cpp:203
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1712,12 +1712,12 @@ msgstr ""
 "Erabili TLS bidez segurtatutako konexio estandarra (STARTTLS bidez hasia) "
 "LDAP zerbitzarira konektatzeko. <b>(Gomendatua</b>"
 
-#: ui/editdirectoryservicedialog.cpp:209
+#: ui/editdirectoryservicedialog.cpp:210
 #, kde-format
 msgid "Tunnel LDAP through a TLS connection"
 msgstr "«LDAP»erako tunela TLS konexio batean barrena"
 
-#: ui/editdirectoryservicedialog.cpp:211
+#: ui/editdirectoryservicedialog.cpp:212
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1727,17 +1727,17 @@ msgstr ""
 "Erabili TLS bidez segurtatutako konexio bat, haren barrenetik LDAP "
 "zerbitzarirako konexioaren tunela gauzatzeko. <b>(Ez gomendatua)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:220
+#: ui/editdirectoryservicedialog.cpp:221
 #, kde-format
 msgid "Advanced Settings"
 msgstr "Ezarpen aurreratuak"
 
-#: ui/editdirectoryservicedialog.cpp:225
+#: ui/editdirectoryservicedialog.cpp:226
 #, kde-format
 msgid "Base DN:"
 msgstr "DN oinarria:"
 
-#: ui/editdirectoryservicedialog.cpp:227
+#: ui/editdirectoryservicedialog.cpp:228
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1747,12 +1747,12 @@ msgstr ""
 "<b>(Aukerakoa, normalean hutsik utzi daiteke</b> Sartu LDAP zerbitzari "
 "honetarako DN oinarria, bilaketak direktorioaren azpi-zuhaitzera mugatzeko."
 
-#: ui/editdirectoryservicedialog.cpp:233
+#: ui/editdirectoryservicedialog.cpp:234
 #, kde-format
 msgid "Additional flags:"
 msgstr "Bandera osagarriak:"
 
-#: ui/editdirectoryservicedialog.cpp:235
+#: ui/editdirectoryservicedialog.cpp:236
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1765,7 +1765,7 @@ msgstr ""
 "<code>ldaps</code> erabiltzen dute TLS bidez segurtatutako konexio bat "
 "eskatzeko."
 
-#: ui/editdirectoryservicedialog.cpp:408
+#: ui/editdirectoryservicedialog.cpp:413
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Directory Service"
@@ -1892,12 +1892,12 @@ msgctxt "@action:button"
 msgid "Change..."
 msgstr "Aldatu..."
 
-#: ui/keyrequester.cpp:221 ui/keyselectiondialog.cpp:217
+#: ui/keyrequester.cpp:221 ui/keyselectiondialog.cpp:218
 #, kde-kuit-format
 msgid "<placeholder>unknown</placeholder>"
 msgstr "<placeholder>ezezaguna</placeholder>"
 
-#: ui/keyrequester.cpp:244 ui/keyselectiondialog.cpp:674
+#: ui/keyrequester.cpp:244 ui/keyselectiondialog.cpp:679
 #, kde-format
 msgid ""
 "<qt><p>An error occurred while fetching the keys from the backend:</p><p><b>"
@@ -1907,7 +1907,7 @@ msgstr ""
 "%1</b></p></qt>"
 
 #: ui/keyrequester.cpp:249 ui/keyrequester.cpp:282 ui/keyrequester.cpp:304
-#: ui/keyselectiondialog.cpp:643 ui/keyselectiondialog.cpp:679
+#: ui/keyselectiondialog.cpp:648 ui/keyselectiondialog.cpp:684
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Listing Failed"
@@ -1970,135 +1970,135 @@ msgstr "%1 <%2>"
 msgid "Loading keys ..."
 msgstr "Gakoak zamatzen..."
 
-#: ui/keyselectiondialog.cpp:71
+#: ui/keyselectiondialog.cpp:72
 #, kde-format
 msgid "The key is not valid."
 msgstr "Gakoa ez da balioduna."
 
-#: ui/keyselectiondialog.cpp:79
+#: ui/keyselectiondialog.cpp:80
 #, kde-format
 msgid "The key is expired."
 msgstr "Gakoa iraungita dago."
 
-#: ui/keyselectiondialog.cpp:83
+#: ui/keyselectiondialog.cpp:84
 #, kde-format
 msgid "The key is revoked."
 msgstr "Gakoa baliogabetuta dago."
 
-#: ui/keyselectiondialog.cpp:87
+#: ui/keyselectiondialog.cpp:88
 #, kde-format
 msgid "The key is disabled."
 msgstr "Gakoa ezgaituta dago."
 
-#: ui/keyselectiondialog.cpp:94
+#: ui/keyselectiondialog.cpp:95
 #, kde-format
 msgid "The key is not designated for encryption."
 msgstr "Gakoa ez dago zifratzeko izendatuta."
 
-#: ui/keyselectiondialog.cpp:99
+#: ui/keyselectiondialog.cpp:100
 #, kde-format
 msgid "The key is not designated for signing."
 msgstr "Gakoa ez dago sinatzeko izendatuta."
 
-#: ui/keyselectiondialog.cpp:104
+#: ui/keyselectiondialog.cpp:105
 #, kde-format
 msgid "The key is not designated for certifying."
 msgstr "Gakoa ez dago ziurtatzeko izendatuta."
 
-#: ui/keyselectiondialog.cpp:109
+#: ui/keyselectiondialog.cpp:110
 #, kde-format
 msgid "The key is not designated for authentication."
 msgstr "Gakoa ez da egiaztatzeko izendatuta."
 
-#: ui/keyselectiondialog.cpp:115
+#: ui/keyselectiondialog.cpp:116
 #, kde-format
 msgid "The key is not secret."
 msgstr "Gakoa ez da sekretua."
 
-#: ui/keyselectiondialog.cpp:126 ui/keyselectiondialog.cpp:137
+#: ui/keyselectiondialog.cpp:127 ui/keyselectiondialog.cpp:138
 #, kde-format
 msgid "The key can be used."
 msgstr "Gakoa erabil daiteke."
 
-#: ui/keyselectiondialog.cpp:131
+#: ui/keyselectiondialog.cpp:132
 #, kde-format
 msgid "The key is not trusted enough."
 msgstr "Gakoak ez du konfiantza nahikorik."
 
-#: ui/keyselectiondialog.cpp:189 utils/formatting.cpp:489
+#: ui/keyselectiondialog.cpp:190 utils/formatting.cpp:489
 #, kde-format
 msgid "Key ID"
 msgstr "Gako ID"
 
-#: ui/keyselectiondialog.cpp:263 ui/keyselectiondialog.cpp:265
-#: ui/keyselectiondialog.cpp:274 ui/keyselectiondialog.cpp:276
+#: ui/keyselectiondialog.cpp:264 ui/keyselectiondialog.cpp:266
+#: ui/keyselectiondialog.cpp:275 ui/keyselectiondialog.cpp:277
 #, kde-format
 msgid "unknown"
 msgstr "ezezaguna"
 
-#: ui/keyselectiondialog.cpp:263
+#: ui/keyselectiondialog.cpp:264
 #, kde-format
 msgid "OpenPGP key for <b>%1</b>"
 msgstr "<b>%1</b>(e)rako OpenGPG gakoa"
 
-#: ui/keyselectiondialog.cpp:265
+#: ui/keyselectiondialog.cpp:266
 #, kde-format
 msgid "S/MIME key for <b>%1</b>"
 msgstr "<b>%1</b>(e)rako S/MIME gakoa"
 
-#: ui/keyselectiondialog.cpp:272 utils/formatting.cpp:475
+#: ui/keyselectiondialog.cpp:273 utils/formatting.cpp:475
 #, kde-format
 msgid "Valid from"
 msgstr "Balioduna noiztik"
 
-#: ui/keyselectiondialog.cpp:273 utils/formatting.cpp:478
+#: ui/keyselectiondialog.cpp:274 utils/formatting.cpp:478
 #, kde-format
 msgid "Valid until"
 msgstr "Baliotasun-aldiaren amaiera"
 
-#: ui/keyselectiondialog.cpp:274
+#: ui/keyselectiondialog.cpp:275
 #, kde-format
 msgctxt "Key fingerprint"
 msgid "Fingerprint"
 msgstr "Hatz-marka"
 
-#: ui/keyselectiondialog.cpp:276
+#: ui/keyselectiondialog.cpp:277
 #, kde-format
 msgctxt "Key issuer"
 msgid "Issuer"
 msgstr "Jaulkitzailea"
 
-#: ui/keyselectiondialog.cpp:278
+#: ui/keyselectiondialog.cpp:279
 #, kde-format
 msgctxt "Key status"
 msgid "Status"
 msgstr "Egoera"
 
-#: ui/keyselectiondialog.cpp:280
+#: ui/keyselectiondialog.cpp:281
 #, kde-format
 msgctxt "Compliance of key"
 msgid "Compliance"
 msgstr "Etorkortasuna"
 
-#: ui/keyselectiondialog.cpp:420
+#: ui/keyselectiondialog.cpp:421
 #, kde-format
 msgctxt "@action:button"
 msgid "Search for &External Certificates"
 msgstr "Bilatu &kanpoko ziurtagiriak"
 
-#: ui/keyselectiondialog.cpp:434
+#: ui/keyselectiondialog.cpp:435
 #, kde-format
 msgctxt "@label:textbox"
 msgid "&Search for:"
 msgstr "&Bilatu hori:"
 
-#: ui/keyselectiondialog.cpp:459
+#: ui/keyselectiondialog.cpp:460
 #, kde-format
 msgctxt "@option:check"
 msgid "&Remember choice"
 msgstr "Gogo&ratu hautua"
 
-#: ui/keyselectiondialog.cpp:462
+#: ui/keyselectiondialog.cpp:463
 #, kde-format
 msgid ""
 "<qt><p>If you check this box your choice will be stored and you will not be "
@@ -2107,49 +2107,49 @@ msgstr ""
 "<qt><p>Lauki hori hautatzen baduzu, zure aukera gorde egingo da eta ez zaizu "
 "berriz galdetuko.</p></qt>"
 
-#: ui/keyselectiondialog.cpp:476
+#: ui/keyselectiondialog.cpp:477
 #, kde-format
 msgctxt "@action:button"
 msgid "&Reread Keys"
 msgstr "&Berrirakurri gakoak"
 
-#: ui/keyselectiondialog.cpp:481
+#: ui/keyselectiondialog.cpp:482
 #, kde-format
 msgctxt "@action:button"
 msgid "&Start Certificate Manager"
 msgstr "A&biatu ziurtagiri kudeatzailea"
 
-#: ui/keyselectiondialog.cpp:641
+#: ui/keyselectiondialog.cpp:646
 #, kde-format
 msgid "No backends found for listing keys. Check your installation."
 msgstr ""
 "Ez da gakoak zerrendatzeko bizkarraldekorik aurkitu. Ikuskatu zure "
 "instalazioa."
 
-#: ui/keyselectiondialog.cpp:659
+#: ui/keyselectiondialog.cpp:664
 #, kde-format
 msgid "Could not start certificate manager; please check your installation."
 msgstr ""
 "Ezin izan du ziurtagiri-kudeatzailea abiatu. Mesedez, ikuskatu zure "
 "instalazioa."
 
-#: ui/keyselectiondialog.cpp:661
+#: ui/keyselectiondialog.cpp:666
 #, kde-format
 msgctxt "@title:window"
 msgid "Certificate Manager Error"
 msgstr "Ziurtagiri kudeatzailearen errorea"
 
-#: ui/keyselectiondialog.cpp:718
+#: ui/keyselectiondialog.cpp:723
 #, kde-format
 msgid "Checking selected keys..."
 msgstr "Hautatutako gakoak egiaztatzen..."
 
-#: ui/keyselectiondialog.cpp:718
+#: ui/keyselectiondialog.cpp:723
 #, kde-format
 msgid "Fetching keys..."
 msgstr "Gakoak eskuratzen..."
 
-#: ui/keyselectiondialog.cpp:750
+#: ui/keyselectiondialog.cpp:755
 #, kde-format
 msgid ""
 "<qt>One backend returned truncated output.<p>Not all available keys are "
@@ -2164,12 +2164,12 @@ msgstr[1] ""
 "<qt>%1 bizkarraldekok moztutako irteera itzuli dute.<p>Ez dira erabilgarri "
 "dauden gako guztiak erakusten</p></qt>"
 
-#: ui/keyselectiondialog.cpp:755
+#: ui/keyselectiondialog.cpp:760
 #, kde-format
 msgid "Key List Result"
 msgstr "Gako zerrendaren emaitza"
 
-#: ui/keyselectiondialog.cpp:877
+#: ui/keyselectiondialog.cpp:882
 #, kde-format
 msgid "Recheck Key"
 msgstr "Berregiaztatu gakoa"
@@ -2561,37 +2561,37 @@ msgctxt "@item:inlistbox"
 msgid "Custom reader ID or port number"
 msgstr "Neurrira ipinitako irakurgailu ID edo ataka zenbakia"
 
-#: ui/treeview_p.cpp:43
+#: ui/treeview_p.cpp:44
 #, kde-format
 msgctxt "@title:menu"
 msgid "View Columns"
 msgstr "Ikusi zutabeak"
 
-#: ui/treeview_p.cpp:76
+#: ui/treeview_p.cpp:77
 #, kde-format
 msgctxt "@title:menu title for a list of table columns to choose for sorting"
 msgid "Sort by"
 msgstr "Ordenatu honekiko"
 
-#: ui/treeview_p.cpp:90
+#: ui/treeview_p.cpp:91
 #, kde-format
 msgctxt "@title:menu"
 msgid "Sort Direction"
 msgstr "Ordenaren norabidea"
 
-#: ui/treeview_p.cpp:91
+#: ui/treeview_p.cpp:92
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Ascending"
 msgstr "Goranzkoa"
 
-#: ui/treeview_p.cpp:99
+#: ui/treeview_p.cpp:100
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Descending"
 msgstr "Beheranzkoa"
 
-#: ui/treeview_p.cpp:291
+#: ui/treeview_p.cpp:296
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy cell contents to clipboard"

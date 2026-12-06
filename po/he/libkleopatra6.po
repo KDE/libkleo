@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkleo\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-11-03 20:20+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -18,52 +18,52 @@ msgstr ""
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Generator: Lokalize 26.08.1\n"
 
-#: kleo/checksumdefinition.cpp:84
+#: kleo/checksumdefinition.cpp:85
 #, kde-format
 msgid "Error in checksum definition %1: %2"
 msgstr "שגיאה בהגדרת סיכום ביקורת %1: %2"
 
-#: kleo/checksumdefinition.cpp:144
+#: kleo/checksumdefinition.cpp:145
 #, kde-format
 msgid "Cannot use both %f and | in '%1'"
 msgstr "לא ניתן להשתמש ב־%f וגם ב־| בתוך ‚%1’"
 
-#: kleo/checksumdefinition.cpp:156
+#: kleo/checksumdefinition.cpp:157
 #, kde-format
 msgid "Quoting error in '%1' entry"
 msgstr "שגיאת ציטוט ברשומת ‚%1’"
 
-#: kleo/checksumdefinition.cpp:159
+#: kleo/checksumdefinition.cpp:160
 #, kde-format
 msgid "'%1' too complex (would need shell)"
 msgstr "‚%1’ מורכבת מדי (צריכה מעטפת/shell)"
 
-#: kleo/checksumdefinition.cpp:163
+#: kleo/checksumdefinition.cpp:164
 #, kde-format
 msgid "'%1' entry is empty/missing"
 msgstr "הרשומה ‚%1’ ריקה/חסרה"
 
-#: kleo/checksumdefinition.cpp:172
+#: kleo/checksumdefinition.cpp:173
 #, kde-format
 msgid "'%1' empty or not found"
 msgstr "‚%1’ ריק או שלא נמצא"
 
-#: kleo/checksumdefinition.cpp:211
+#: kleo/checksumdefinition.cpp:212
 #, kde-format
 msgid "'id' entry is empty/missing"
 msgstr "הרשומה ‚id’ (מזהה) ריקה/חסרה"
 
-#: kleo/checksumdefinition.cpp:214
+#: kleo/checksumdefinition.cpp:215
 #, kde-format
 msgid "'output-file' entry is empty/missing"
 msgstr "הרשומה ‚output-file’ (קובץ פלט) ריקה/חסרה"
 
-#: kleo/checksumdefinition.cpp:217
+#: kleo/checksumdefinition.cpp:218
 #, kde-format
 msgid "'file-patterns' entry is empty/missing"
 msgstr "הרשומה ‚file-patterns’ (תבניות קובץ) ריקה/חסרה"
 
-#: kleo/checksumdefinition.cpp:400
+#: kleo/checksumdefinition.cpp:401
 #, kde-format
 msgid "Caught unknown exception in group %1"
 msgstr "נתפסה חריגה לא מוכרת בקבוצה %1"
@@ -1213,7 +1213,7 @@ msgstr "לא תקף"
 #: models/useridlistmodel.cpp:86 models/useridlistmodel.cpp:87
 #: models/useridlistmodel.cpp:88 models/useridlistmodel.cpp:89
 #: models/useridlistmodel.cpp:90 models/useridlistmodel.cpp:91
-#: ui/keyselectiondialog.cpp:191 utils/formatting.cpp:461
+#: ui/keyselectiondialog.cpp:192 utils/formatting.cpp:461
 #: utils/formatting.cpp:471
 #, kde-format
 msgid "User ID"
@@ -1249,36 +1249,36 @@ msgstr "תגיות"
 msgid "Trust Signature For"
 msgstr "לתת אמון בחתימה עבור"
 
-#: ui/auditlogviewer.cpp:44
+#: ui/auditlogviewer.cpp:45
 #, kde-format
 msgctxt "@title:window"
 msgid "View GnuPG Audit Log"
 msgstr "הצגת יומן פיקוח GnuPG"
 
-#: ui/auditlogviewer.cpp:47
+#: ui/auditlogviewer.cpp:48
 #, kde-format
 msgctxt "@action:button"
 msgid "&Copy to Clipboard"
 msgstr "העתקה ללוח ה&גזירים"
 
-#: ui/auditlogviewer.cpp:52
+#: ui/auditlogviewer.cpp:53
 #, kde-format
 msgctxt "@action:button"
 msgid "&Save to Disk..."
 msgstr "&שמירה לכונן…"
 
-#: ui/auditlogviewer.cpp:94
+#: ui/auditlogviewer.cpp:95
 #, kde-format
 msgid "Your system does not have support for GnuPG Audit Logs"
 msgstr "במערכת שלך אין תמיכה ביומני פיקוח GnuPG"
 
-#: ui/auditlogviewer.cpp:94
+#: ui/auditlogviewer.cpp:95
 #, kde-format
 msgctxt "@title:window"
 msgid "System Error"
 msgstr "שגיאת מערכת"
 
-#: ui/auditlogviewer.cpp:99
+#: ui/auditlogviewer.cpp:100
 #, kde-format
 msgid ""
 "An error occurred while trying to retrieve the GnuPG Audit Log:\n"
@@ -1287,44 +1287,44 @@ msgstr ""
 "אירעה שגיאה במהלך הניסיון למשוך את יומן הפיקוח של GnuPG:\n"
 "%1"
 
-#: ui/auditlogviewer.cpp:100
+#: ui/auditlogviewer.cpp:101
 #, kde-format
 msgid "GnuPG Audit Log Error"
 msgstr "שגיאת יומן פיקוח של GnuPG"
 
-#: ui/auditlogviewer.cpp:104
+#: ui/auditlogviewer.cpp:105
 #, kde-format
 msgid "No GnuPG Audit Log available for this operation."
 msgstr "אין יומן פיקוח GnuPG זמין לפעולה הזאת."
 
-#: ui/auditlogviewer.cpp:104
+#: ui/auditlogviewer.cpp:105
 #, kde-format
 msgctxt "@title:window"
 msgid "No GnuPG Audit Log"
 msgstr "אין יומן פיקוח GnuPG"
 
-#: ui/auditlogviewer.cpp:110
+#: ui/auditlogviewer.cpp:111
 #, kde-format
 msgctxt "@title:window"
 msgid "GnuPG Audit Log Viewer"
 msgstr "מציג יומני פיקוח GnuPG"
 
-#: ui/auditlogviewer.cpp:126
+#: ui/auditlogviewer.cpp:127
 #, kde-format
 msgid "Choose File to Save GnuPG Audit Log to"
 msgstr "נא לבחור קובץ אליו לשמור יומן פיקוח GnuPG"
 
-#: ui/auditlogviewer.cpp:129
+#: ui/auditlogviewer.cpp:130
 #, kde-format
 msgid "HTML files (*.html)"
 msgstr "קובצי HTML‏ (‎*.html)"
 
-#: ui/auditlogviewer.cpp:153
+#: ui/auditlogviewer.cpp:154
 #, kde-format
 msgid "Could not save to file \"%1\": %2"
 msgstr "לא ניתן לשמור את הקובץ „%1”: %2"
 
-#: ui/auditlogviewer.cpp:154
+#: ui/auditlogviewer.cpp:155
 #, kde-format
 msgctxt "@title:window"
 msgid "File Save Error"
@@ -1613,30 +1613,30 @@ msgstr "העברה לתחתית"
 msgid "current attribute order"
 msgstr "סדר המאפיינים הנוכחי"
 
-#: ui/editdirectoryservicedialog.cpp:100
+#: ui/editdirectoryservicedialog.cpp:101
 #, kde-format
 msgid "Host:"
 msgstr "מארח:"
 
-#: ui/editdirectoryservicedialog.cpp:101
+#: ui/editdirectoryservicedialog.cpp:102
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter the name or IP address of the server hosting the directory service."
 msgstr "נא למלא את השם או כתובת ה־IP של השרת שמארח את שירותי הספרייה."
 
-#: ui/editdirectoryservicedialog.cpp:110
+#: ui/editdirectoryservicedialog.cpp:111
 #, kde-format
 msgctxt "@info:label"
 msgid "Error: Enter a hostname in the correct format, like ldap.example.com."
 msgstr "שגיאה: נא למלא שם מארח בתבנית הנכונה, כגון ldap.example.com."
 
-#: ui/editdirectoryservicedialog.cpp:114
+#: ui/editdirectoryservicedialog.cpp:115
 #, kde-format
 msgid "Port:"
 msgstr "פתחה:"
 
-#: ui/editdirectoryservicedialog.cpp:117
+#: ui/editdirectoryservicedialog.cpp:118
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1646,38 +1646,38 @@ msgstr ""
 "<b>(בגדר רשות, ברירת המחדל בסדר ברוב המקרים)</b> יש לבחור את מספר הפתחה לה "
 "מאזין שירות הספרייה."
 
-#: ui/editdirectoryservicedialog.cpp:120
+#: ui/editdirectoryservicedialog.cpp:121
 #, kde-format
 msgid "Use default"
 msgstr "להשתמש בברירת מחדל"
 
-#: ui/editdirectoryservicedialog.cpp:126
+#: ui/editdirectoryservicedialog.cpp:127
 #, kde-format
 msgid "Authentication"
 msgstr "אימות"
 
-#: ui/editdirectoryservicedialog.cpp:130
+#: ui/editdirectoryservicedialog.cpp:131
 #, kde-format
 msgid "Anonymous"
 msgstr "אלמוני"
 
-#: ui/editdirectoryservicedialog.cpp:131
+#: ui/editdirectoryservicedialog.cpp:132
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Use an anonymous LDAP server that does not require authentication."
 msgstr "להשתמש בשרת LDAP אלמוני שלא דורש אימות."
 
-#: ui/editdirectoryservicedialog.cpp:137
+#: ui/editdirectoryservicedialog.cpp:138
 #, kde-format
 msgid "Authenticate via Active Directory"
 msgstr "אימות דרך Active Directory"
 
-#: ui/editdirectoryservicedialog.cpp:139
+#: ui/editdirectoryservicedialog.cpp:140
 #, kde-format
 msgid "Authenticate via Active Directory (requires GnuPG 2.2.28 or later)"
 msgstr "אימות דרך Active Directory (דורש את GnuPG 2.2.28 ומעלה)"
 
-#: ui/editdirectoryservicedialog.cpp:142
+#: ui/editdirectoryservicedialog.cpp:143
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1686,35 +1686,35 @@ msgid ""
 msgstr ""
 "ב־Windows, לבצע אימות מול שרת ה־LDAP דרך ה־Active Directory עם המשתמש הנוכחי."
 
-#: ui/editdirectoryservicedialog.cpp:147
+#: ui/editdirectoryservicedialog.cpp:148
 #, kde-format
 msgid "Authenticate with user and password"
 msgstr "אימות עם שם משתמש וסיסמה"
 
-#: ui/editdirectoryservicedialog.cpp:148
+#: ui/editdirectoryservicedialog.cpp:149
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Authenticate to the LDAP server with your LDAP credentials."
 msgstr "אימות מול שרת ה־LDAP עם פרטי הגישה שלך מה־LDAP."
 
-#: ui/editdirectoryservicedialog.cpp:158
+#: ui/editdirectoryservicedialog.cpp:159
 #, kde-format
 msgid "User:"
 msgstr "משתמש:"
 
-#: ui/editdirectoryservicedialog.cpp:159
+#: ui/editdirectoryservicedialog.cpp:160
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter your LDAP user resp. Bind DN for authenticating to the LDAP server."
 msgstr "נא למלא פרטי משתמש LDAP (שם משתמש או DN מלא) לאימות מול השרת."
 
-#: ui/editdirectoryservicedialog.cpp:163
+#: ui/editdirectoryservicedialog.cpp:164
 #, kde-format
 msgid "Password:"
 msgstr "סיסמה:"
 
-#: ui/editdirectoryservicedialog.cpp:165
+#: ui/editdirectoryservicedialog.cpp:166
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1725,22 +1725,22 @@ msgstr ""
 "נא למלא את הסיסמה לאימות מול שרת ה־LDAP.<nl/><warning>הסיסמה תישמר באופן "
 "גלוי בקובץ ההגדרות שבתיקיית הבית שלך.</warning>"
 
-#: ui/editdirectoryservicedialog.cpp:175
+#: ui/editdirectoryservicedialog.cpp:176
 #, kde-format
 msgid "Connection Security"
 msgstr "אבטחת חיבור"
 
-#: ui/editdirectoryservicedialog.cpp:177
+#: ui/editdirectoryservicedialog.cpp:178
 #, kde-format
 msgid "Connection Security (requires GnuPG 2.2.28 or later)"
 msgstr "אבטחת חיבור (דורשת את GnuPG 2.2.28 ומעלה)"
 
-#: ui/editdirectoryservicedialog.cpp:182
+#: ui/editdirectoryservicedialog.cpp:183
 #, kde-format
 msgid "Use default connection (probably not TLS secured)"
 msgstr "להשתמש בחיבור ברירת המחדל (כנראה לא מאובטח עם TLS)"
 
-#: ui/editdirectoryservicedialog.cpp:184
+#: ui/editdirectoryservicedialog.cpp:185
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1750,12 +1750,12 @@ msgstr ""
 "להשתמש בברירת המחדל של GnuPG כדי להתחבר לשרת ה־LDAP. כברירת מחדל, GnuPG 2.3 "
 "וגרסאות שקדמו לה משתמשות בחיבור גלוי, ללא אבטחת TLS. <b>(לא מומלץ)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:192
+#: ui/editdirectoryservicedialog.cpp:193
 #, kde-format
 msgid "Do not use a TLS secured connection"
 msgstr "לא להשתמש בחיבור בלי אבטחת TLS"
 
-#: ui/editdirectoryservicedialog.cpp:194
+#: ui/editdirectoryservicedialog.cpp:195
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1764,12 +1764,12 @@ msgid ""
 msgstr ""
 "להשתמש בחיבור רגיל, לא מאובטח ב־TLS כדי להתחבר לשרת ה־LDAP. <b>(לא מומלץ)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:200
+#: ui/editdirectoryservicedialog.cpp:201
 #, kde-format
 msgid "Use TLS secured connection"
 msgstr "להשתמש בחיבור עם אבטחת TLS"
 
-#: ui/editdirectoryservicedialog.cpp:202
+#: ui/editdirectoryservicedialog.cpp:203
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1779,12 +1779,12 @@ msgstr ""
 "להשתמש בחיבור שמאובטח באבטחת TLS רגילה (נפתחת ב־STARTLS) כדי להתחבר לשרת ה־"
 "LDAP. <b>(מומלץ)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:209
+#: ui/editdirectoryservicedialog.cpp:210
 #, kde-format
 msgid "Tunnel LDAP through a TLS connection"
 msgstr "לתעל את LDAP דרך חיבור TLS"
 
-#: ui/editdirectoryservicedialog.cpp:211
+#: ui/editdirectoryservicedialog.cpp:212
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1794,17 +1794,17 @@ msgstr ""
 "להשתמש בחיבור שמאובטח באבטחת TLS ודרכו יתועל החיבור לשרת ה־LDAP. <b>(לא "
 "מומלץ)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:220
+#: ui/editdirectoryservicedialog.cpp:221
 #, kde-format
 msgid "Advanced Settings"
 msgstr "הגדרות מתקדמות"
 
-#: ui/editdirectoryservicedialog.cpp:225
+#: ui/editdirectoryservicedialog.cpp:226
 #, kde-format
 msgid "Base DN:"
 msgstr "שם תחום בסיס/Base DN:"
 
-#: ui/editdirectoryservicedialog.cpp:227
+#: ui/editdirectoryservicedialog.cpp:228
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1814,12 +1814,12 @@ msgstr ""
 "<b>(בגדר רשות, בדרך כלל אפשר להשאיר ריק)</b> נא למלא את ה־base DN (שם תחום "
 "בסיס) של שרת ה־LDAP הזה כדי להגביל את החיפושים לתת־העץ הזה בספרייה."
 
-#: ui/editdirectoryservicedialog.cpp:233
+#: ui/editdirectoryservicedialog.cpp:234
 #, kde-format
 msgid "Additional flags:"
 msgstr "דגלונים נוספים:"
 
-#: ui/editdirectoryservicedialog.cpp:235
+#: ui/editdirectoryservicedialog.cpp:236
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1831,7 +1831,7 @@ msgstr ""
 "למשל, גרסאות ישנות של GnuPG משתמשות ב־<code>ldaps</code> כדי לבקש חיבור "
 "מאובטח ב־TLS."
 
-#: ui/editdirectoryservicedialog.cpp:408
+#: ui/editdirectoryservicedialog.cpp:413
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Directory Service"
@@ -1958,12 +1958,12 @@ msgctxt "@action:button"
 msgid "Change..."
 msgstr "החלפה…"
 
-#: ui/keyrequester.cpp:221 ui/keyselectiondialog.cpp:217
+#: ui/keyrequester.cpp:221 ui/keyselectiondialog.cpp:218
 #, kde-kuit-format
 msgid "<placeholder>unknown</placeholder>"
 msgstr "<placeholder>לא ידוע</placeholder>"
 
-#: ui/keyrequester.cpp:244 ui/keyselectiondialog.cpp:674
+#: ui/keyrequester.cpp:244 ui/keyselectiondialog.cpp:679
 #, kde-format
 msgid ""
 "<qt><p>An error occurred while fetching the keys from the backend:</p><p><b>"
@@ -1971,7 +1971,7 @@ msgid ""
 msgstr "<qt><p>אירעה שגיאה במשיכת המפתחות מהמנגנון:</p><p><b>%1</b></p></qt>"
 
 #: ui/keyrequester.cpp:249 ui/keyrequester.cpp:282 ui/keyrequester.cpp:304
-#: ui/keyselectiondialog.cpp:643 ui/keyselectiondialog.cpp:679
+#: ui/keyselectiondialog.cpp:648 ui/keyselectiondialog.cpp:684
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Listing Failed"
@@ -2030,135 +2030,135 @@ msgstr "%1 <%2>"
 msgid "Loading keys ..."
 msgstr "המפתחות נטענים…"
 
-#: ui/keyselectiondialog.cpp:71
+#: ui/keyselectiondialog.cpp:72
 #, kde-format
 msgid "The key is not valid."
 msgstr "המפתח שגוי."
 
-#: ui/keyselectiondialog.cpp:79
+#: ui/keyselectiondialog.cpp:80
 #, kde-format
 msgid "The key is expired."
 msgstr "תוקף המפתח פג."
 
-#: ui/keyselectiondialog.cpp:83
+#: ui/keyselectiondialog.cpp:84
 #, kde-format
 msgid "The key is revoked."
 msgstr "המפתח נשלל."
 
-#: ui/keyselectiondialog.cpp:87
+#: ui/keyselectiondialog.cpp:88
 #, kde-format
 msgid "The key is disabled."
 msgstr "המפתח מושבת."
 
-#: ui/keyselectiondialog.cpp:94
+#: ui/keyselectiondialog.cpp:95
 #, kde-format
 msgid "The key is not designated for encryption."
 msgstr "המפתח לא מיועד להצפנה."
 
-#: ui/keyselectiondialog.cpp:99
+#: ui/keyselectiondialog.cpp:100
 #, kde-format
 msgid "The key is not designated for signing."
 msgstr "המפתח לא מיועד לחתימה."
 
-#: ui/keyselectiondialog.cpp:104
+#: ui/keyselectiondialog.cpp:105
 #, kde-format
 msgid "The key is not designated for certifying."
 msgstr "המפתח לא מיועד להסכ."
 
-#: ui/keyselectiondialog.cpp:109
+#: ui/keyselectiondialog.cpp:110
 #, kde-format
 msgid "The key is not designated for authentication."
 msgstr "המפתח לא מיועד לאימות."
 
-#: ui/keyselectiondialog.cpp:115
+#: ui/keyselectiondialog.cpp:116
 #, kde-format
 msgid "The key is not secret."
 msgstr "המפתח אינו סוד."
 
-#: ui/keyselectiondialog.cpp:126 ui/keyselectiondialog.cpp:137
+#: ui/keyselectiondialog.cpp:127 ui/keyselectiondialog.cpp:138
 #, kde-format
 msgid "The key can be used."
 msgstr "אפשר להשתמש במפתח."
 
-#: ui/keyselectiondialog.cpp:131
+#: ui/keyselectiondialog.cpp:132
 #, kde-format
 msgid "The key is not trusted enough."
 msgstr "המפתח לא אמין מספיק."
 
-#: ui/keyselectiondialog.cpp:189 utils/formatting.cpp:489
+#: ui/keyselectiondialog.cpp:190 utils/formatting.cpp:489
 #, kde-format
 msgid "Key ID"
 msgstr "מזהה מפתח"
 
-#: ui/keyselectiondialog.cpp:263 ui/keyselectiondialog.cpp:265
-#: ui/keyselectiondialog.cpp:274 ui/keyselectiondialog.cpp:276
+#: ui/keyselectiondialog.cpp:264 ui/keyselectiondialog.cpp:266
+#: ui/keyselectiondialog.cpp:275 ui/keyselectiondialog.cpp:277
 #, kde-format
 msgid "unknown"
 msgstr "לא ידוע"
 
-#: ui/keyselectiondialog.cpp:263
+#: ui/keyselectiondialog.cpp:264
 #, kde-format
 msgid "OpenPGP key for <b>%1</b>"
 msgstr "מפתח OpenPGP עבור <b>%1</b>"
 
-#: ui/keyselectiondialog.cpp:265
+#: ui/keyselectiondialog.cpp:266
 #, kde-format
 msgid "S/MIME key for <b>%1</b>"
 msgstr "מפתח S/MIME עבור <b>%1</b>"
 
-#: ui/keyselectiondialog.cpp:272 utils/formatting.cpp:475
+#: ui/keyselectiondialog.cpp:273 utils/formatting.cpp:475
 #, kde-format
 msgid "Valid from"
 msgstr "תקף מ־"
 
-#: ui/keyselectiondialog.cpp:273 utils/formatting.cpp:478
+#: ui/keyselectiondialog.cpp:274 utils/formatting.cpp:478
 #, kde-format
 msgid "Valid until"
 msgstr "תקף עד"
 
-#: ui/keyselectiondialog.cpp:274
+#: ui/keyselectiondialog.cpp:275
 #, kde-format
 msgctxt "Key fingerprint"
 msgid "Fingerprint"
 msgstr "טביעת אצבע"
 
-#: ui/keyselectiondialog.cpp:276
+#: ui/keyselectiondialog.cpp:277
 #, kde-format
 msgctxt "Key issuer"
 msgid "Issuer"
 msgstr "מנפיק"
 
-#: ui/keyselectiondialog.cpp:278
+#: ui/keyselectiondialog.cpp:279
 #, kde-format
 msgctxt "Key status"
 msgid "Status"
 msgstr "מצב"
 
-#: ui/keyselectiondialog.cpp:280
+#: ui/keyselectiondialog.cpp:281
 #, kde-format
 msgctxt "Compliance of key"
 msgid "Compliance"
 msgstr "תאימות"
 
-#: ui/keyselectiondialog.cpp:420
+#: ui/keyselectiondialog.cpp:421
 #, kde-format
 msgctxt "@action:button"
 msgid "Search for &External Certificates"
 msgstr "חיפוש אחר אישורים &חיצוניים"
 
-#: ui/keyselectiondialog.cpp:434
+#: ui/keyselectiondialog.cpp:435
 #, kde-format
 msgctxt "@label:textbox"
 msgid "&Search for:"
 msgstr "&חיפוש אחר:"
 
-#: ui/keyselectiondialog.cpp:459
+#: ui/keyselectiondialog.cpp:460
 #, kde-format
 msgctxt "@option:check"
 msgid "&Remember choice"
 msgstr "ל&זכור את הבחירה"
 
-#: ui/keyselectiondialog.cpp:462
+#: ui/keyselectiondialog.cpp:463
 #, kde-format
 msgid ""
 "<qt><p>If you check this box your choice will be stored and you will not be "
@@ -2166,45 +2166,45 @@ msgid ""
 msgstr ""
 "<qt><p>סימון התיבה הזאת ישמור את הבחירה שלך והשאלה לא תופיע שוב.</p></qt>"
 
-#: ui/keyselectiondialog.cpp:476
+#: ui/keyselectiondialog.cpp:477
 #, kde-format
 msgctxt "@action:button"
 msgid "&Reread Keys"
 msgstr "לקרוא מפתחות מ&חדש"
 
-#: ui/keyselectiondialog.cpp:481
+#: ui/keyselectiondialog.cpp:482
 #, kde-format
 msgctxt "@action:button"
 msgid "&Start Certificate Manager"
 msgstr "הפעלת מ&נהל אישורים"
 
-#: ui/keyselectiondialog.cpp:641
+#: ui/keyselectiondialog.cpp:646
 #, kde-format
 msgid "No backends found for listing keys. Check your installation."
 msgstr "לא נמצאו מנגנונים להצגת מפתחות. נא לבדוק שההתקנה שלך תקינה."
 
-#: ui/keyselectiondialog.cpp:659
+#: ui/keyselectiondialog.cpp:664
 #, kde-format
 msgid "Could not start certificate manager; please check your installation."
 msgstr "לא ניתן להפעיל את מנהל האישורים, נא לבדוק שההתקנה שלך תקינה."
 
-#: ui/keyselectiondialog.cpp:661
+#: ui/keyselectiondialog.cpp:666
 #, kde-format
 msgctxt "@title:window"
 msgid "Certificate Manager Error"
 msgstr "שגיאת מנהל אישורים"
 
-#: ui/keyselectiondialog.cpp:718
+#: ui/keyselectiondialog.cpp:723
 #, kde-format
 msgid "Checking selected keys..."
 msgstr "המפתחות הנבחרים נבדקים…"
 
-#: ui/keyselectiondialog.cpp:718
+#: ui/keyselectiondialog.cpp:723
 #, kde-format
 msgid "Fetching keys..."
 msgstr "המפתחות מתקבלים…"
 
-#: ui/keyselectiondialog.cpp:750
+#: ui/keyselectiondialog.cpp:755
 #, kde-format
 msgid ""
 "<qt>One backend returned truncated output.<p>Not all available keys are "
@@ -2221,12 +2221,12 @@ msgstr[2] ""
 msgstr[3] ""
 "<qt>%1 מנגנונים החזירו פלט קטוע.<p>לא כל המפתחות הזמינים מופיעים</p></qt>"
 
-#: ui/keyselectiondialog.cpp:755
+#: ui/keyselectiondialog.cpp:760
 #, kde-format
 msgid "Key List Result"
 msgstr "תוצאת הצגת מפתחות"
 
-#: ui/keyselectiondialog.cpp:877
+#: ui/keyselectiondialog.cpp:882
 #, kde-format
 msgid "Recheck Key"
 msgstr "בדיקת מפתח מחדש"
@@ -2607,37 +2607,37 @@ msgctxt "@item:inlistbox"
 msgid "Custom reader ID or port number"
 msgstr "מזהה קורא משלך או מספר פתחה"
 
-#: ui/treeview_p.cpp:43
+#: ui/treeview_p.cpp:44
 #, kde-format
 msgctxt "@title:menu"
 msgid "View Columns"
 msgstr "הצגת עמודות"
 
-#: ui/treeview_p.cpp:76
+#: ui/treeview_p.cpp:77
 #, kde-format
 msgctxt "@title:menu title for a list of table columns to choose for sorting"
 msgid "Sort by"
 msgstr "מיון לפי"
 
-#: ui/treeview_p.cpp:90
+#: ui/treeview_p.cpp:91
 #, kde-format
 msgctxt "@title:menu"
 msgid "Sort Direction"
 msgstr "כיוון המיון"
 
-#: ui/treeview_p.cpp:91
+#: ui/treeview_p.cpp:92
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Ascending"
 msgstr "עולה"
 
-#: ui/treeview_p.cpp:99
+#: ui/treeview_p.cpp:100
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Descending"
 msgstr "יורד"
 
-#: ui/treeview_p.cpp:291
+#: ui/treeview_p.cpp:296
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy cell contents to clipboard"

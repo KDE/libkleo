@@ -1,6 +1,6 @@
 # translation of libkleopatra.po to Slovenian
 # Translation of libkleopatra.po to Slovenian
-# $Id$
+# $Id: libkleopatra6.po 1755236 2026-12-06 01:54:37Z scripty $
 # $Source$
 #
 # Gregor Rakar <gregor.rakar@kiss.si>, 2004, 2005.
@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-10-20 12:24+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -26,52 +26,52 @@ msgstr ""
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
 "X-Generator: Poedit 3.9\n"
 
-#: kleo/checksumdefinition.cpp:84
+#: kleo/checksumdefinition.cpp:85
 #, kde-format
 msgid "Error in checksum definition %1: %2"
 msgstr "Napaka v določilu %1 nadzorne vsote: %2"
 
-#: kleo/checksumdefinition.cpp:144
+#: kleo/checksumdefinition.cpp:145
 #, kde-format
 msgid "Cannot use both %f and | in '%1'"
 msgstr "V '%1' ni mogoče hkrati uporabiti %f in |"
 
-#: kleo/checksumdefinition.cpp:156
+#: kleo/checksumdefinition.cpp:157
 #, kde-format
 msgid "Quoting error in '%1' entry"
 msgstr "Napaka navajanja v vnosu '%1'"
 
-#: kleo/checksumdefinition.cpp:159
+#: kleo/checksumdefinition.cpp:160
 #, kde-format
 msgid "'%1' too complex (would need shell)"
 msgstr "'%1' je preveč zapleten (potrebna bi bila lupina)"
 
-#: kleo/checksumdefinition.cpp:163
+#: kleo/checksumdefinition.cpp:164
 #, kde-format
 msgid "'%1' entry is empty/missing"
 msgstr "Vnos '%1' je prazen ali pa manjka"
 
-#: kleo/checksumdefinition.cpp:172
+#: kleo/checksumdefinition.cpp:173
 #, kde-format
 msgid "'%1' empty or not found"
 msgstr "'%1' je prazen ali ni bil najden"
 
-#: kleo/checksumdefinition.cpp:211
+#: kleo/checksumdefinition.cpp:212
 #, kde-format
 msgid "'id' entry is empty/missing"
 msgstr "Vnos 'id' je prazen ali pa manjka"
 
-#: kleo/checksumdefinition.cpp:214
+#: kleo/checksumdefinition.cpp:215
 #, kde-format
 msgid "'output-file' entry is empty/missing"
 msgstr "Vnos 'output-file' je prazen ali pa manjka"
 
-#: kleo/checksumdefinition.cpp:217
+#: kleo/checksumdefinition.cpp:218
 #, kde-format
 msgid "'file-patterns' entry is empty/missing"
 msgstr "Vnos 'file-patterns' je prazen ali pa manjka"
 
-#: kleo/checksumdefinition.cpp:400
+#: kleo/checksumdefinition.cpp:401
 #, kde-format
 msgid "Caught unknown exception in group %1"
 msgstr "Ujeta neznana izjema v skupini %1"
@@ -1244,7 +1244,7 @@ msgstr "ni smiselno"
 #: models/useridlistmodel.cpp:86 models/useridlistmodel.cpp:87
 #: models/useridlistmodel.cpp:88 models/useridlistmodel.cpp:89
 #: models/useridlistmodel.cpp:90 models/useridlistmodel.cpp:91
-#: ui/keyselectiondialog.cpp:191 utils/formatting.cpp:461
+#: ui/keyselectiondialog.cpp:192 utils/formatting.cpp:461
 #: utils/formatting.cpp:471
 #, kde-format
 msgid "User ID"
@@ -1280,36 +1280,36 @@ msgstr "Značke"
 msgid "Trust Signature For"
 msgstr "Zaupaj podpisu za"
 
-#: ui/auditlogviewer.cpp:44
+#: ui/auditlogviewer.cpp:45
 #, kde-format
 msgctxt "@title:window"
 msgid "View GnuPG Audit Log"
 msgstr "Ogled dnevnika presoje varnosti GnuPG"
 
-#: ui/auditlogviewer.cpp:47
+#: ui/auditlogviewer.cpp:48
 #, kde-format
 msgctxt "@action:button"
 msgid "&Copy to Clipboard"
 msgstr "Kopiraj na odložišče"
 
-#: ui/auditlogviewer.cpp:52
+#: ui/auditlogviewer.cpp:53
 #, kde-format
 msgctxt "@action:button"
 msgid "&Save to Disk..."
 msgstr "&Shrani na disk..."
 
-#: ui/auditlogviewer.cpp:94
+#: ui/auditlogviewer.cpp:95
 #, kde-format
 msgid "Your system does not have support for GnuPG Audit Logs"
 msgstr "Vaš sistem ne podpira dnevnikov presoje varnosti GnuPG"
 
-#: ui/auditlogviewer.cpp:94
+#: ui/auditlogviewer.cpp:95
 #, kde-format
 msgctxt "@title:window"
 msgid "System Error"
 msgstr "Sistemska napaka"
 
-#: ui/auditlogviewer.cpp:99
+#: ui/auditlogviewer.cpp:100
 #, kde-format
 msgid ""
 "An error occurred while trying to retrieve the GnuPG Audit Log:\n"
@@ -1318,44 +1318,44 @@ msgstr ""
 "Med pridobivanjem dnevnika presoje varnosti GnuPG je prišlo do napake:\n"
 "%1"
 
-#: ui/auditlogviewer.cpp:100
+#: ui/auditlogviewer.cpp:101
 #, kde-format
 msgid "GnuPG Audit Log Error"
 msgstr "Napaka dnevnika presoje varnosti GnuPG"
 
-#: ui/auditlogviewer.cpp:104
+#: ui/auditlogviewer.cpp:105
 #, kde-format
 msgid "No GnuPG Audit Log available for this operation."
 msgstr "Za to dejanje ni na voljo dnevnika presoje varnosti GnuPG."
 
-#: ui/auditlogviewer.cpp:104
+#: ui/auditlogviewer.cpp:105
 #, kde-format
 msgctxt "@title:window"
 msgid "No GnuPG Audit Log"
 msgstr "Ni dnevnika presoje varnosti GnuPG"
 
-#: ui/auditlogviewer.cpp:110
+#: ui/auditlogviewer.cpp:111
 #, kde-format
 msgctxt "@title:window"
 msgid "GnuPG Audit Log Viewer"
 msgstr "Pregledovalnik dnevnika presoje GnuPG"
 
-#: ui/auditlogviewer.cpp:126
+#: ui/auditlogviewer.cpp:127
 #, kde-format
 msgid "Choose File to Save GnuPG Audit Log to"
 msgstr "Izberite datoteko za shranitev dnevnika presoje varnosti GnuPG"
 
-#: ui/auditlogviewer.cpp:129
+#: ui/auditlogviewer.cpp:130
 #, kde-format
 msgid "HTML files (*.html)"
 msgstr "Datoteke HTML (*.html)"
 
-#: ui/auditlogviewer.cpp:153
+#: ui/auditlogviewer.cpp:154
 #, kde-format
 msgid "Could not save to file \"%1\": %2"
 msgstr "Ni bilo mogoče shraniti v datoteko \"%1\": %2"
 
-#: ui/auditlogviewer.cpp:154
+#: ui/auditlogviewer.cpp:155
 #, kde-format
 msgctxt "@title:window"
 msgid "File Save Error"
@@ -1650,31 +1650,31 @@ msgstr "Premakni na dno"
 msgid "current attribute order"
 msgstr "trenutni vrstni red atributov"
 
-#: ui/editdirectoryservicedialog.cpp:100
+#: ui/editdirectoryservicedialog.cpp:101
 #, kde-format
 msgid "Host:"
 msgstr "Gostitelj:"
 
-#: ui/editdirectoryservicedialog.cpp:101
+#: ui/editdirectoryservicedialog.cpp:102
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter the name or IP address of the server hosting the directory service."
 msgstr "Vnesite ime ali IP naslov strežnika, ki gosti imeniško storitev."
 
-#: ui/editdirectoryservicedialog.cpp:110
+#: ui/editdirectoryservicedialog.cpp:111
 #, kde-format
 msgctxt "@info:label"
 msgid "Error: Enter a hostname in the correct format, like ldap.example.com."
 msgstr ""
 "Napaka: Vnesite ime gostitelja v pravilnem formatu kot npr. ldap.example.com."
 
-#: ui/editdirectoryservicedialog.cpp:114
+#: ui/editdirectoryservicedialog.cpp:115
 #, kde-format
 msgid "Port:"
 msgstr "Vrata:"
 
-#: ui/editdirectoryservicedialog.cpp:117
+#: ui/editdirectoryservicedialog.cpp:118
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1684,38 +1684,38 @@ msgstr ""
 "<b>(izbirno, privzeta vrednost je običajno v redu)</b> Izberite številko "
 "vrat, na katerih posluša imeniška storitev."
 
-#: ui/editdirectoryservicedialog.cpp:120
+#: ui/editdirectoryservicedialog.cpp:121
 #, kde-format
 msgid "Use default"
 msgstr "Uporabi privzeto"
 
-#: ui/editdirectoryservicedialog.cpp:126
+#: ui/editdirectoryservicedialog.cpp:127
 #, kde-format
 msgid "Authentication"
 msgstr "Overjanje"
 
-#: ui/editdirectoryservicedialog.cpp:130
+#: ui/editdirectoryservicedialog.cpp:131
 #, kde-format
 msgid "Anonymous"
 msgstr "Anonimnež"
 
-#: ui/editdirectoryservicedialog.cpp:131
+#: ui/editdirectoryservicedialog.cpp:132
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Use an anonymous LDAP server that does not require authentication."
 msgstr "Uporabite anonimni strežnik LDAP, ki ne zahteva overjanja."
 
-#: ui/editdirectoryservicedialog.cpp:137
+#: ui/editdirectoryservicedialog.cpp:138
 #, kde-format
 msgid "Authenticate via Active Directory"
 msgstr "Overite prek aktivnega imenika"
 
-#: ui/editdirectoryservicedialog.cpp:139
+#: ui/editdirectoryservicedialog.cpp:140
 #, kde-format
 msgid "Authenticate via Active Directory (requires GnuPG 2.2.28 or later)"
 msgstr "Overite prek aktivnega imenika (zahteva GnuPG 2.2.28 ali novejšega)"
 
-#: ui/editdirectoryservicedialog.cpp:142
+#: ui/editdirectoryservicedialog.cpp:143
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1725,23 +1725,23 @@ msgstr ""
 "V okolju Windows se overite na strežniku LDAP z uporabo aktivnega imenika s "
 "trenutnim uporabnikom."
 
-#: ui/editdirectoryservicedialog.cpp:147
+#: ui/editdirectoryservicedialog.cpp:148
 #, kde-format
 msgid "Authenticate with user and password"
 msgstr "Overite se z uporabnikom in geslom"
 
-#: ui/editdirectoryservicedialog.cpp:148
+#: ui/editdirectoryservicedialog.cpp:149
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Authenticate to the LDAP server with your LDAP credentials."
 msgstr "Overite se na strežniku LDAP z vašimi poverilnicami LDAP."
 
-#: ui/editdirectoryservicedialog.cpp:158
+#: ui/editdirectoryservicedialog.cpp:159
 #, kde-format
 msgid "User:"
 msgstr "Uporabnik:"
 
-#: ui/editdirectoryservicedialog.cpp:159
+#: ui/editdirectoryservicedialog.cpp:160
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1749,12 +1749,12 @@ msgid ""
 msgstr ""
 "Vnesite vašega uporabnika LDAP. Povežite DN za overjanje na strežnik LDAP."
 
-#: ui/editdirectoryservicedialog.cpp:163
+#: ui/editdirectoryservicedialog.cpp:164
 #, kde-format
 msgid "Password:"
 msgstr "Geslo:"
 
-#: ui/editdirectoryservicedialog.cpp:165
+#: ui/editdirectoryservicedialog.cpp:166
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1766,22 +1766,22 @@ msgstr ""
 "shranjeno v odprtem besedilu v nastavitveni datoteki v vašem domačem imeniku."
 "</warning>"
 
-#: ui/editdirectoryservicedialog.cpp:175
+#: ui/editdirectoryservicedialog.cpp:176
 #, kde-format
 msgid "Connection Security"
 msgstr "Varnost povezave"
 
-#: ui/editdirectoryservicedialog.cpp:177
+#: ui/editdirectoryservicedialog.cpp:178
 #, kde-format
 msgid "Connection Security (requires GnuPG 2.2.28 or later)"
 msgstr "Varnost povezave (zahteva GnuPG 2.2.28 ali novejše)"
 
-#: ui/editdirectoryservicedialog.cpp:182
+#: ui/editdirectoryservicedialog.cpp:183
 #, kde-format
 msgid "Use default connection (probably not TLS secured)"
 msgstr "Uporabi privzeto povezavo (verjetno ni zavarovana s TLS)"
 
-#: ui/editdirectoryservicedialog.cpp:184
+#: ui/editdirectoryservicedialog.cpp:185
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1792,12 +1792,12 @@ msgstr ""
 "GnuPG 2.3 in starejši odprto povezavo in ne zavarovano s TLS. <b>(Ne "
 "priporočamo)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:192
+#: ui/editdirectoryservicedialog.cpp:193
 #, kde-format
 msgid "Do not use a TLS secured connection"
 msgstr "Ne uporabljajte povezave zavarovane s TLS"
 
-#: ui/editdirectoryservicedialog.cpp:194
+#: ui/editdirectoryservicedialog.cpp:195
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1807,12 +1807,12 @@ msgstr ""
 "Uporabi odprto povezavo in ne povezave zavarovane s TLS do strežnika LDAP."
 "<b>(Ni priporočljivo)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:200
+#: ui/editdirectoryservicedialog.cpp:201
 #, kde-format
 msgid "Use TLS secured connection"
 msgstr "Uporabi povezavo zavarovano s TLS"
 
-#: ui/editdirectoryservicedialog.cpp:202
+#: ui/editdirectoryservicedialog.cpp:203
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1822,12 +1822,12 @@ msgstr ""
 "Uporabi standardno povezavo zavarovano s TLS (začeto s STARTLS za povezavo s "
 "strežnikom LDAP.<b>(Priporočljivo)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:209
+#: ui/editdirectoryservicedialog.cpp:210
 #, kde-format
 msgid "Tunnel LDAP through a TLS connection"
 msgstr "Tunel LDAP prek povezave TLS"
 
-#: ui/editdirectoryservicedialog.cpp:211
+#: ui/editdirectoryservicedialog.cpp:212
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1837,17 +1837,17 @@ msgstr ""
 "Uporabite zaščiteno povezavo TLS, preko katere je povezava s strežnikom LDAP "
 "tunelizirana. <b>(Ni priporočljivo)</b>"
 
-#: ui/editdirectoryservicedialog.cpp:220
+#: ui/editdirectoryservicedialog.cpp:221
 #, kde-format
 msgid "Advanced Settings"
 msgstr "Napredne nastavitve"
 
-#: ui/editdirectoryservicedialog.cpp:225
+#: ui/editdirectoryservicedialog.cpp:226
 #, kde-format
 msgid "Base DN:"
 msgstr "Osnovni DN:"
 
-#: ui/editdirectoryservicedialog.cpp:227
+#: ui/editdirectoryservicedialog.cpp:228
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1857,12 +1857,12 @@ msgstr ""
 "<b>(Neobvezno, je običajno lahko prazno)</b> Vnesite osnovni DN za ta "
 "strežnik LDAP in tako omejite iskanje na poddrevo imenika."
 
-#: ui/editdirectoryservicedialog.cpp:233
+#: ui/editdirectoryservicedialog.cpp:234
 #, kde-format
 msgid "Additional flags:"
 msgstr "Dodatne zastavice:"
 
-#: ui/editdirectoryservicedialog.cpp:235
+#: ui/editdirectoryservicedialog.cpp:236
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1874,7 +1874,7 @@ msgstr ""
 "Kleopatri. Na primer starejše verzije GnuPG uporabljajo <code>ldaps</code> "
 "za zahtevek za TLS varovano povezavo."
 
-#: ui/editdirectoryservicedialog.cpp:408
+#: ui/editdirectoryservicedialog.cpp:413
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Directory Service"
@@ -2001,12 +2001,12 @@ msgctxt "@action:button"
 msgid "Change..."
 msgstr "Zamenjaj..."
 
-#: ui/keyrequester.cpp:221 ui/keyselectiondialog.cpp:217
+#: ui/keyrequester.cpp:221 ui/keyselectiondialog.cpp:218
 #, kde-kuit-format
 msgid "<placeholder>unknown</placeholder>"
 msgstr "<placeholder>neznano</placeholder>"
 
-#: ui/keyrequester.cpp:244 ui/keyselectiondialog.cpp:674
+#: ui/keyrequester.cpp:244 ui/keyselectiondialog.cpp:679
 #, kde-format
 msgid ""
 "<qt><p>An error occurred while fetching the keys from the backend:</p><p><b>"
@@ -2016,7 +2016,7 @@ msgstr ""
 "b></p></qt>"
 
 #: ui/keyrequester.cpp:249 ui/keyrequester.cpp:282 ui/keyrequester.cpp:304
-#: ui/keyselectiondialog.cpp:643 ui/keyselectiondialog.cpp:679
+#: ui/keyselectiondialog.cpp:648 ui/keyselectiondialog.cpp:684
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Listing Failed"
@@ -2075,135 +2075,135 @@ msgstr "%1 <%2>"
 msgid "Loading keys ..."
 msgstr "Nalaganje ključev …"
 
-#: ui/keyselectiondialog.cpp:71
+#: ui/keyselectiondialog.cpp:72
 #, kde-format
 msgid "The key is not valid."
 msgstr "Ključ ni veljaven."
 
-#: ui/keyselectiondialog.cpp:79
+#: ui/keyselectiondialog.cpp:80
 #, kde-format
 msgid "The key is expired."
 msgstr "Ključ je potekel."
 
-#: ui/keyselectiondialog.cpp:83
+#: ui/keyselectiondialog.cpp:84
 #, kde-format
 msgid "The key is revoked."
 msgstr "Ključ je preklican."
 
-#: ui/keyselectiondialog.cpp:87
+#: ui/keyselectiondialog.cpp:88
 #, kde-format
 msgid "The key is disabled."
 msgstr "Ključ je onemogočen."
 
-#: ui/keyselectiondialog.cpp:94
+#: ui/keyselectiondialog.cpp:95
 #, kde-format
 msgid "The key is not designated for encryption."
 msgstr "Ključ ni označen za šifriranje."
 
-#: ui/keyselectiondialog.cpp:99
+#: ui/keyselectiondialog.cpp:100
 #, kde-format
 msgid "The key is not designated for signing."
 msgstr "Ključ ni označen za podpisovanje."
 
-#: ui/keyselectiondialog.cpp:104
+#: ui/keyselectiondialog.cpp:105
 #, kde-format
 msgid "The key is not designated for certifying."
 msgstr "Ključ ni označen za potrjevanje potrdil."
 
-#: ui/keyselectiondialog.cpp:109
+#: ui/keyselectiondialog.cpp:110
 #, kde-format
 msgid "The key is not designated for authentication."
 msgstr "Ključ ni označen za overitev."
 
-#: ui/keyselectiondialog.cpp:115
+#: ui/keyselectiondialog.cpp:116
 #, kde-format
 msgid "The key is not secret."
 msgstr "Ključ ni tajen."
 
-#: ui/keyselectiondialog.cpp:126 ui/keyselectiondialog.cpp:137
+#: ui/keyselectiondialog.cpp:127 ui/keyselectiondialog.cpp:138
 #, kde-format
 msgid "The key can be used."
 msgstr "Ključ lahko uporabite."
 
-#: ui/keyselectiondialog.cpp:131
+#: ui/keyselectiondialog.cpp:132
 #, kde-format
 msgid "The key is not trusted enough."
 msgstr "Ključu ni zaupano dovolj."
 
-#: ui/keyselectiondialog.cpp:189 utils/formatting.cpp:489
+#: ui/keyselectiondialog.cpp:190 utils/formatting.cpp:489
 #, kde-format
 msgid "Key ID"
 msgstr "ID ključa"
 
-#: ui/keyselectiondialog.cpp:263 ui/keyselectiondialog.cpp:265
-#: ui/keyselectiondialog.cpp:274 ui/keyselectiondialog.cpp:276
+#: ui/keyselectiondialog.cpp:264 ui/keyselectiondialog.cpp:266
+#: ui/keyselectiondialog.cpp:275 ui/keyselectiondialog.cpp:277
 #, kde-format
 msgid "unknown"
 msgstr "neznano"
 
-#: ui/keyselectiondialog.cpp:263
+#: ui/keyselectiondialog.cpp:264
 #, kde-format
 msgid "OpenPGP key for <b>%1</b>"
 msgstr "Ključ OpenPGP za <b>%1</b>"
 
-#: ui/keyselectiondialog.cpp:265
+#: ui/keyselectiondialog.cpp:266
 #, kde-format
 msgid "S/MIME key for <b>%1</b>"
 msgstr "Ključ S/MIME za <b>%1</b>"
 
-#: ui/keyselectiondialog.cpp:272 utils/formatting.cpp:475
+#: ui/keyselectiondialog.cpp:273 utils/formatting.cpp:475
 #, kde-format
 msgid "Valid from"
 msgstr "Veljaven od"
 
-#: ui/keyselectiondialog.cpp:273 utils/formatting.cpp:478
+#: ui/keyselectiondialog.cpp:274 utils/formatting.cpp:478
 #, kde-format
 msgid "Valid until"
 msgstr "Veljaven do"
 
-#: ui/keyselectiondialog.cpp:274
+#: ui/keyselectiondialog.cpp:275
 #, kde-format
 msgctxt "Key fingerprint"
 msgid "Fingerprint"
 msgstr "Prstni odtis"
 
-#: ui/keyselectiondialog.cpp:276
+#: ui/keyselectiondialog.cpp:277
 #, kde-format
 msgctxt "Key issuer"
 msgid "Issuer"
 msgstr "Izdajatelj"
 
-#: ui/keyselectiondialog.cpp:278
+#: ui/keyselectiondialog.cpp:279
 #, kde-format
 msgctxt "Key status"
 msgid "Status"
 msgstr "Stanje"
 
-#: ui/keyselectiondialog.cpp:280
+#: ui/keyselectiondialog.cpp:281
 #, kde-format
 msgctxt "Compliance of key"
 msgid "Compliance"
 msgstr "Skladnost"
 
-#: ui/keyselectiondialog.cpp:420
+#: ui/keyselectiondialog.cpp:421
 #, kde-format
 msgctxt "@action:button"
 msgid "Search for &External Certificates"
 msgstr "Išči zunanja potrdila"
 
-#: ui/keyselectiondialog.cpp:434
+#: ui/keyselectiondialog.cpp:435
 #, kde-format
 msgctxt "@label:textbox"
 msgid "&Search for:"
 msgstr "Poišči:"
 
-#: ui/keyselectiondialog.cpp:459
+#: ui/keyselectiondialog.cpp:460
 #, kde-format
 msgctxt "@option:check"
 msgid "&Remember choice"
 msgstr "Zapomni si izbi&ro"
 
-#: ui/keyselectiondialog.cpp:462
+#: ui/keyselectiondialog.cpp:463
 #, kde-format
 msgid ""
 "<qt><p>If you check this box your choice will be stored and you will not be "
@@ -2212,45 +2212,45 @@ msgstr ""
 "<qt><p>Če označite to polje, bo vaša izbira shranjena in ne boste več "
 "vprašani znova.</p></qt>"
 
-#: ui/keyselectiondialog.cpp:476
+#: ui/keyselectiondialog.cpp:477
 #, kde-format
 msgctxt "@action:button"
 msgid "&Reread Keys"
 msgstr "Znova preberi ključe"
 
-#: ui/keyselectiondialog.cpp:481
+#: ui/keyselectiondialog.cpp:482
 #, kde-format
 msgctxt "@action:button"
 msgid "&Start Certificate Manager"
 msgstr "Zaženi upravljalnika potrdil"
 
-#: ui/keyselectiondialog.cpp:641
+#: ui/keyselectiondialog.cpp:646
 #, kde-format
 msgid "No backends found for listing keys. Check your installation."
 msgstr "Ni najdenih zaledij za izpisovanje ključev. Preverite namestitev."
 
-#: ui/keyselectiondialog.cpp:659
+#: ui/keyselectiondialog.cpp:664
 #, kde-format
 msgid "Could not start certificate manager; please check your installation."
 msgstr "Ni bilo mogoče zagnati upravljalnika potrdil. Preverite namestitev."
 
-#: ui/keyselectiondialog.cpp:661
+#: ui/keyselectiondialog.cpp:666
 #, kde-format
 msgctxt "@title:window"
 msgid "Certificate Manager Error"
 msgstr "Napaka upravljalnika potrdil"
 
-#: ui/keyselectiondialog.cpp:718
+#: ui/keyselectiondialog.cpp:723
 #, kde-format
 msgid "Checking selected keys..."
 msgstr "Preverjanje izbranih ključev…"
 
-#: ui/keyselectiondialog.cpp:718
+#: ui/keyselectiondialog.cpp:723
 #, kde-format
 msgid "Fetching keys..."
 msgstr "Pridobivanje ključev …"
 
-#: ui/keyselectiondialog.cpp:750
+#: ui/keyselectiondialog.cpp:755
 #, kde-format
 msgid ""
 "<qt>One backend returned truncated output.<p>Not all available keys are "
@@ -2271,12 +2271,12 @@ msgstr[3] ""
 "<qt>%1 zaledja so vrnila skrajšan izpis.<p>Vsi razpoložljivi ključi niso "
 "prikazani.</p></qt>"
 
-#: ui/keyselectiondialog.cpp:755
+#: ui/keyselectiondialog.cpp:760
 #, kde-format
 msgid "Key List Result"
 msgstr "Rezultati izpisovanja ključev"
 
-#: ui/keyselectiondialog.cpp:877
+#: ui/keyselectiondialog.cpp:882
 #, kde-format
 msgid "Recheck Key"
 msgstr "Znova preveri ključ"
@@ -2663,37 +2663,37 @@ msgctxt "@item:inlistbox"
 msgid "Custom reader ID or port number"
 msgstr "ID bralnika po meri ali številka vrat"
 
-#: ui/treeview_p.cpp:43
+#: ui/treeview_p.cpp:44
 #, kde-format
 msgctxt "@title:menu"
 msgid "View Columns"
 msgstr "Pogled stolpcev"
 
-#: ui/treeview_p.cpp:76
+#: ui/treeview_p.cpp:77
 #, kde-format
 msgctxt "@title:menu title for a list of table columns to choose for sorting"
 msgid "Sort by"
 msgstr "Razvrsti po"
 
-#: ui/treeview_p.cpp:90
+#: ui/treeview_p.cpp:91
 #, kde-format
 msgctxt "@title:menu"
 msgid "Sort Direction"
 msgstr "Smer razvrščanja"
 
-#: ui/treeview_p.cpp:91
+#: ui/treeview_p.cpp:92
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Ascending"
 msgstr "Naraščajoče"
 
-#: ui/treeview_p.cpp:99
+#: ui/treeview_p.cpp:100
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Descending"
 msgstr "Padajoče"
 
-#: ui/treeview_p.cpp:291
+#: ui/treeview_p.cpp:296
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy cell contents to clipboard"

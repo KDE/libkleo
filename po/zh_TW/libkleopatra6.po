@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-12-02 18:22+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -21,52 +21,52 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 27.03.70\n"
 
-#: kleo/checksumdefinition.cpp:84
+#: kleo/checksumdefinition.cpp:85
 #, kde-format
 msgid "Error in checksum definition %1: %2"
 msgstr "檢查碼定義 %1 中有錯誤：%2"
 
-#: kleo/checksumdefinition.cpp:144
+#: kleo/checksumdefinition.cpp:145
 #, kde-format
 msgid "Cannot use both %f and | in '%1'"
 msgstr "在 %1 中不能同時使用 %f 與 |"
 
-#: kleo/checksumdefinition.cpp:156
+#: kleo/checksumdefinition.cpp:157
 #, kde-format
 msgid "Quoting error in '%1' entry"
 msgstr "'%1' 項目中有引號錯誤"
 
-#: kleo/checksumdefinition.cpp:159
+#: kleo/checksumdefinition.cpp:160
 #, kde-format
 msgid "'%1' too complex (would need shell)"
 msgstr "'%1' 太複雜（需要用 shell）"
 
-#: kleo/checksumdefinition.cpp:163
+#: kleo/checksumdefinition.cpp:164
 #, kde-format
 msgid "'%1' entry is empty/missing"
 msgstr "'%1' 項目不存在，或者是空的"
 
-#: kleo/checksumdefinition.cpp:172
+#: kleo/checksumdefinition.cpp:173
 #, kde-format
 msgid "'%1' empty or not found"
 msgstr "'%1' 是空的或找不到"
 
-#: kleo/checksumdefinition.cpp:211
+#: kleo/checksumdefinition.cpp:212
 #, kde-format
 msgid "'id' entry is empty/missing"
 msgstr "'id' 項目不存在，或者是空的"
 
-#: kleo/checksumdefinition.cpp:214
+#: kleo/checksumdefinition.cpp:215
 #, kde-format
 msgid "'output-file' entry is empty/missing"
 msgstr "'output-file' 項目不存在，或者是空的"
 
-#: kleo/checksumdefinition.cpp:217
+#: kleo/checksumdefinition.cpp:218
 #, kde-format
 msgid "'file-patterns' entry is empty/missing"
 msgstr "'file-patterns' 項目不存在，或者是空的"
 
-#: kleo/checksumdefinition.cpp:400
+#: kleo/checksumdefinition.cpp:401
 #, kde-format
 msgid "Caught unknown exception in group %1"
 msgstr "在群組 %1 遇到未知的例外狀況"
@@ -981,7 +981,7 @@ msgstr "不適用"
 #: models/useridlistmodel.cpp:86 models/useridlistmodel.cpp:87
 #: models/useridlistmodel.cpp:88 models/useridlistmodel.cpp:89
 #: models/useridlistmodel.cpp:90 models/useridlistmodel.cpp:91
-#: ui/keyselectiondialog.cpp:191 utils/formatting.cpp:461
+#: ui/keyselectiondialog.cpp:192 utils/formatting.cpp:461
 #: utils/formatting.cpp:471
 #, kde-format
 msgid "User ID"
@@ -1017,36 +1017,36 @@ msgstr "標籤"
 msgid "Trust Signature For"
 msgstr "為其信任簽章"
 
-#: ui/auditlogviewer.cpp:44
+#: ui/auditlogviewer.cpp:45
 #, kde-format
 msgctxt "@title:window"
 msgid "View GnuPG Audit Log"
 msgstr "檢視 GnuPG 稽核紀錄"
 
-#: ui/auditlogviewer.cpp:47
+#: ui/auditlogviewer.cpp:48
 #, kde-format
 msgctxt "@action:button"
 msgid "&Copy to Clipboard"
 msgstr "複製到剪貼簿(&C)"
 
-#: ui/auditlogviewer.cpp:52
+#: ui/auditlogviewer.cpp:53
 #, kde-format
 msgctxt "@action:button"
 msgid "&Save to Disk..."
 msgstr "儲存到磁碟(&S)..."
 
-#: ui/auditlogviewer.cpp:94
+#: ui/auditlogviewer.cpp:95
 #, kde-format
 msgid "Your system does not have support for GnuPG Audit Logs"
 msgstr "您的系統不支援 GnuPG 稽核紀錄"
 
-#: ui/auditlogviewer.cpp:94
+#: ui/auditlogviewer.cpp:95
 #, kde-format
 msgctxt "@title:window"
 msgid "System Error"
 msgstr "系統錯誤"
 
-#: ui/auditlogviewer.cpp:99
+#: ui/auditlogviewer.cpp:100
 #, kde-format
 msgid ""
 "An error occurred while trying to retrieve the GnuPG Audit Log:\n"
@@ -1055,44 +1055,44 @@ msgstr ""
 "試著取得 GnuPG 稽核紀錄時發生錯誤：\n"
 "%1"
 
-#: ui/auditlogviewer.cpp:100
+#: ui/auditlogviewer.cpp:101
 #, kde-format
 msgid "GnuPG Audit Log Error"
 msgstr "GnuPG 稽核紀錄錯誤"
 
-#: ui/auditlogviewer.cpp:104
+#: ui/auditlogviewer.cpp:105
 #, kde-format
 msgid "No GnuPG Audit Log available for this operation."
 msgstr "沒有可用的 GnuPG 稽核紀錄。"
 
-#: ui/auditlogviewer.cpp:104
+#: ui/auditlogviewer.cpp:105
 #, kde-format
 msgctxt "@title:window"
 msgid "No GnuPG Audit Log"
 msgstr "沒有 GnuPG 稽核紀錄"
 
-#: ui/auditlogviewer.cpp:110
+#: ui/auditlogviewer.cpp:111
 #, kde-format
 msgctxt "@title:window"
 msgid "GnuPG Audit Log Viewer"
 msgstr "GnuPG 稽核紀錄檢視器"
 
-#: ui/auditlogviewer.cpp:126
+#: ui/auditlogviewer.cpp:127
 #, kde-format
 msgid "Choose File to Save GnuPG Audit Log to"
 msgstr "選擇用於儲存 GnuPG 稽核紀錄的檔案"
 
-#: ui/auditlogviewer.cpp:129
+#: ui/auditlogviewer.cpp:130
 #, kde-format
 msgid "HTML files (*.html)"
 msgstr "HTML 檔案 (*.html)"
 
-#: ui/auditlogviewer.cpp:153
+#: ui/auditlogviewer.cpp:154
 #, kde-format
 msgid "Could not save to file \"%1\": %2"
 msgstr "無法儲存到檔案 \"%1\"：%2"
 
-#: ui/auditlogviewer.cpp:154
+#: ui/auditlogviewer.cpp:155
 #, kde-format
 msgctxt "@title:window"
 msgid "File Save Error"
@@ -1378,30 +1378,30 @@ msgstr "移到最下面"
 msgid "current attribute order"
 msgstr "目前的屬性順序"
 
-#: ui/editdirectoryservicedialog.cpp:100
+#: ui/editdirectoryservicedialog.cpp:101
 #, kde-format
 msgid "Host:"
 msgstr "主機："
 
-#: ui/editdirectoryservicedialog.cpp:101
+#: ui/editdirectoryservicedialog.cpp:102
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter the name or IP address of the server hosting the directory service."
 msgstr "輸入目錄服務伺服器的 IP 位址或主機名稱。"
 
-#: ui/editdirectoryservicedialog.cpp:110
+#: ui/editdirectoryservicedialog.cpp:111
 #, kde-format
 msgctxt "@info:label"
 msgid "Error: Enter a hostname in the correct format, like ldap.example.com."
 msgstr "錯誤：請輸入格式正確的主機名稱，例如 ldap.example.com。"
 
-#: ui/editdirectoryservicedialog.cpp:114
+#: ui/editdirectoryservicedialog.cpp:115
 #, kde-format
 msgid "Port:"
 msgstr "連結埠："
 
-#: ui/editdirectoryservicedialog.cpp:117
+#: ui/editdirectoryservicedialog.cpp:118
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1409,38 +1409,38 @@ msgid ""
 "the directory service is listening on."
 msgstr "<b>（選擇性的，預設值通常就可以了）</b>選擇目錄服務所監聽的連接埠。"
 
-#: ui/editdirectoryservicedialog.cpp:120
+#: ui/editdirectoryservicedialog.cpp:121
 #, kde-format
 msgid "Use default"
 msgstr "使用預設值"
 
-#: ui/editdirectoryservicedialog.cpp:126
+#: ui/editdirectoryservicedialog.cpp:127
 #, kde-format
 msgid "Authentication"
 msgstr "認證"
 
-#: ui/editdirectoryservicedialog.cpp:130
+#: ui/editdirectoryservicedialog.cpp:131
 #, kde-format
 msgid "Anonymous"
 msgstr "匿名"
 
-#: ui/editdirectoryservicedialog.cpp:131
+#: ui/editdirectoryservicedialog.cpp:132
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Use an anonymous LDAP server that does not require authentication."
 msgstr "使用一個不需要驗證的匿名 LDAP 伺服器。"
 
-#: ui/editdirectoryservicedialog.cpp:137
+#: ui/editdirectoryservicedialog.cpp:138
 #, kde-format
 msgid "Authenticate via Active Directory"
 msgstr "透過 Active Directory 認證"
 
-#: ui/editdirectoryservicedialog.cpp:139
+#: ui/editdirectoryservicedialog.cpp:140
 #, kde-format
 msgid "Authenticate via Active Directory (requires GnuPG 2.2.28 or later)"
 msgstr "透過 Active Directory 認證（需要 GnuPG 2.2.28 以上）"
 
-#: ui/editdirectoryservicedialog.cpp:142
+#: ui/editdirectoryservicedialog.cpp:143
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1449,35 +1449,35 @@ msgid ""
 msgstr ""
 "在 Windows 上，用 Active Directory 與 LDAP 伺服器作為目前使用者進行認證。"
 
-#: ui/editdirectoryservicedialog.cpp:147
+#: ui/editdirectoryservicedialog.cpp:148
 #, kde-format
 msgid "Authenticate with user and password"
 msgstr "用使用者名稱與密碼進行認證"
 
-#: ui/editdirectoryservicedialog.cpp:148
+#: ui/editdirectoryservicedialog.cpp:149
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Authenticate to the LDAP server with your LDAP credentials."
 msgstr "用您的 LDAP 帳號密碼與 LDAP 伺服器進行認證。"
 
-#: ui/editdirectoryservicedialog.cpp:158
+#: ui/editdirectoryservicedialog.cpp:159
 #, kde-format
 msgid "User:"
 msgstr "使用者："
 
-#: ui/editdirectoryservicedialog.cpp:159
+#: ui/editdirectoryservicedialog.cpp:160
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Enter your LDAP user resp. Bind DN for authenticating to the LDAP server."
 msgstr "輸入您的 LDAP 使用者等等。為了向 LDAP 伺服器認證會綁定 DN。"
 
-#: ui/editdirectoryservicedialog.cpp:163
+#: ui/editdirectoryservicedialog.cpp:164
 #, kde-format
 msgid "Password:"
 msgstr "密碼："
 
-#: ui/editdirectoryservicedialog.cpp:165
+#: ui/editdirectoryservicedialog.cpp:166
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1488,22 +1488,22 @@ msgstr ""
 "輸入您的密碼來與 LDAP 伺服器認證。<nl/><warning>該密碼會以明文儲存在您的家目"
 "錄中的一個純文字設定檔案中。</warning>"
 
-#: ui/editdirectoryservicedialog.cpp:175
+#: ui/editdirectoryservicedialog.cpp:176
 #, kde-format
 msgid "Connection Security"
 msgstr "連線安全性"
 
-#: ui/editdirectoryservicedialog.cpp:177
+#: ui/editdirectoryservicedialog.cpp:178
 #, kde-format
 msgid "Connection Security (requires GnuPG 2.2.28 or later)"
 msgstr "連線安全性 (需要 GnuPG 2.2.28 以上)"
 
-#: ui/editdirectoryservicedialog.cpp:182
+#: ui/editdirectoryservicedialog.cpp:183
 #, kde-format
 msgid "Use default connection (probably not TLS secured)"
 msgstr "使用預設連線（大概沒有使用 TLS 安全機制）"
 
-#: ui/editdirectoryservicedialog.cpp:184
+#: ui/editdirectoryservicedialog.cpp:185
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1513,12 +1513,12 @@ msgstr ""
 "使用 GnuPG 的預設值來連線到 LDAP 伺服器。GnuPG 2.3 及之前的版本會使用明文、未"
 "以 TLS 強化安全性的連線。<b>（不建議使用）</b>"
 
-#: ui/editdirectoryservicedialog.cpp:192
+#: ui/editdirectoryservicedialog.cpp:193
 #, kde-format
 msgid "Do not use a TLS secured connection"
 msgstr "不使用 TLS 安全連線"
 
-#: ui/editdirectoryservicedialog.cpp:194
+#: ui/editdirectoryservicedialog.cpp:195
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1528,12 +1528,12 @@ msgstr ""
 "使用明文而未以 TLS 強化安全性的連線來與 LDAP 伺服器進行連線。<b>（不建議使"
 "用）</b>"
 
-#: ui/editdirectoryservicedialog.cpp:200
+#: ui/editdirectoryservicedialog.cpp:201
 #, kde-format
 msgid "Use TLS secured connection"
 msgstr "使用 TLS 安全連線"
 
-#: ui/editdirectoryservicedialog.cpp:202
+#: ui/editdirectoryservicedialog.cpp:203
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1543,12 +1543,12 @@ msgstr ""
 "使用標準的 TLS 安全連線（以 STARTTLS 起始）來連線到 LDAP 伺服器。<b>（建議使"
 "用）</b>"
 
-#: ui/editdirectoryservicedialog.cpp:209
+#: ui/editdirectoryservicedialog.cpp:210
 #, kde-format
 msgid "Tunnel LDAP through a TLS connection"
 msgstr "讓 LDAP 透過 TLS 加密通道進行連線"
 
-#: ui/editdirectoryservicedialog.cpp:211
+#: ui/editdirectoryservicedialog.cpp:212
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1557,17 +1557,17 @@ msgid ""
 msgstr ""
 "透過以 TLS 保障安全的通道 (tunnel) 連線到 LDAP 伺服器。<b>（不建議使用）</b>"
 
-#: ui/editdirectoryservicedialog.cpp:220
+#: ui/editdirectoryservicedialog.cpp:221
 #, kde-format
 msgid "Advanced Settings"
 msgstr "進階設定"
 
-#: ui/editdirectoryservicedialog.cpp:225
+#: ui/editdirectoryservicedialog.cpp:226
 #, kde-format
 msgid "Base DN:"
 msgstr "基礎 DN："
 
-#: ui/editdirectoryservicedialog.cpp:227
+#: ui/editdirectoryservicedialog.cpp:228
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1577,12 +1577,12 @@ msgstr ""
 "<b>（可選，通常可以留空）</b>輸入此 LDAP 伺服器的 base DN，讓搜尋只在該目錄的"
 "子樹下執行。"
 
-#: ui/editdirectoryservicedialog.cpp:233
+#: ui/editdirectoryservicedialog.cpp:234
 #, kde-format
 msgid "Additional flags:"
 msgstr "額外旗標："
 
-#: ui/editdirectoryservicedialog.cpp:235
+#: ui/editdirectoryservicedialog.cpp:236
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1593,7 +1593,7 @@ msgstr ""
 "在此您可以輸入 Kleopatra 尚未（或不再）支援的額外旗標，像是舊版 GnuPG 所使用"
 "的 <code>ldaps</code> 旗標（用來請求 TLS 安全連線）。"
 
-#: ui/editdirectoryservicedialog.cpp:408
+#: ui/editdirectoryservicedialog.cpp:413
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Directory Service"
@@ -1720,12 +1720,12 @@ msgctxt "@action:button"
 msgid "Change..."
 msgstr "變更..."
 
-#: ui/keyrequester.cpp:221 ui/keyselectiondialog.cpp:217
+#: ui/keyrequester.cpp:221 ui/keyselectiondialog.cpp:218
 #, kde-kuit-format
 msgid "<placeholder>unknown</placeholder>"
 msgstr "<placeholder>未知</placeholder>"
 
-#: ui/keyrequester.cpp:244 ui/keyselectiondialog.cpp:674
+#: ui/keyrequester.cpp:244 ui/keyselectiondialog.cpp:679
 #, kde-format
 msgid ""
 "<qt><p>An error occurred while fetching the keys from the backend:</p><p><b>"
@@ -1733,7 +1733,7 @@ msgid ""
 msgstr "<qt><p>從後端介面 <b>%1</b> 抓取金鑰時發生錯誤。</p></qt>"
 
 #: ui/keyrequester.cpp:249 ui/keyrequester.cpp:282 ui/keyrequester.cpp:304
-#: ui/keyselectiondialog.cpp:643 ui/keyselectiondialog.cpp:679
+#: ui/keyselectiondialog.cpp:648 ui/keyselectiondialog.cpp:684
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Listing Failed"
@@ -1792,135 +1792,135 @@ msgstr "%1 <%2>"
 msgid "Loading keys ..."
 msgstr "載入金鑰中 ..."
 
-#: ui/keyselectiondialog.cpp:71
+#: ui/keyselectiondialog.cpp:72
 #, kde-format
 msgid "The key is not valid."
 msgstr "此金鑰無效。"
 
-#: ui/keyselectiondialog.cpp:79
+#: ui/keyselectiondialog.cpp:80
 #, kde-format
 msgid "The key is expired."
 msgstr "此金鑰已過期。"
 
-#: ui/keyselectiondialog.cpp:83
+#: ui/keyselectiondialog.cpp:84
 #, kde-format
 msgid "The key is revoked."
 msgstr "此金鑰已撤銷。"
 
-#: ui/keyselectiondialog.cpp:87
+#: ui/keyselectiondialog.cpp:88
 #, kde-format
 msgid "The key is disabled."
 msgstr "此金鑰已停用。"
 
-#: ui/keyselectiondialog.cpp:94
+#: ui/keyselectiondialog.cpp:95
 #, kde-format
 msgid "The key is not designated for encryption."
 msgstr "此金鑰並非用作加密。"
 
-#: ui/keyselectiondialog.cpp:99
+#: ui/keyselectiondialog.cpp:100
 #, kde-format
 msgid "The key is not designated for signing."
 msgstr "此金鑰並非用作簽章。"
 
-#: ui/keyselectiondialog.cpp:104
+#: ui/keyselectiondialog.cpp:105
 #, kde-format
 msgid "The key is not designated for certifying."
 msgstr "此金鑰並非用作保證。"
 
-#: ui/keyselectiondialog.cpp:109
+#: ui/keyselectiondialog.cpp:110
 #, kde-format
 msgid "The key is not designated for authentication."
 msgstr "此金鑰並非用作認證。"
 
-#: ui/keyselectiondialog.cpp:115
+#: ui/keyselectiondialog.cpp:116
 #, kde-format
 msgid "The key is not secret."
 msgstr "此金鑰不是私鑰。"
 
-#: ui/keyselectiondialog.cpp:126 ui/keyselectiondialog.cpp:137
+#: ui/keyselectiondialog.cpp:127 ui/keyselectiondialog.cpp:138
 #, kde-format
 msgid "The key can be used."
 msgstr "此金鑰可供使用。"
 
-#: ui/keyselectiondialog.cpp:131
+#: ui/keyselectiondialog.cpp:132
 #, kde-format
 msgid "The key is not trusted enough."
 msgstr "此金鑰不夠可信。"
 
-#: ui/keyselectiondialog.cpp:189 utils/formatting.cpp:489
+#: ui/keyselectiondialog.cpp:190 utils/formatting.cpp:489
 #, kde-format
 msgid "Key ID"
 msgstr "金鑰 ID"
 
-#: ui/keyselectiondialog.cpp:263 ui/keyselectiondialog.cpp:265
-#: ui/keyselectiondialog.cpp:274 ui/keyselectiondialog.cpp:276
+#: ui/keyselectiondialog.cpp:264 ui/keyselectiondialog.cpp:266
+#: ui/keyselectiondialog.cpp:275 ui/keyselectiondialog.cpp:277
 #, kde-format
 msgid "unknown"
 msgstr "未知"
 
-#: ui/keyselectiondialog.cpp:263
+#: ui/keyselectiondialog.cpp:264
 #, kde-format
 msgid "OpenPGP key for <b>%1</b>"
 msgstr "<b>%1</b> 的 OpenPGP 金鑰"
 
-#: ui/keyselectiondialog.cpp:265
+#: ui/keyselectiondialog.cpp:266
 #, kde-format
 msgid "S/MIME key for <b>%1</b>"
 msgstr "<b>%1</b> 的 S/MIME 金鑰"
 
-#: ui/keyselectiondialog.cpp:272 utils/formatting.cpp:475
+#: ui/keyselectiondialog.cpp:273 utils/formatting.cpp:475
 #, kde-format
 msgid "Valid from"
 msgstr "有效自"
 
-#: ui/keyselectiondialog.cpp:273 utils/formatting.cpp:478
+#: ui/keyselectiondialog.cpp:274 utils/formatting.cpp:478
 #, kde-format
 msgid "Valid until"
 msgstr "有效期限"
 
-#: ui/keyselectiondialog.cpp:274
+#: ui/keyselectiondialog.cpp:275
 #, kde-format
 msgctxt "Key fingerprint"
 msgid "Fingerprint"
 msgstr "指紋"
 
-#: ui/keyselectiondialog.cpp:276
+#: ui/keyselectiondialog.cpp:277
 #, kde-format
 msgctxt "Key issuer"
 msgid "Issuer"
 msgstr "配發者"
 
-#: ui/keyselectiondialog.cpp:278
+#: ui/keyselectiondialog.cpp:279
 #, kde-format
 msgctxt "Key status"
 msgid "Status"
 msgstr "狀態"
 
-#: ui/keyselectiondialog.cpp:280
+#: ui/keyselectiondialog.cpp:281
 #, kde-format
 msgctxt "Compliance of key"
 msgid "Compliance"
 msgstr "合規"
 
-#: ui/keyselectiondialog.cpp:420
+#: ui/keyselectiondialog.cpp:421
 #, kde-format
 msgctxt "@action:button"
 msgid "Search for &External Certificates"
 msgstr "搜尋外部憑證(&E)"
 
-#: ui/keyselectiondialog.cpp:434
+#: ui/keyselectiondialog.cpp:435
 #, kde-format
 msgctxt "@label:textbox"
 msgid "&Search for:"
 msgstr "搜尋(&S)："
 
-#: ui/keyselectiondialog.cpp:459
+#: ui/keyselectiondialog.cpp:460
 #, kde-format
 msgctxt "@option:check"
 msgid "&Remember choice"
 msgstr "記住選擇(&R)"
 
-#: ui/keyselectiondialog.cpp:462
+#: ui/keyselectiondialog.cpp:463
 #, kde-format
 msgid ""
 "<qt><p>If you check this box your choice will be stored and you will not be "
@@ -1928,45 +1928,45 @@ msgid ""
 msgstr ""
 "<qt><p>如果勾選此選項，您的選擇會被儲存起來，並且不會再詢問您。</p></qt>"
 
-#: ui/keyselectiondialog.cpp:476
+#: ui/keyselectiondialog.cpp:477
 #, kde-format
 msgctxt "@action:button"
 msgid "&Reread Keys"
 msgstr "重新讀取金鑰(&R)"
 
-#: ui/keyselectiondialog.cpp:481
+#: ui/keyselectiondialog.cpp:482
 #, kde-format
 msgctxt "@action:button"
 msgid "&Start Certificate Manager"
 msgstr "啟動憑證管理員(&S)"
 
-#: ui/keyselectiondialog.cpp:641
+#: ui/keyselectiondialog.cpp:646
 #, kde-format
 msgid "No backends found for listing keys. Check your installation."
 msgstr "找不到可列出金鑰的後端介面。請檢查您的安裝。"
 
-#: ui/keyselectiondialog.cpp:659
+#: ui/keyselectiondialog.cpp:664
 #, kde-format
 msgid "Could not start certificate manager; please check your installation."
 msgstr "無法啟動憑證管理員。請檢查安裝是否完全！"
 
-#: ui/keyselectiondialog.cpp:661
+#: ui/keyselectiondialog.cpp:666
 #, kde-format
 msgctxt "@title:window"
 msgid "Certificate Manager Error"
 msgstr "憑證管理員錯誤"
 
-#: ui/keyselectiondialog.cpp:718
+#: ui/keyselectiondialog.cpp:723
 #, kde-format
 msgid "Checking selected keys..."
 msgstr "檢查所選擇的金鑰中..."
 
-#: ui/keyselectiondialog.cpp:718
+#: ui/keyselectiondialog.cpp:723
 #, kde-format
 msgid "Fetching keys..."
 msgstr "抓取金鑰中..."
 
-#: ui/keyselectiondialog.cpp:750
+#: ui/keyselectiondialog.cpp:755
 #, kde-format
 msgid ""
 "<qt>One backend returned truncated output.<p>Not all available keys are "
@@ -1977,12 +1977,12 @@ msgid_plural ""
 msgstr[0] ""
 "<qt>%1 個後端介面傳回的輸出被截斷了。<p>所列出的金鑰並非所有的金鑰。</p></qt>"
 
-#: ui/keyselectiondialog.cpp:755
+#: ui/keyselectiondialog.cpp:760
 #, kde-format
 msgid "Key List Result"
 msgstr "列出金鑰結果"
 
-#: ui/keyselectiondialog.cpp:877
+#: ui/keyselectiondialog.cpp:882
 #, kde-format
 msgid "Recheck Key"
 msgstr "重新檢查金鑰"
@@ -2353,37 +2353,37 @@ msgctxt "@item:inlistbox"
 msgid "Custom reader ID or port number"
 msgstr "自訂讀卡機 ID 或讀卡機連結埠編號"
 
-#: ui/treeview_p.cpp:43
+#: ui/treeview_p.cpp:44
 #, kde-format
 msgctxt "@title:menu"
 msgid "View Columns"
 msgstr "檢視欄位"
 
-#: ui/treeview_p.cpp:76
+#: ui/treeview_p.cpp:77
 #, kde-format
 msgctxt "@title:menu title for a list of table columns to choose for sorting"
 msgid "Sort by"
 msgstr "排序方式"
 
-#: ui/treeview_p.cpp:90
+#: ui/treeview_p.cpp:91
 #, kde-format
 msgctxt "@title:menu"
 msgid "Sort Direction"
 msgstr "排序方向："
 
-#: ui/treeview_p.cpp:91
+#: ui/treeview_p.cpp:92
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Ascending"
 msgstr "遞增"
 
-#: ui/treeview_p.cpp:99
+#: ui/treeview_p.cpp:100
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Descending"
 msgstr "遞減"
 
-#: ui/treeview_p.cpp:291
+#: ui/treeview_p.cpp:296
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy cell contents to clipboard"
