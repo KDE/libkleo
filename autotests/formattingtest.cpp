@@ -244,7 +244,7 @@ public:
 
     QString maskDateAndTime(QString text) const
     {
-        static const QString datePattern = u"[0-9]{1,4}[-/][0-9]{1,2}[-/][0-9]{1,4}"_s;
+        static const QString datePattern = u"[0-9]{1,4}[-/.][0-9]{1,2}[-/.][0-9]{1,4}"_s;
         // we use \W (any non-word character) instead of \s for matching trailing AM/PM because \s doesn't match \u202F (Narrow No-Break Space)
         static const QString timePattern = u"[0-9]{1,2}:[0-9]{2}(?::[0-9]{2})?(?:\\W[AP]M)?"_s;
         static const QRegularExpression dateTimeRegExp{datePattern + u' ' + timePattern};
@@ -262,6 +262,7 @@ private Q_SLOTS:
     void test_maskDateAndTime()
     {
         QCOMPARE(maskDateAndTime(u"07/05/26 05:07"_s), u"DATETIME"_s);
+        QCOMPARE(maskDateAndTime(u"24.09.2024 05:07"_s), u"DATETIME"_s);
         QCOMPARE(maskDateAndTime(u"7/5/26"_s), u"DATE"_s);
         QCOMPARE(maskDateAndTime(u"07/05/2026"_s), u"DATE"_s);
         QCOMPARE(maskDateAndTime(u"2026-05-07"_s), u"DATE"_s);
