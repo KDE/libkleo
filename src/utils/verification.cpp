@@ -58,7 +58,11 @@ Kleo::SignatureData Kleo::assessSignature(const GpgME::Signature &sig, const QSt
     } else if ((sig.summary() & GpgME::Signature::KeyMissing)) {
         sigData.status = SignatureStatus::KeyMissing;
     } else if (sig.status().isSuccess()) {
-        sigData.status = SignatureStatus::ValidButNotFullyTrusted;
+        if (sigData.userID.origin() == GpgME::Key::OriginWKD) {
+            sigData.status = SignatureStatus::ValidButOnlyWKDTrust;
+        } else {
+            sigData.status = SignatureStatus::ValidButNotFullyTrusted;
+        }
     } else if (sig.status().code() == GPG_ERR_SIG_EXPIRED) {
         sigData.status = SignatureStatus::ValidButSignatureExpired;
     } else if (sig.status().code() == GPG_ERR_KEY_EXPIRED) {

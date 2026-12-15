@@ -1699,6 +1699,13 @@ QString Kleo::Formatting::prettySignature(const GpgME::Signature &sig, const QSt
     }
     case SignatureStatus::KeyMissing:
         return text + i18n("You can search the certificate on a keyserver or import it from a file.");
+    case SignatureStatus::ValidButOnlyWKDTrust: {
+        return text
+            + i18nc("@info",
+                    "Technically, signature and data match, but the signing certificate is not marked as trusted. It was obtained from a "
+                    "Web Key Directory (WKD), which suggests it belongs to a person controlling this email address. However, there is no further "
+                    "assurance that this matches the signer's real identity.");
+    }
     case SignatureStatus::ValidButNotFullyTrusted: {
         if ((sigData.sig.validity() == GpgME::Signature::Validity::Undefined) //
             || (sigData.sig.validity() == GpgME::Signature::Validity::Unknown)) {
@@ -1823,6 +1830,14 @@ static QString prettySignature(const Kleo::SignatureData &sigData, SignatureCont
         }
         return text;
     }
+    case SignatureStatus::ValidButOnlyWKDTrust: {
+        const QString reason = (context == SignatureContext::Message)
+            ? i18nc("@info", "There is limited trust that the message originates from the stated source.")
+            : i18nc("@info", "There is limited trust that the data originates from the stated source.");
+        return reason + "<br/>"_L1 //
+            + renderSignedByOn(sigData.sig, sigData.key, sigData.userID) //
+            + renderSignatureCompliance(sigData.sig);
+    }
     case SignatureStatus::ValidButNotFullyTrusted: {
         const QString reason = (context == SignatureContext::Message)
             ? i18nc("@info", "It cannot be verified whether the message originates from the stated source.")
@@ -1897,6 +1912,18 @@ static QStringList explanationsForSignature(Kleo::SignatureStatus status, Signat
         }
     case SignatureStatus::ValidAndFullyTrusted:
         return {};
+    case SignatureStatus::ValidButOnlyWKDTrust:
+        if (context == SignatureContext::Message) {
+            return {i18nc("@info",
+                          "Technically, signature and message match, but the signing certificate is not marked as trusted. It was obtained from a "
+                          "Web Key Directory (WKD), which suggests it belongs to a person controlling this email address. However, there is no further "
+                          "assurance that this matches the sender's real identity.")};
+        } else {
+            return {i18nc("@info",
+                          "Technically, signature and data match, but the signing certificate is not marked as trusted. It was obtained from a "
+                          "Web Key Directory (WKD), which suggests it belongs to a person controlling this email address. However, there is no further "
+                          "assurance that this matches the signer's real identity.")};
+        }
     case SignatureStatus::ValidButNotFullyTrusted:
         if (context == SignatureContext::Message) {
             return {i18nc("@info",
@@ -1980,6 +2007,7 @@ static QString guidanceForSignature(Kleo::SignatureStatus status, GpgME::Protoco
             : i18nc("@info", "Look for the certificate on a server or ask the sender for it. After importing the certificate, verify the data again.");
     case SignatureStatus::ValidAndFullyTrusted:
         return {};
+    case SignatureStatus::ValidButOnlyWKDTrust:
     case SignatureStatus::ValidButNotFullyTrusted:
         if (context == SignatureContext::Message) {
             return (protocol == GpgME::OpenPGP) //

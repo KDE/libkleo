@@ -465,6 +465,10 @@ private Q_SLOTS:
             << u"The data cannot be trusted. Reason: The signature cannot be verified because the corresponding certificate is not available. The signing "
                "certificate’s fingerprint is <a href=\"certificate:C8C6053CA0018BCB1C0D3C1AF9F33E35E1C16A17\">"
                "C8C6 053C A001 8BCB 1C0D  3C1A F9F3 3E35 E1C1 6A17</a>."_s;
+        QTest::newRow("key-wkd")
+            << Signature::Summary::None << GPG_ERR_NO_ERROR << Signature::Validity::Unknown << SignatureStatus::ValidButOnlyWKDTrust
+            << u"There is limited trust that the data originates from the stated source.<br/>"
+               "Signed by <a href=\"key:5034993D0E6A05BC07B58A7E67DEFC005D52D6A1\">Imported from WKD &lt;wkd@external.org&gt; (DATE)</a> on DATETIME."_s;
 #if GPGME_VERSION_NUMBER >= 0x020103
         if (GpgME::engineInfo(GpgME::GpgEngine).engineVersion() >= "2.5.22") {
             QTest::newRow("signature-bad")
@@ -551,6 +555,10 @@ private Q_SLOTS:
             << u"The message cannot be trusted. Reason: The signature cannot be verified because the corresponding certificate is not available. The signing "
                "certificate’s fingerprint is <a href=\"certificate:C8C6053CA0018BCB1C0D3C1AF9F33E35E1C16A17\">"
                "C8C6 053C A001 8BCB 1C0D  3C1A F9F3 3E35 E1C1 6A17</a>."_s;
+        QTest::newRow("key-wkd")
+            << Signature::Summary::None << GPG_ERR_NO_ERROR << Signature::Validity::Unknown << SignatureStatus::ValidButOnlyWKDTrust
+            << u"There is limited trust that the message originates from the stated source.<br/>"
+               "Signed by <a href=\"key:5034993D0E6A05BC07B58A7E67DEFC005D52D6A1\">Imported from WKD &lt;wkd@external.org&gt; (DATE)</a> on DATETIME."_s;
 #if GPGME_VERSION_NUMBER >= 0x020103
         if (GpgME::engineInfo(GpgME::GpgEngine).engineVersion() >= "2.5.22") {
             QTest::newRow("signature-bad")
@@ -723,6 +731,12 @@ private Q_SLOTS:
             << SignatureStatus::KeyMissing
             << QStringList{u"The signing certificate is not present in your certificate list, but it is needed to verify the data."_s};
         QTest::newRow("ValidAndFullyTrusted") << SignatureStatus::ValidAndFullyTrusted << QStringList{};
+        QTest::newRow("ValidButOnlyWKDTrust") //
+            << SignatureStatus::ValidButOnlyWKDTrust
+            << QStringList{
+                   u"Technically, signature and data match, but the signing certificate is not marked as trusted. It was obtained from a "
+                   "Web Key Directory (WKD), which suggests it belongs to a person controlling this email address. However, there is no further "
+                   "assurance that this matches the signer's real identity."_s};
         QTest::newRow("ValidButNotFullyTrusted") //
             << SignatureStatus::ValidButNotFullyTrusted
             << QStringList{
@@ -771,6 +785,12 @@ private Q_SLOTS:
             << SignatureStatus::KeyMissing
             << QStringList{u"The signing certificate is not present in your certificate list, but it is needed to verify the message."_s};
         QTest::newRow("ValidAndFullyTrusted") << SignatureStatus::ValidAndFullyTrusted << QStringList{};
+        QTest::newRow("ValidButOnlyWKDTrust") //
+            << SignatureStatus::ValidButOnlyWKDTrust
+            << QStringList{
+                   u"Technically, signature and message match, but the signing certificate is not marked as trusted. It was obtained from a "
+                   "Web Key Directory (WKD), which suggests it belongs to a person controlling this email address. However, there is no further "
+                   "assurance that this matches the sender's real identity."_s};
         QTest::newRow("ValidButNotFullyTrusted") //
             << SignatureStatus::ValidButNotFullyTrusted
             << QStringList{
@@ -820,6 +840,8 @@ private Q_SLOTS:
             << SignatureStatus::KeyMissing << GpgME::OpenPGP
             << u"Look for the certificate on a server or ask the sender for it. After importing the certificate, verify the data again."_s;
         QTest::newRow("ValidAndFullyTrusted OpenPGP") << SignatureStatus::ValidAndFullyTrusted << GpgME::OpenPGP << QString{};
+        QTest::newRow("ValidButOnlyWKDTrust OpenPGP") //
+            << SignatureStatus::ValidButOnlyWKDTrust << GpgME::OpenPGP << u"Verify the certificate’s fingerprint and certify it. Then verify the data again."_s;
         QTest::newRow("ValidButNotFullyTrusted OpenPGP") //
             << SignatureStatus::ValidButNotFullyTrusted << GpgME::OpenPGP
             << u"Verify the certificate’s fingerprint and certify it. Then verify the data again."_s;

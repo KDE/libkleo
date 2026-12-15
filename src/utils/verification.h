@@ -28,6 +28,7 @@ enum class SignatureStatus {
     ValidButSignerUntrustworthy, // Good signature with key flagged as untrustworthy (== must not be trusted)
     Invalid, // Signature does not match the data
     OtherError, // Another error occurred while checking the signature
+    ValidButOnlyWKDTrust, // Good signature made with a key orginating from WKD (but not actively certified)
 };
 
 struct SignatureData {
