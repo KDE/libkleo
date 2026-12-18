@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-18 01:06+0000\n"
 "PO-Revision-Date: 2026-08-20 21:27+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -1814,7 +1814,7 @@ msgctxt "@label label text (required)"
 msgid "%1 (required)"
 msgstr "%1 (Requis)"
 
-#: ui/formtextinput.cpp:126 utils/formatting.cpp:1867
+#: ui/formtextinput.cpp:126 utils/formatting.cpp:1882
 #, kde-format
 msgctxt "@info"
 msgid "Error: %1"
@@ -3676,8 +3676,8 @@ msgstr "Erreur système"
 msgid "Bad signature"
 msgstr "Signature incorrecte"
 
-#: utils/formatting.cpp:1694 utils/formatting.cpp:1758
-#: utils/formatting.cpp:1865
+#: utils/formatting.cpp:1694 utils/formatting.cpp:1765
+#: utils/formatting.cpp:1880
 #, kde-format
 msgid "The signature is invalid: %1"
 msgstr "La signature est non valable : %1"
@@ -3689,7 +3689,25 @@ msgstr ""
 "Vous pouvez rechercher le certificat sur un serveur de clés ou l'importer à "
 "partir d'un fichier."
 
-#: utils/formatting.cpp:1707 utils/formatting.cpp:1717
+#: utils/formatting.cpp:1705 utils/formatting.cpp:1923
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Technically, signature and data match, but the signing certificate is not "
+#| "marked as trusted. Therefore the data cannot be trusted to originate from "
+#| "the stated source."
+msgctxt "@info"
+msgid ""
+"Technically, signature and data match, but the signing certificate is not "
+"marked as trusted. It was obtained from a Web Key Directory (WKD), which "
+"suggests it belongs to a person controlling this email address. However, "
+"there is no further assurance that this matches the signer's real identity."
+msgstr ""
+"Techniquement, la signature et les données correspondent. Mais, le "
+"certificat de signature n'est pas marqué comme fiable. Par conséquent, on ne "
+"peut donc pas faire confiance aux données provenant de la source indiquée."
+
+#: utils/formatting.cpp:1714 utils/formatting.cpp:1724
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3699,7 +3717,7 @@ msgstr ""
 "La clé utilisée est valable mais la clé utilisée n'est pas certifiée par "
 "vous ou par aucune autre personne de confiance."
 
-#: utils/formatting.cpp:1709 utils/formatting.cpp:1748
+#: utils/formatting.cpp:1716 utils/formatting.cpp:1755
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3710,8 +3728,8 @@ msgstr ""
 "une autorité de certification digne de confiance ou l'autorité de "
 "certification est inconnue."
 
-#: utils/formatting.cpp:1712 utils/formatting.cpp:1732
-#: utils/formatting.cpp:1751
+#: utils/formatting.cpp:1719 utils/formatting.cpp:1739
+#: utils/formatting.cpp:1758
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3721,7 +3739,7 @@ msgstr ""
 "<strong>Avertissement :</strong>Il n'y a aucune indication que la signature "
 "appartienne à la personne propriétaire."
 
-#: utils/formatting.cpp:1718 utils/formatting.cpp:1728
+#: utils/formatting.cpp:1725 utils/formatting.cpp:1735
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3731,13 +3749,13 @@ msgstr ""
 "<strong>Avertissement :</strong> Il n'est pas certain que la signature "
 "appartienne à la personne propriétaire."
 
-#: utils/formatting.cpp:1724
+#: utils/formatting.cpp:1731
 #, kde-format
 msgctxt "@info"
 msgid "The signature is valid but it has expired."
 msgstr "La signature est valable mais elle a expiré."
 
-#: utils/formatting.cpp:1726 utils/formatting.cpp:1730
+#: utils/formatting.cpp:1733 utils/formatting.cpp:1737
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3747,19 +3765,19 @@ msgstr ""
 "La signature est valable mais a expirée et la clé utilisée est non certifiée "
 "par vous ou par aucune autre personne de confiance."
 
-#: utils/formatting.cpp:1741
+#: utils/formatting.cpp:1748
 #, kde-format
 msgctxt "@info"
 msgid "The signature is valid but the used key has expired."
 msgstr "La signature est valable mais la clé utilisée a expiré."
 
-#: utils/formatting.cpp:1743
+#: utils/formatting.cpp:1750
 #, kde-format
 msgctxt "@info"
 msgid "The signature is valid but the used key has been revoked."
 msgstr "La signature est valable mais la clé utilisée a été révoquée."
 
-#: utils/formatting.cpp:1744
+#: utils/formatting.cpp:1751
 #, kde-format
 msgctxt "@info"
 msgid "<strong>Warning:</strong> This could mean that the signature is forged."
@@ -3767,7 +3785,7 @@ msgstr ""
 "<strong>Avertissement :</strong> Cela pourrait signifier que la signature "
 "est falsifiée."
 
-#: utils/formatting.cpp:1746
+#: utils/formatting.cpp:1753
 #, kde-format
 msgctxt "@info"
 msgid "The used key is not certified by you or any trusted person."
@@ -3775,7 +3793,7 @@ msgstr ""
 "La clé utilisée est non certifiée par vous ou par aucune autre personne de "
 "confiance."
 
-#: utils/formatting.cpp:1777
+#: utils/formatting.cpp:1784
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -3789,7 +3807,7 @@ msgstr ""
 "La vérification de la signature a réussi : les données et la signature "
 "correspondent et le certificat est valide et fiable."
 
-#: utils/formatting.cpp:1778
+#: utils/formatting.cpp:1785
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3799,7 +3817,7 @@ msgstr ""
 "La vérification de la signature a réussi : les données et la signature "
 "correspondent et le certificat est valide et fiable."
 
-#: utils/formatting.cpp:1787
+#: utils/formatting.cpp:1794
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid "Data and signature do not match."
@@ -3807,16 +3825,16 @@ msgctxt "@info"
 msgid "Message and signature do not match."
 msgstr "Les données et la signature ne correspondent pas."
 
-#: utils/formatting.cpp:1789 utils/formatting.cpp:1795
+#: utils/formatting.cpp:1796 utils/formatting.cpp:1802
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate must not be trusted."
 msgstr ""
 "Ce certificat de signature ne devrait pas être considéré comme de confiance."
 
-#: utils/formatting.cpp:1790 utils/formatting.cpp:1810
-#: utils/formatting.cpp:1830 utils/formatting.cpp:1838
-#: utils/formatting.cpp:1846 utils/formatting.cpp:1854
+#: utils/formatting.cpp:1797 utils/formatting.cpp:1817
+#: utils/formatting.cpp:1845 utils/formatting.cpp:1853
+#: utils/formatting.cpp:1861 utils/formatting.cpp:1869
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid "The data cannot be trusted. Reason: %1"
@@ -3824,33 +3842,33 @@ msgctxt "@info"
 msgid "The message cannot be trusted. Reason: %1"
 msgstr "Il est impossible d'avoir confiance dans ces données. Raison : %1"
 
-#: utils/formatting.cpp:1793
+#: utils/formatting.cpp:1800
 #, kde-format
 msgctxt "@info"
 msgid "Data and signature do not match."
 msgstr "Les données et la signature ne correspondent pas."
 
-#: utils/formatting.cpp:1796 utils/formatting.cpp:1811
-#: utils/formatting.cpp:1831 utils/formatting.cpp:1839
-#: utils/formatting.cpp:1847 utils/formatting.cpp:1855
+#: utils/formatting.cpp:1803 utils/formatting.cpp:1818
+#: utils/formatting.cpp:1846 utils/formatting.cpp:1854
+#: utils/formatting.cpp:1862 utils/formatting.cpp:1870
 #, kde-format
 msgctxt "@info"
 msgid "The data cannot be trusted. Reason: %1"
 msgstr "Il est impossible d'avoir confiance dans ces données. Raison : %1"
 
-#: utils/formatting.cpp:1800
+#: utils/formatting.cpp:1807
 #, kde-format
 msgctxt "@info"
 msgid "The signature claims to be from %1 and is dated %2."
 msgstr "La signature prétend provenir de %1 et être datée de %2."
 
-#: utils/formatting.cpp:1804
+#: utils/formatting.cpp:1811
 #, kde-format
 msgctxt "@info"
 msgid "The signature claims to be from %1."
 msgstr "La signature se prétend provenir de %1."
 
-#: utils/formatting.cpp:1809
+#: utils/formatting.cpp:1816
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3860,13 +3878,13 @@ msgstr ""
 "Il est impossible de vérifier la signature car le certificat correspondant "
 "est indisponible."
 
-#: utils/formatting.cpp:1815
+#: utils/formatting.cpp:1822
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate’s fingerprint is %1."
 msgstr "L'empreinte numérique du certificat de signature est %1."
 
-#: utils/formatting.cpp:1820
+#: utils/formatting.cpp:1827
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate’s serial number and issuer are %1."
@@ -3874,7 +3892,30 @@ msgstr ""
 "Le numéro de série du certificat de signature et son entité émettrice sont "
 "%1."
 
-#: utils/formatting.cpp:1828
+#: utils/formatting.cpp:1835
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "It cannot be verified whether the data originates from the stated source."
+msgctxt "@info"
+msgid ""
+"There is limited trust that the message originates from the stated source."
+msgstr ""
+"Il est impossible de vérifier si les données proviennent de la source "
+"indiquée."
+
+#: utils/formatting.cpp:1836
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "It cannot be verified whether the data originates from the stated source."
+msgctxt "@info"
+msgid "There is limited trust that the data originates from the stated source."
+msgstr ""
+"Il est impossible de vérifier si les données proviennent de la source "
+"indiquée."
+
+#: utils/formatting.cpp:1843
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -3886,7 +3927,7 @@ msgstr ""
 "Il est impossible de vérifier si les données proviennent de la source "
 "indiquée."
 
-#: utils/formatting.cpp:1829
+#: utils/formatting.cpp:1844
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3895,25 +3936,25 @@ msgstr ""
 "Il est impossible de vérifier si les données proviennent de la source "
 "indiquée."
 
-#: utils/formatting.cpp:1837
+#: utils/formatting.cpp:1852
 #, kde-format
 msgctxt "@info"
 msgid "The signature has expired."
 msgstr "La signature a expiré."
 
-#: utils/formatting.cpp:1845
+#: utils/formatting.cpp:1860
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate has expired."
 msgstr "Le certificat de signature a expiré."
 
-#: utils/formatting.cpp:1853
+#: utils/formatting.cpp:1868
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate has been revoked."
 msgstr "Le certificat de signature a été révoqué."
 
-#: utils/formatting.cpp:1894
+#: utils/formatting.cpp:1909
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -3927,7 +3968,7 @@ msgstr ""
 "Le certificat de signature est absent de votre liste de certificats. Mais, "
 "il est nécessaire pour la vérification des données."
 
-#: utils/formatting.cpp:1896
+#: utils/formatting.cpp:1911
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3937,7 +3978,25 @@ msgstr ""
 "Le certificat de signature est absent de votre liste de certificats. Mais, "
 "il est nécessaire pour la vérification des données."
 
-#: utils/formatting.cpp:1903
+#: utils/formatting.cpp:1918
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Technically, signature and data match, but the signing certificate is not "
+#| "marked as trusted. Therefore the data cannot be trusted to originate from "
+#| "the stated source."
+msgctxt "@info"
+msgid ""
+"Technically, signature and message match, but the signing certificate is not "
+"marked as trusted. It was obtained from a Web Key Directory (WKD), which "
+"suggests it belongs to a person controlling this email address. However, "
+"there is no further assurance that this matches the sender's real identity."
+msgstr ""
+"Techniquement, la signature et les données correspondent. Mais, le "
+"certificat de signature n'est pas marqué comme fiable. Par conséquent, on ne "
+"peut donc pas faire confiance aux données provenant de la source indiquée."
+
+#: utils/formatting.cpp:1930
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -3954,7 +4013,7 @@ msgstr ""
 "certificat de signature n'est pas marqué comme fiable. Par conséquent, on ne "
 "peut donc pas faire confiance aux données provenant de la source indiquée."
 
-#: utils/formatting.cpp:1907
+#: utils/formatting.cpp:1934
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3966,7 +4025,7 @@ msgstr ""
 "certificat de signature n'est pas marqué comme fiable. Par conséquent, on ne "
 "peut donc pas faire confiance aux données provenant de la source indiquée."
 
-#: utils/formatting.cpp:1915
+#: utils/formatting.cpp:1942
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -3983,7 +4042,7 @@ msgstr ""
 "confiance dans le certificat. On ne peut donc faire confiance aux données. "
 "Techniquement, la signature et les données correspondent."
 
-#: utils/formatting.cpp:1917
+#: utils/formatting.cpp:1944
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -3997,7 +4056,7 @@ msgstr ""
 "Si le certificat était valide et approuvé lorsque vous avez reçu les "
 "données, celles-ci sont probablement valables."
 
-#: utils/formatting.cpp:1920
+#: utils/formatting.cpp:1947
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4009,7 +4068,7 @@ msgstr ""
 "confiance dans le certificat. On ne peut donc faire confiance aux données. "
 "Techniquement, la signature et les données correspondent."
 
-#: utils/formatting.cpp:1922
+#: utils/formatting.cpp:1949
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4019,7 +4078,7 @@ msgstr ""
 "Si le certificat était valide et approuvé lorsque vous avez reçu les "
 "données, celles-ci sont probablement valables."
 
-#: utils/formatting.cpp:1927
+#: utils/formatting.cpp:1954
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -4036,7 +4095,7 @@ msgstr ""
 "désormais être utilisé par un tiers. On ne peut donc faire confiance aux "
 "données. Techniquement, la signature et les données correspondent."
 
-#: utils/formatting.cpp:1930
+#: utils/formatting.cpp:1957
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -4051,7 +4110,7 @@ msgstr ""
 "était encore valable et fiable. Si tel est le cas, les données pourraient "
 "être valables."
 
-#: utils/formatting.cpp:1934
+#: utils/formatting.cpp:1961
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4063,7 +4122,7 @@ msgstr ""
 "désormais être utilisé par un tiers. On ne peut donc faire confiance aux "
 "données. Techniquement, la signature et les données correspondent."
 
-#: utils/formatting.cpp:1937
+#: utils/formatting.cpp:1964
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4074,7 +4133,7 @@ msgstr ""
 "était encore valable et fiable. Si tel est le cas, les données pourraient "
 "être valables."
 
-#: utils/formatting.cpp:1945
+#: utils/formatting.cpp:1972
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -4095,7 +4154,7 @@ msgstr ""
 "données, éventuellement par un client de messagerie) ou intentionnellement "
 "(Manipulation délibérée)."
 
-#: utils/formatting.cpp:1950
+#: utils/formatting.cpp:1977
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4110,7 +4169,7 @@ msgstr ""
 "données, éventuellement par un client de messagerie) ou intentionnellement "
 "(Manipulation délibérée)."
 
-#: utils/formatting.cpp:1979
+#: utils/formatting.cpp:2006
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -4125,7 +4184,7 @@ msgstr ""
 "demander à l'expéditeur, puis vérifier à nouveau les données après avoir "
 "importé le certificat."
 
-#: utils/formatting.cpp:1980
+#: utils/formatting.cpp:2007
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -4140,7 +4199,7 @@ msgstr ""
 "demander à l'expéditeur, puis vérifier à nouveau les données après avoir "
 "importé le certificat."
 
-#: utils/formatting.cpp:1986
+#: utils/formatting.cpp:2014
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -4154,7 +4213,7 @@ msgstr ""
 "Vérifiez l'empreinte digitale du certificat et certifiez-la. Vérifiez "
 "ensuite à nouveau les données."
 
-#: utils/formatting.cpp:1987
+#: utils/formatting.cpp:2015
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -4168,7 +4227,7 @@ msgstr ""
 "Vérifiez l'empreinte digitale « Root-CA » du certificat et faites-lui "
 "confiance. Vérifiez ensuite à nouveau les données."
 
-#: utils/formatting.cpp:1990
+#: utils/formatting.cpp:2018
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4178,7 +4237,7 @@ msgstr ""
 "Vérifiez l'empreinte digitale du certificat et certifiez-la. Vérifiez "
 "ensuite à nouveau les données."
 
-#: utils/formatting.cpp:1991
+#: utils/formatting.cpp:2019
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4188,7 +4247,7 @@ msgstr ""
 "Vérifiez l'empreinte digitale « Root-CA » du certificat et faites-lui "
 "confiance. Vérifiez ensuite à nouveau les données."
 
-#: utils/formatting.cpp:1999
+#: utils/formatting.cpp:2027
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -4203,7 +4262,7 @@ msgstr ""
 "demander à l'expéditeur, puis vérifier à nouveau les données après avoir "
 "importé le certificat."
 
-#: utils/formatting.cpp:2001 utils/formatting.cpp:2014
+#: utils/formatting.cpp:2029 utils/formatting.cpp:2042
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -4218,7 +4277,7 @@ msgstr ""
 "situation et, si nécessaire, demander lui de renvoyer les données signées "
 "avec un certificat en cours de validité."
 
-#: utils/formatting.cpp:2006
+#: utils/formatting.cpp:2034
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -4233,7 +4292,7 @@ msgstr ""
 "demander à l'expéditeur, puis vérifier à nouveau les données après avoir "
 "importé le certificat."
 
-#: utils/formatting.cpp:2008 utils/formatting.cpp:2018
+#: utils/formatting.cpp:2036 utils/formatting.cpp:2046
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4244,7 +4303,7 @@ msgstr ""
 "situation et, si nécessaire, demander lui de renvoyer les données signées "
 "avec un certificat en cours de validité."
 
-#: utils/formatting.cpp:2022
+#: utils/formatting.cpp:2050
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid "Ask the sender to resend the data."
@@ -4252,7 +4311,7 @@ msgctxt "@info"
 msgid "Ask the sender to resend the message."
 msgstr "Demandez à l'expéditeur de renvoyer les données."
 
-#: utils/formatting.cpp:2023
+#: utils/formatting.cpp:2051
 #, kde-format
 msgctxt "@info"
 msgid "Ask the sender to resend the data."

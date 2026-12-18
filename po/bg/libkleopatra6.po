@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-18 01:06+0000\n"
 "PO-Revision-Date: 2026-10-22 19:56+0200\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -1757,7 +1757,7 @@ msgctxt "@label label text (required)"
 msgid "%1 (required)"
 msgstr "%1 (задължителен)"
 
-#: ui/formtextinput.cpp:126 utils/formatting.cpp:1867
+#: ui/formtextinput.cpp:126 utils/formatting.cpp:1882
 #, kde-format
 msgctxt "@info"
 msgid "Error: %1"
@@ -3587,8 +3587,8 @@ msgstr "Системна грешка"
 msgid "Bad signature"
 msgstr "Лош подпис"
 
-#: utils/formatting.cpp:1694 utils/formatting.cpp:1758
-#: utils/formatting.cpp:1865
+#: utils/formatting.cpp:1694 utils/formatting.cpp:1765
+#: utils/formatting.cpp:1880
 #, kde-format
 msgid "The signature is invalid: %1"
 msgstr "Подписът е невалиден: %1"
@@ -3600,7 +3600,25 @@ msgstr ""
 "Можете да търсите сертификата на сървър на ключове или да го импортирате от "
 "файл."
 
-#: utils/formatting.cpp:1707 utils/formatting.cpp:1717
+#: utils/formatting.cpp:1705 utils/formatting.cpp:1923
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Technically, signature and data match, but the signing certificate is not "
+#| "marked as trusted. Therefore the data cannot be trusted to originate from "
+#| "the stated source."
+msgctxt "@info"
+msgid ""
+"Technically, signature and data match, but the signing certificate is not "
+"marked as trusted. It was obtained from a Web Key Directory (WKD), which "
+"suggests it belongs to a person controlling this email address. However, "
+"there is no further assurance that this matches the signer's real identity."
+msgstr ""
+"Технически подписът и данните съвпадат, но подписващият сертификат не е "
+"маркиран като доверен. Следователно данните не могат да се считат за "
+"произхождащи от посочения източник."
+
+#: utils/formatting.cpp:1714 utils/formatting.cpp:1724
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3610,7 +3628,7 @@ msgstr ""
 "Подписът е валиден, но използваният ключ не е сертифициран от вас или от "
 "друго доверено лице."
 
-#: utils/formatting.cpp:1709 utils/formatting.cpp:1748
+#: utils/formatting.cpp:1716 utils/formatting.cpp:1755
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3620,8 +3638,8 @@ msgstr ""
 "Подписът е валиден, но използваният сертификат не е сертифициран от доверен "
 "Удостоверяващ орган (CA) или Удостоверяващият орган е неизвестен."
 
-#: utils/formatting.cpp:1712 utils/formatting.cpp:1732
-#: utils/formatting.cpp:1751
+#: utils/formatting.cpp:1719 utils/formatting.cpp:1739
+#: utils/formatting.cpp:1758
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3631,7 +3649,7 @@ msgstr ""
 "<strong>Предупреждение:</strong> Няма индикации, че подписът принадлежи на "
 "собственика."
 
-#: utils/formatting.cpp:1718 utils/formatting.cpp:1728
+#: utils/formatting.cpp:1725 utils/formatting.cpp:1735
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3641,13 +3659,13 @@ msgstr ""
 "<strong>Предупреждение:</strong> Не е сигурно, че подписът принадлежи на "
 "собственика."
 
-#: utils/formatting.cpp:1724
+#: utils/formatting.cpp:1731
 #, kde-format
 msgctxt "@info"
 msgid "The signature is valid but it has expired."
 msgstr "Подписът е валиден, но е изтекъл."
 
-#: utils/formatting.cpp:1726 utils/formatting.cpp:1730
+#: utils/formatting.cpp:1733 utils/formatting.cpp:1737
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3657,19 +3675,19 @@ msgstr ""
 "Подписът е валиден, но е изтекъл, а използваният ключ не е сертифициран от "
 "вас или от друго доверено лице."
 
-#: utils/formatting.cpp:1741
+#: utils/formatting.cpp:1748
 #, kde-format
 msgctxt "@info"
 msgid "The signature is valid but the used key has expired."
 msgstr "Подписът е валиден, но използваният ключ е изтекъл."
 
-#: utils/formatting.cpp:1743
+#: utils/formatting.cpp:1750
 #, kde-format
 msgctxt "@info"
 msgid "The signature is valid but the used key has been revoked."
 msgstr "Подписът е валиден, но използваният ключ е оттеглен."
 
-#: utils/formatting.cpp:1744
+#: utils/formatting.cpp:1751
 #, kde-format
 msgctxt "@info"
 msgid "<strong>Warning:</strong> This could mean that the signature is forged."
@@ -3677,13 +3695,13 @@ msgstr ""
 "<strong>Предупреждение:</strong> Това може да означава, че подписът е "
 "подправен."
 
-#: utils/formatting.cpp:1746
+#: utils/formatting.cpp:1753
 #, kde-format
 msgctxt "@info"
 msgid "The used key is not certified by you or any trusted person."
 msgstr "Използваният ключ не е сертифициран от вас или от друго доверено лице."
 
-#: utils/formatting.cpp:1777
+#: utils/formatting.cpp:1784
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3693,7 +3711,7 @@ msgstr ""
 "Верификацията на подписа е успешна: Съобщението и подписът съвпадат, а "
 "сертификатът е валиден и доверен."
 
-#: utils/formatting.cpp:1778
+#: utils/formatting.cpp:1785
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3703,53 +3721,53 @@ msgstr ""
 "Проверката на подписа беше успешна: Данните и подписът съвпадат и "
 "сертификатът е валиден и доверен."
 
-#: utils/formatting.cpp:1787
+#: utils/formatting.cpp:1794
 #, kde-format
 msgctxt "@info"
 msgid "Message and signature do not match."
 msgstr "Съобщението и подписът не съвпадат."
 
-#: utils/formatting.cpp:1789 utils/formatting.cpp:1795
+#: utils/formatting.cpp:1796 utils/formatting.cpp:1802
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate must not be trusted."
 msgstr "Подписващият сертификат не трябва да бъде доверен."
 
-#: utils/formatting.cpp:1790 utils/formatting.cpp:1810
-#: utils/formatting.cpp:1830 utils/formatting.cpp:1838
-#: utils/formatting.cpp:1846 utils/formatting.cpp:1854
+#: utils/formatting.cpp:1797 utils/formatting.cpp:1817
+#: utils/formatting.cpp:1845 utils/formatting.cpp:1853
+#: utils/formatting.cpp:1861 utils/formatting.cpp:1869
 #, kde-format
 msgctxt "@info"
 msgid "The message cannot be trusted. Reason: %1"
 msgstr "Съобщението не е доверено. Причина: %1"
 
-#: utils/formatting.cpp:1793
+#: utils/formatting.cpp:1800
 #, kde-format
 msgctxt "@info"
 msgid "Data and signature do not match."
 msgstr "Данните и подписът не съвпадат."
 
-#: utils/formatting.cpp:1796 utils/formatting.cpp:1811
-#: utils/formatting.cpp:1831 utils/formatting.cpp:1839
-#: utils/formatting.cpp:1847 utils/formatting.cpp:1855
+#: utils/formatting.cpp:1803 utils/formatting.cpp:1818
+#: utils/formatting.cpp:1846 utils/formatting.cpp:1854
+#: utils/formatting.cpp:1862 utils/formatting.cpp:1870
 #, kde-format
 msgctxt "@info"
 msgid "The data cannot be trusted. Reason: %1"
 msgstr "Данните не могат да бъдат доверени. Причина: %1"
 
-#: utils/formatting.cpp:1800
+#: utils/formatting.cpp:1807
 #, kde-format
 msgctxt "@info"
 msgid "The signature claims to be from %1 and is dated %2."
 msgstr "Подписът твърди, че е от %1 и е датиран на %2."
 
-#: utils/formatting.cpp:1804
+#: utils/formatting.cpp:1811
 #, kde-format
 msgctxt "@info"
 msgid "The signature claims to be from %1."
 msgstr "Подписът твърди, че е от %1."
 
-#: utils/formatting.cpp:1809
+#: utils/formatting.cpp:1816
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3759,51 +3777,71 @@ msgstr ""
 "Подписът не може да бъде проверен, тъй като съответният сертификат не е "
 "наличен."
 
-#: utils/formatting.cpp:1815
+#: utils/formatting.cpp:1822
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate’s fingerprint is %1."
 msgstr "Отпечатъкът на подписващия сертификат е %1."
 
-#: utils/formatting.cpp:1820
+#: utils/formatting.cpp:1827
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate’s serial number and issuer are %1."
 msgstr "Серийният номер на сертификата за подпис и издателят му са %1."
 
-#: utils/formatting.cpp:1828
+#: utils/formatting.cpp:1835
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "It cannot be verified whether the message originates from the stated "
+#| "source."
+msgctxt "@info"
+msgid ""
+"There is limited trust that the message originates from the stated source."
+msgstr "Не може да бъде потвърден източникът на съобщението."
+
+#: utils/formatting.cpp:1836
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "It cannot be verified whether the data originates from the stated source."
+msgctxt "@info"
+msgid "There is limited trust that the data originates from the stated source."
+msgstr "Не може да се потвърди дали данните произлизат от посочения източник."
+
+#: utils/formatting.cpp:1843
 #, kde-format
 msgctxt "@info"
 msgid ""
 "It cannot be verified whether the message originates from the stated source."
 msgstr "Не може да бъде потвърден източникът на съобщението."
 
-#: utils/formatting.cpp:1829
+#: utils/formatting.cpp:1844
 #, kde-format
 msgctxt "@info"
 msgid ""
 "It cannot be verified whether the data originates from the stated source."
 msgstr "Не може да се потвърди дали данните произлизат от посочения източник."
 
-#: utils/formatting.cpp:1837
+#: utils/formatting.cpp:1852
 #, kde-format
 msgctxt "@info"
 msgid "The signature has expired."
 msgstr "Подписът е изтекъл."
 
-#: utils/formatting.cpp:1845
+#: utils/formatting.cpp:1860
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate has expired."
 msgstr "Сертификатът за подписване е изтекъл."
 
-#: utils/formatting.cpp:1853
+#: utils/formatting.cpp:1868
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate has been revoked."
 msgstr "Сертификатът за подписване е отменен."
 
-#: utils/formatting.cpp:1894
+#: utils/formatting.cpp:1909
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3813,7 +3851,7 @@ msgstr ""
 "Сертификатът за подписване не присъства в списъка с сертификати, но е "
 "необходим за проверка на съобщението."
 
-#: utils/formatting.cpp:1896
+#: utils/formatting.cpp:1911
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3823,7 +3861,25 @@ msgstr ""
 "Подписващият сертификат не се намира в списъка с сертификати, но е необходим "
 "за верификация на данните."
 
-#: utils/formatting.cpp:1903
+#: utils/formatting.cpp:1918
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Technically, signature and message match, but the signing certificate is "
+#| "not marked as trusted. Therefore the message cannot be trusted to "
+#| "originate from the stated source."
+msgctxt "@info"
+msgid ""
+"Technically, signature and message match, but the signing certificate is not "
+"marked as trusted. It was obtained from a Web Key Directory (WKD), which "
+"suggests it belongs to a person controlling this email address. However, "
+"there is no further assurance that this matches the sender's real identity."
+msgstr ""
+"Технически подписът и съобщението съвпадат, но сертификатът за подписване не "
+"е маркиран като доверен. Следователно не може да се гарантира, че "
+"съобщението произхожда от посочения източник."
+
+#: utils/formatting.cpp:1930
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3835,7 +3891,7 @@ msgstr ""
 "е маркиран като доверен. Следователно не може да се гарантира, че "
 "съобщението произхожда от посочения източник."
 
-#: utils/formatting.cpp:1907
+#: utils/formatting.cpp:1934
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3847,7 +3903,7 @@ msgstr ""
 "маркиран като доверен. Следователно данните не могат да се считат за "
 "произхождащи от посочения източник."
 
-#: utils/formatting.cpp:1915
+#: utils/formatting.cpp:1942
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3859,7 +3915,7 @@ msgstr ""
 "Следователно съобщението не може да бъде считано за надеждно. Технически "
 "подписът и съобщението съвпадат."
 
-#: utils/formatting.cpp:1917
+#: utils/formatting.cpp:1944
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3869,7 +3925,7 @@ msgstr ""
 "Ако сертификатът е бил валиден и доверен при получаването на съобщението, "
 "вероятно съобщението е валидно."
 
-#: utils/formatting.cpp:1920
+#: utils/formatting.cpp:1947
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3881,7 +3937,7 @@ msgstr ""
 "доверен. Следователно, данните не могат да бъдат доверени. Технически, "
 "подписът и данните съвпадат."
 
-#: utils/formatting.cpp:1922
+#: utils/formatting.cpp:1949
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3891,7 +3947,7 @@ msgstr ""
 "Ако сертификатът е бил валиден и доверен в момента на получаване на данните, "
 "данните са вероятно валидни."
 
-#: utils/formatting.cpp:1927
+#: utils/formatting.cpp:1954
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3903,7 +3959,7 @@ msgstr ""
 "се използва от трета страна. Поради това на съобщението не може да се има "
 "доверие. Технически подписът и съобщението съвпадат."
 
-#: utils/formatting.cpp:1930
+#: utils/formatting.cpp:1957
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3913,7 +3969,7 @@ msgstr ""
 "Възможно е да сте получили съобщението в момент, когато сертификатът все още "
 "е бил валиден и доверен. Ако това е така, съобщението може да бъде валидно."
 
-#: utils/formatting.cpp:1934
+#: utils/formatting.cpp:1961
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3925,7 +3981,7 @@ msgstr ""
 "използван от трета страна. Данните следователно не могат да бъдат надеждни. "
 "Технически има съответствие между подпис и данни."
 
-#: utils/formatting.cpp:1937
+#: utils/formatting.cpp:1964
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3935,7 +3991,7 @@ msgstr ""
 "Възможно е данните да бъдат получени в момент, когато сертификатът все още е "
 "валиден и доверен. В този случай данните може да са валидни."
 
-#: utils/formatting.cpp:1945
+#: utils/formatting.cpp:1972
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3949,7 +4005,7 @@ msgstr ""
 "промяна в съобщението, вероятно от имейл клиент) или умишлено (намерена "
 "манипулация)."
 
-#: utils/formatting.cpp:1950
+#: utils/formatting.cpp:1977
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3963,7 +4019,7 @@ msgstr ""
 "последващо промяна на данните, може би от имейл клиент) или преднамерено "
 "(умишлена манипулация)."
 
-#: utils/formatting.cpp:1979
+#: utils/formatting.cpp:2006
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3974,7 +4030,7 @@ msgstr ""
 "запитате изпращача, след което повторно валидиране на данните и импортиране "
 "на сертификата."
 
-#: utils/formatting.cpp:1980
+#: utils/formatting.cpp:2007
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3985,7 +4041,7 @@ msgstr ""
 "запитате изпращача, след което повторно валидиране на данните и импортиране "
 "на сертификата."
 
-#: utils/formatting.cpp:1986
+#: utils/formatting.cpp:2014
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3995,7 +4051,7 @@ msgstr ""
 "Проверка на отпечатъка на сертификата и негово удостоверяване. След това "
 "повторна проверка на съобщението."
 
-#: utils/formatting.cpp:1987
+#: utils/formatting.cpp:2015
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4006,7 +4062,7 @@ msgstr ""
 "потвърждаване на доверието към него. След това повторна проверка на "
 "съобщението."
 
-#: utils/formatting.cpp:1990
+#: utils/formatting.cpp:2018
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4016,7 +4072,7 @@ msgstr ""
 "Проверка на отпечатъка на сертификата и удостоверяване. След това повторна "
 "проверка на данните."
 
-#: utils/formatting.cpp:1991
+#: utils/formatting.cpp:2019
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4026,7 +4082,7 @@ msgstr ""
 "Проверка на отпечатъка на Root-CA на сертификата и задаване като доверен. "
 "След това повторна проверка на данните."
 
-#: utils/formatting.cpp:1999
+#: utils/formatting.cpp:2027
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4037,7 +4093,7 @@ msgstr ""
 "запитате изпращача, след което повторно валидиране на данните и импортиране "
 "на сертификата."
 
-#: utils/formatting.cpp:2001 utils/formatting.cpp:2014
+#: utils/formatting.cpp:2029 utils/formatting.cpp:2042
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4048,7 +4104,7 @@ msgstr ""
 "необходимо, го помолете да изпрати съобщението отново, подписано с актуален "
 "сертификат."
 
-#: utils/formatting.cpp:2006
+#: utils/formatting.cpp:2034
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4059,7 +4115,7 @@ msgstr ""
 "запитате изпращача, след което повторно валидиране на данните и импортиране "
 "на сертификата."
 
-#: utils/formatting.cpp:2008 utils/formatting.cpp:2018
+#: utils/formatting.cpp:2036 utils/formatting.cpp:2046
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4070,13 +4126,13 @@ msgstr ""
 "необходимост, помолете за препращане на данните, подписани с валиден "
 "сертификат."
 
-#: utils/formatting.cpp:2022
+#: utils/formatting.cpp:2050
 #, kde-format
 msgctxt "@info"
 msgid "Ask the sender to resend the message."
 msgstr "Заявка към изпращача за повторно изпращане на съобщението."
 
-#: utils/formatting.cpp:2023
+#: utils/formatting.cpp:2051
 #, kde-format
 msgctxt "@info"
 msgid "Ask the sender to resend the data."

@@ -6,13 +6,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Maris Nartiss <maris.kde@gmail.com>, 2009.
 # SPDX-FileCopyrightText: 2025-2026 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
-"PO-Revision-Date: 2026-11-23 15:12+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"POT-Creation-Date: 2026-12-18 01:06+0000\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -30,12 +31,12 @@ msgstr "Kļūda kontrolsummas definīcijā „%1“: %2"
 #: kleo/checksumdefinition.cpp:145
 #, kde-format
 msgid "Cannot use both %f and | in '%1'"
-msgstr "Ar „%1“ nevar reizē izmantot %f un |"
+msgstr "Ierakstā „%1“ nevar vienlaikus izmantot %f un |"
 
 #: kleo/checksumdefinition.cpp:157
 #, kde-format
 msgid "Quoting error in '%1' entry"
-msgstr "Citēšanas kļūda „%1“ ierakstā"
+msgstr "Pēdiņu kļūda ierakstā „%1“"
 
 #: kleo/checksumdefinition.cpp:160
 #, kde-format
@@ -74,7 +75,7 @@ msgstr "Notverts nezināms izņēmums grupā „%1“"
 
 #: kleo/dnattributes.cpp:61
 msgid "Common name"
-msgstr "Parastais vārds"
+msgstr "Vispārpieņemtais vārds"
 
 #: kleo/dnattributes.cpp:62
 msgid "Surname"
@@ -180,7 +181,7 @@ msgstr "Jebkāds"
 #: kleo/enum.cpp:145
 #, kde-format
 msgid "Never Encrypt"
-msgstr "Nekad šifrēt"
+msgstr "Nekad nešifrēt"
 
 #: kleo/enum.cpp:147
 #, kde-format
@@ -259,7 +260,7 @@ msgid ""
 "<p>The OpenPGP key for</p><p align=center>%1</p><p>expired less than a day "
 "ago.</p>"
 msgstr ""
-"<p>„OpenPGP“ atslēgas priekš</p><p align=center>%1</p><p>termiņš beidzās "
+"<p>„OpenPGP“ atslēgas lietotājam</p><p align=center>%1</p><p>termiņš beidzās "
 "pirms mazāk nekā vienas dienas.</p>"
 
 #: kleo/expirychecker.cpp:98
@@ -305,13 +306,13 @@ msgid ""
 msgid_plural ""
 "<p>The OpenPGP key for</p><p align=center>%2</p><p>expired %1 days ago.</p>"
 msgstr[0] ""
-"<p>„OpenPGP“ atslēgas priekš</p><p align=center>%2</p><p>termiņš beidzās "
+"<p>„OpenPGP“ atslēgas lietotājam</p><p align=center>%2</p><p>termiņš beidzās "
 "pirms %1 dienas.</p>"
 msgstr[1] ""
-"<p>„OpenPGP“ atslēgas priekš</p><p align=center>%2</p><p>termiņš beidzās "
+"<p>„OpenPGP“ atslēgas lietotājam</p><p align=center>%2</p><p>termiņš beidzās "
 "pirms %1 dienām.</p>"
 msgstr[2] ""
-"<p>„OpenPGP“ atslēgas priekš</p><p align=center>%2</p><p>termiņš beidzās "
+"<p>„OpenPGP“ atslēgas lietotājam</p><p align=center>%2</p><p>termiņš beidzās "
 "pirms %1 dienām.</p>"
 
 #: kleo/expirychecker.cpp:113
@@ -334,8 +335,8 @@ msgstr ""
 #, kde-format
 msgid "<p>The OpenPGP key for</p><p align=center>%1</p><p>expires today.</p>"
 msgstr ""
-"<p>„OpenPGP“ atslēgas priekš</p><p align=center>%1</p><p>derīguma termiņš "
-"beidzas šodien.</p>"
+"<p>„OpenPGP“ atslēgas lietotājam</p><p align=center>%1</p><p>derīguma "
+"termiņš beidzas šodien.</p>"
 
 #: kleo/expirychecker.cpp:123
 #, kde-format
@@ -379,14 +380,14 @@ msgid ""
 msgid_plural ""
 "<p>The OpenPGP key for</p><p align=center>%2</p><p>expires in %1 days.</p>"
 msgstr[0] ""
-"<p>„OpenPGP“ atslēgas priekš</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzas pēc %1 dienas.</p>"
+"<p>„OpenPGP“ atslēgas lietotājam</p><p align=center>%2</p><p>derīguma "
+"termiņš beidzas pēc %1 dienas.</p>"
 msgstr[1] ""
-"<p>„OpenPGP“ atslēgas priekš</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzas pēc %1 dienām.</p>"
+"<p>„OpenPGP“ atslēgas lietotājam</p><p align=center>%2</p><p>derīguma "
+"termiņš beidzas pēc %1 dienām.</p>"
 msgstr[2] ""
-"<p>„OpenPGP“ atslēgas priekš</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzas pēc %1 dienām.</p>"
+"<p>„OpenPGP“ atslēgas lietotājam</p><p align=center>%2</p><p>derīguma "
+"termiņš beidzas pēc %1 dienām.</p>"
 
 #: kleo/expirychecker.cpp:141
 #, kde-format
@@ -424,8 +425,8 @@ msgid ""
 "certificate</p><p align=center>%1</p><p>expired less than a day ago.</p>"
 msgstr ""
 "<p>Saknes sertifikāta</p><p align=center><b>%2</b></p><p>S/MIME "
-"sertifikātam</p><p align=center>%1</p><p>derīguma termiņš beidzas pēc mazāk "
-"nekā dienas.</p>"
+"sertifikātam</p><p align=center>%1</p><p>derīguma termiņš beidzās pirms "
+"mazāk nekā dienas.</p>"
 
 #: kleo/expirychecker.cpp:171
 #, kde-format
@@ -438,15 +439,15 @@ msgid_plural ""
 msgstr[0] ""
 "<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
 "parakstīšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzas pēc %1 dienas.</p>"
+"beidzās pirms %1 dienas.</p>"
 msgstr[1] ""
 "<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
 "parakstīšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzas pēc %1 dienām.</p>"
+"beidzās pirms %1 dienām.</p>"
 msgstr[2] ""
 "<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
 "parakstīšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzas pēc %1 dienām.</p>"
+"beidzās pirms %1 dienām.</p>"
 
 #: kleo/expirychecker.cpp:179
 #, kde-format
@@ -458,16 +459,16 @@ msgid_plural ""
 "encryption certificate</p><p align=center>%2</p><p>expired %1 days ago.</p>"
 msgstr[0] ""
 "<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
-"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas "
-"pēc %1 dienas.</p>"
+"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzās "
+"pirms %1 dienas.</p>"
 msgstr[1] ""
 "<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
-"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas "
-"pēc %1 dienām.</p>"
+"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzās "
+"pirms %1 dienām.</p>"
 msgstr[2] ""
 "<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
-"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas "
-"pēc %1 dienām.</p>"
+"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzās "
+"pirms %1 dienām.</p>"
 
 #: kleo/expirychecker.cpp:187
 #, kde-format
@@ -478,16 +479,16 @@ msgid_plural ""
 "<p>The root certificate</p><p align=center><b>%3</b></p><p>for S/MIME "
 "certificate</p><p align=center>%2</p><p>expired %1 days ago.</p>"
 msgstr[0] ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš S/MIME "
-"sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzās pirms %1 "
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>S/MIME "
+"sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzās pirms %1 "
 "dienas.</p>"
 msgstr[1] ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš S/MIME "
-"sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzās pirms %1 "
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>S/MIME "
+"sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzās pirms %1 "
 "dienām.</p>"
 msgstr[2] ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš S/MIME "
-"sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzās pirms %1 "
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>S/MIME "
+"sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzās pirms %1 "
 "dienām.</p>"
 
 #: kleo/expirychecker.cpp:200
@@ -497,7 +498,7 @@ msgid ""
 "your S/MIME signing certificate</p><p align=center>%1</p><p>expired less "
 "than a day ago.</p>"
 msgstr ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%2</b></p><p>jūsu S/MIME "
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%2</b></p><p>jūsu S/MIME "
 "parakstīšanas sertifikātam</p><p align=center>%1</p><p>derīguma termiņš "
 "beidzās pirms mazāk nekā dienas.</p>"
 
@@ -508,7 +509,7 @@ msgid ""
 "your S/MIME encryption certificate</p><p align=center>%1</p><p>expired less "
 "than a day ago.</p>"
 msgstr ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%2</b></p><p>jūsu S/MIME "
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%2</b></p><p>jūsu S/MIME "
 "šifrēšanas sertifikātam</p><p align=center>%1</p><p>derīguma termiņš beidzās "
 "pirms mazāk nekā dienas.</p>"
 
@@ -518,7 +519,7 @@ msgid ""
 "<p>The intermediate CA certificate</p><p align=center><b>%2</b></p><p>for S/"
 "MIME certificate</p><p align=center>%1</p><p>expired less than a day ago.</p>"
 msgstr ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%2</b></p><p>jūsu S/MIME "
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%2</b></p><p>S/MIME "
 "sertifikātam</p><p align=center>%1</p><p>derīguma termiņš beidzās pirms "
 "mazāk nekā dienas.</p>"
 
@@ -533,17 +534,17 @@ msgid_plural ""
 "your S/MIME signing certificate</p><p align=center>%2</p><p>expired %1 days "
 "ago.</p>"
 msgstr[0] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu "
-"S/MIME parakstīšanas sertifikāta</p><p align=center>%2</p><p>derīguma "
-"termiņš beidzās pirms %1 dienas.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"parakstīšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš "
+"beidzās pirms %1 dienas.</p>"
 msgstr[1] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu "
-"S/MIME parakstīšanas sertifikāta</p><p align=center>%2</p><p>derīguma "
-"termiņš beidzās pirms %1 dienām.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"parakstīšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš "
+"beidzās pirms %1 dienām.</p>"
 msgstr[2] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu "
-"S/MIME parakstīšanas sertifikāta</p><p align=center>%2</p><p>derīguma "
-"termiņš beidzās pirms %1 dienām.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"parakstīšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš "
+"beidzās pirms %1 dienām.</p>"
 
 #: kleo/expirychecker.cpp:227
 #, kde-format
@@ -556,17 +557,17 @@ msgid_plural ""
 "your S/MIME encryption certificate</p><p align=center>%2</p><p>expired %1 "
 "days ago.</p>"
 msgstr[0] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu "
-"S/MIME šifrēšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzās pirms %1 dienas.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzās "
+"pirms %1 dienas.</p>"
 msgstr[1] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu "
-"S/MIME šifrēšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzās pirms %1 dienām.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzās "
+"pirms %1 dienām.</p>"
 msgstr[2] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu "
-"S/MIME šifrēšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzās pirms %1 dienām.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzās "
+"pirms %1 dienām.</p>"
 
 #: kleo/expirychecker.cpp:235
 #, kde-format
@@ -577,17 +578,17 @@ msgid_plural ""
 "<p>The intermediate CA certificate</p><p align=center><b>%3</b></p><p>for S/"
 "MIME certificate</p><p align=center>%2</p><p>expired %1 days ago.</p>"
 msgstr[0] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš S/"
-"MIME sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzās pirms "
-"%1 dienas.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>S/MIME "
+"sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzās pirms %1 "
+"dienas.</p>"
 msgstr[1] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš S/"
-"MIME sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzās pirms "
-"%1 dienām.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>S/MIME "
+"sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzās pirms %1 "
+"dienām.</p>"
 msgstr[2] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš S/"
-"MIME sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzās pirms "
-"%1 dienām.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>S/MIME "
+"sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzās pirms %1 "
+"dienām.</p>"
 
 #: kleo/expirychecker.cpp:248
 #, kde-format
@@ -613,8 +614,8 @@ msgid ""
 "<p>The S/MIME certificate for</p><p align=center>%1</p><p>expired less than "
 "a day ago.</p>"
 msgstr ""
-"<p>S/MIME sertifikāta priekš</p><p align=center>%1</p><p>derīguma termiņš "
-"beidzās pirms mazāk nekā dienas.</p>"
+"<p>S/MIME sertifikāta lietotājam</p><p align=center>%1</p><p>derīguma "
+"termiņš beidzās pirms mazāk nekā dienas.</p>"
 
 #: kleo/expirychecker.cpp:258
 #, kde-format
@@ -661,13 +662,13 @@ msgid_plural ""
 "<p>The S/MIME certificate for</p><p align=center>%2</p><p>expired %1 days "
 "ago.</p>"
 msgstr[0] ""
-"<p>Jūsu S/MIME sertifikāta priekš</p><p align=center>%2</p><p>derīguma "
+"<p>S/MIME sertifikāta lietotājam</p><p align=center>%2</p><p>derīguma "
 "termiņš beidzās pirms %1 dienas.</p>"
 msgstr[1] ""
-"<p>Jūsu S/MIME sertifikāta priekš</p><p align=center>%2</p><p>derīguma "
+"<p>S/MIME sertifikāta lietotājam</p><p align=center>%2</p><p>derīguma "
 "termiņš beidzās pirms %1 dienām.</p>"
 msgstr[2] ""
-"<p>Jūsu S/MIME sertifikāta priekš</p><p align=center>%2</p><p>derīguma "
+"<p>S/MIME sertifikāta lietotājam</p><p align=center>%2</p><p>derīguma "
 "termiņš beidzās pirms %1 dienām.</p>"
 
 #: kleo/expirychecker.cpp:277
@@ -676,8 +677,8 @@ msgid ""
 "<p>The root certificate</p><p align=center><b>%3</b></p><p>for your S/MIME "
 "signing certificate</p><p align=center>%2</p><p>expires today.</p>"
 msgstr ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu S/MIME "
-"parakstīšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš "
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"parakstīšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš "
 "beidzas šodien.</p>"
 
 #: kleo/expirychecker.cpp:282
@@ -686,8 +687,8 @@ msgid ""
 "<p>The root certificate</p><p align=center><b>%3</b></p><p>for your S/MIME "
 "encryption certificate</p><p align=center>%2</p><p>expires today.</p>"
 msgstr ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu S/MIME "
-"šifrēšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzas "
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas "
 "šodien.</p>"
 
 #: kleo/expirychecker.cpp:287
@@ -696,8 +697,8 @@ msgid ""
 "<p>The root certificate</p><p align=center><b>%3</b></p><p>for S/MIME "
 "certificate</p><p align=center>%2</p><p>expires today.</p>"
 msgstr ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš S/MIME "
-"sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzas šodien.</p>"
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>S/MIME "
+"sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas šodien.</p>"
 
 #: kleo/expirychecker.cpp:296
 #, kde-format
@@ -708,16 +709,16 @@ msgid_plural ""
 "<p>The root certificate</p><p align=center><b>%3</b></p><p>for your S/MIME "
 "signing certificate</p><p align=center>%2</p><p>expires in %1 days.</p>"
 msgstr[0] ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu S/MIME "
-"parakstīšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš "
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"parakstīšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš "
 "beidzas pēc %1 dienas.</p>"
 msgstr[1] ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu S/MIME "
-"parakstīšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš "
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"parakstīšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš "
 "beidzas pēc %1 dienām.</p>"
 msgstr[2] ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu S/MIME "
-"parakstīšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš "
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"parakstīšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš "
 "beidzas pēc %1 dienām.</p>"
 
 #: kleo/expirychecker.cpp:304
@@ -729,16 +730,16 @@ msgid_plural ""
 "<p>The root certificate</p><p align=center><b>%3</b></p><p>for your S/MIME "
 "encryption certificate</p><p align=center>%2</p><p>expires in %1 days.</p>"
 msgstr[0] ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu S/MIME "
-"šifrēšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzas "
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas "
 "pēc %1 dienas.</p>"
 msgstr[1] ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu S/MIME "
-"šifrēšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzas "
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas "
 "pēc %1 dienām.</p>"
 msgstr[2] ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu S/MIME "
-"šifrēšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzas "
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas "
 "pēc %1 dienām.</p>"
 
 #: kleo/expirychecker.cpp:312
@@ -750,16 +751,16 @@ msgid_plural ""
 "<p>The root certificate</p><p align=center><b>%3</b></p><p>for S/MIME "
 "certificate</p><p align=center>%2</p><p>expires in %1 days.</p>"
 msgstr[0] ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš S/MIME "
-"sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzas pēc %1 "
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>S/MIME "
+"sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas pēc %1 "
 "dienas.</p>"
 msgstr[1] ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš S/MIME "
-"sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzas pēc %1 "
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>S/MIME "
+"sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas pēc %1 "
 "dienām.</p>"
 msgstr[2] ""
-"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>priekš S/MIME "
-"sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzas pēc %1 "
+"<p>Saknes sertifikāta</p><p align=center><b>%3</b></p><p>S/MIME "
+"sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas pēc %1 "
 "dienām.</p>"
 
 #: kleo/expirychecker.cpp:325
@@ -769,9 +770,9 @@ msgid ""
 "your S/MIME signing certificate</p><p align=center>%2</p><p>expires today.</"
 "p>"
 msgstr ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu "
-"S/MIME parakstīšanas sertifikāta</p><p align=center>%2</p><p>derīguma "
-"termiņš beidzas šodien.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"parakstīšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš "
+"beidzas šodien.</p>"
 
 #: kleo/expirychecker.cpp:330
 #, kde-format
@@ -780,9 +781,9 @@ msgid ""
 "your S/MIME encryption certificate</p><p align=center>%2</p><p>expires today."
 "</p>"
 msgstr ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu "
-"S/MIME šifrēšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzas šodien.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas "
+"šodien.</p>"
 
 #: kleo/expirychecker.cpp:335
 #, kde-format
@@ -790,9 +791,8 @@ msgid ""
 "<p>The intermediate CA certificate</p><p align=center><b>%3</b></p><p>for S/"
 "MIME certificate</p><p align=center>%2</p><p>expires today.</p>"
 msgstr ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš S/"
-"MIME sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzas šodien."
-"</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>S/MIME "
+"sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas šodien.</p>"
 
 #: kleo/expirychecker.cpp:343
 #, kde-format
@@ -805,17 +805,17 @@ msgid_plural ""
 "your S/MIME signing certificate</p><p align=center>%2</p><p>expires in %1 "
 "days.</p>"
 msgstr[0] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu "
-"S/MIME parakstīšanas sertifikāta</p><p align=center>%2</p><p>derīguma "
-"termiņš beidzas pēc %1 dienas.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"parakstīšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš "
+"beidzas pēc %1 dienas.</p>"
 msgstr[1] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu "
-"S/MIME parakstīšanas sertifikāta</p><p align=center>%2</p><p>derīguma "
-"termiņš beidzas pēc %1 dienām.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"parakstīšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš "
+"beidzas pēc %1 dienām.</p>"
 msgstr[2] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu "
-"S/MIME parakstīšanas sertifikāta</p><p align=center>%2</p><p>derīguma "
-"termiņš beidzas pēc %1 dienām.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"parakstīšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš "
+"beidzas pēc %1 dienām.</p>"
 
 #: kleo/expirychecker.cpp:351
 #, kde-format
@@ -828,17 +828,17 @@ msgid_plural ""
 "your S/MIME encryption certificate</p><p align=center>%2</p><p>expires in %1 "
 "days.</p>"
 msgstr[0] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu "
-"S/MIME šifrēšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzas pēc %1 dienas.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas "
+"pēc %1 dienas.</p>"
 msgstr[1] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu "
-"S/MIME šifrēšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzas pēc %1 dienām.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas "
+"pēc %1 dienām.</p>"
 msgstr[2] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš jūsu "
-"S/MIME šifrēšanas sertifikāta</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzas pēc %1 dienām.</p>"
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>jūsu S/MIME "
+"šifrēšanas sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas "
+"pēc %1 dienām.</p>"
 
 #: kleo/expirychecker.cpp:359
 #, kde-format
@@ -849,16 +849,16 @@ msgid_plural ""
 "<p>The intermediate CA certificate</p><p align=center><b>%3</b></p><p>for S/"
 "MIME certificate</p><p align=center>%2</p><p>expires in %1 days.</p>"
 msgstr[0] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš S/"
-"MIME sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzas pēc %1 "
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>S/MIME "
+"sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas pēc %1 "
 "dienas.</p>"
 msgstr[1] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš S/"
-"MIME sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzas pēc %1 "
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>S/MIME "
+"sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas pēc %1 "
 "dienām.</p>"
 msgstr[2] ""
-"<p>Starpnieka CA sertifikāta</p><p align=center><b>%3</b></p><p>priekš S/"
-"MIME sertifikāta</p><p align=center>%2</p><p>derīguma termiņš beidzas pēc %1 "
+"<p>Starpposma CA sertifikāta</p><p align=center><b>%3</b></p><p>S/MIME "
+"sertifikātam</p><p align=center>%2</p><p>derīguma termiņš beidzas pēc %1 "
 "dienām.</p>"
 
 #: kleo/expirychecker.cpp:371
@@ -867,7 +867,7 @@ msgid ""
 "<p>Your S/MIME signing certificate</p><p align=center>%2</p><p>expires today."
 "</p>"
 msgstr ""
-"<p>Jūsu S/MIME parakstīšanas sertifikāta </p><p align=center>%2</"
+"<p>Jūsu S/MIME parakstīšanas sertifikāta</p><p align=center>%2</"
 "p><p>derīguma termiņš beidzas šodien.</p>"
 
 #: kleo/expirychecker.cpp:373
@@ -884,8 +884,8 @@ msgstr ""
 msgid ""
 "<p>The S/MIME certificate for</p><p align=center>%2</p><p>expires today.</p>"
 msgstr ""
-"<p>S/MIME sertifikāta priekš</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzas šodien.</p>"
+"<p>S/MIME sertifikāta lietotājam</p><p align=center>%2</p><p>derīguma "
+"termiņš beidzas šodien.</p>"
 
 #: kleo/expirychecker.cpp:382
 #, kde-format
@@ -932,14 +932,14 @@ msgid_plural ""
 "<p>The S/MIME certificate for</p><p align=center>%2</p><p>expires in %1 days."
 "</p>"
 msgstr[0] ""
-"<p>S/MIME sertifikāta priekš</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzas pēc %1 dienas.</p>"
+"<p>S/MIME sertifikāta lietotājam</p><p align=center>%2</p><p>derīguma "
+"termiņš beidzas pēc %1 dienas.</p>"
 msgstr[1] ""
-"<p>S/MIME sertifikāta priekš</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzas pēc %1 dienām.</p>"
+"<p>S/MIME sertifikāta lietotājam</p><p align=center>%2</p><p>derīguma "
+"termiņš beidzas pēc %1 dienām.</p>"
 msgstr[2] ""
-"<p>S/MIME sertifikāta priekš</p><p align=center>%2</p><p>derīguma termiņš "
-"beidzas pēc %1 dienām.</p>"
+"<p>S/MIME sertifikāta lietotājam</p><p align=center>%2</p><p>derīguma "
+"termiņš beidzas pēc %1 dienām.</p>"
 
 #: kleo/keyfiltermanager.cpp:94
 #, kde-format
@@ -981,7 +981,7 @@ msgstr ""
 #, kde-format
 msgctxt "Not Certified Certificates"
 msgid "Not Certified"
-msgstr "Nav sertificēts"
+msgstr "Nesertificēti"
 
 #: kleo/keyfiltermanager.cpp:151
 #, kde-format
@@ -1011,7 +1011,7 @@ msgstr ""
 #, kde-format
 msgctxt "Not Fully Certified Certificates"
 msgid "Not Fully Certified"
-msgstr "Nav pilnībā sertificēts"
+msgstr "Nav pilnībā sertificēti"
 
 #: kleo/keyfiltermanager.cpp:196
 #, kde-format
@@ -1025,7 +1025,7 @@ msgstr ""
 #, kde-format
 msgctxt "Fully Certified Certificates"
 msgid "Fully Certified"
-msgstr "Pilnībā sertificēts"
+msgstr "Pilnībā sertificēti"
 
 #: kleo/keyfiltermanager.cpp:221
 #, kde-format
@@ -1111,7 +1111,7 @@ msgstr "Pēdējais atjauninājums"
 #, kde-format
 msgctxt "@title:column"
 msgid "Certification Trust"
-msgstr "Sertifikāta uzticamība"
+msgstr "Sertificēšanas uzticamība"
 
 #: models/keylistmodel.cpp:348
 #, kde-format
@@ -1225,7 +1225,7 @@ msgstr "Lietotāja ID"
 #: models/useridlistmodel.cpp:101
 #, kde-format
 msgid "User ID / Certification Key ID"
-msgstr "Lietotāja ID / sertifikācijas atslēga ID"
+msgstr "Lietotāja ID / sertificēšanas atslēgas ID"
 
 #: models/useridlistmodel.cpp:102
 #, kde-format
@@ -1287,7 +1287,7 @@ msgid ""
 "An error occurred while trying to retrieve the GnuPG Audit Log:\n"
 "%1"
 msgstr ""
-"Gadījās kļūda, mēģinot iegūt „GnuPG“ audita žurnālu:\n"
+"Radās kļūda, mēģinot iegūt „GnuPG“ audita žurnālu:\n"
 "%1"
 
 #: ui/auditlogviewer.cpp:101
@@ -1298,7 +1298,7 @@ msgstr "„GnuPG“ audita žurnāla kļūda"
 #: ui/auditlogviewer.cpp:105
 #, kde-format
 msgid "No GnuPG Audit Log available for this operation."
-msgstr "Šai darbībai nav pieejams „GnuPG“ audita žurnāls"
+msgstr "Šai darbībai nav pieejams „GnuPG“ audita žurnāls."
 
 #: ui/auditlogviewer.cpp:105
 #, kde-format
@@ -1315,7 +1315,7 @@ msgstr "„GnuPG“ audita žurnāla skatītājs"
 #: ui/auditlogviewer.cpp:127
 #, kde-format
 msgid "Choose File to Save GnuPG Audit Log to"
-msgstr "Izvēlieties datni, kurā saglabāt „GnuPG“ audita datni"
+msgstr "Izvēlieties datni, kurā saglabāt „GnuPG“ audita žurnālu"
 
 #: ui/auditlogviewer.cpp:130
 #, kde-format
@@ -1337,7 +1337,7 @@ msgstr "Datnes saglabāšanas kļūda"
 #, kde-format
 msgctxt "@label:listbox Reader for smart cards"
 msgid "Reader to connect to"
-msgstr "Lasītājs, pie kura pievienot"
+msgstr "Lasītājs, ar kuru savienoties"
 
 #: ui/cryptoconfigmodule.cpp:107
 #, kde-format
@@ -1402,12 +1402,12 @@ msgstr "Rediģēt..."
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Directory Services"
-msgstr "Konfigurēt direktorija servisu"
+msgstr "Konfigurēt direktoriju pakalpojumus"
 
 #: ui/cryptoconfigmodule.cpp:913
 #, kde-format
 msgid "None configured"
-msgstr "Nekad nav konfigurēts"
+msgstr "Nav konfigurēts neviens"
 
 #: ui/cryptoconfigmodule.cpp:915
 #, kde-format
@@ -1436,7 +1436,7 @@ msgid ""
 "X.509."
 msgstr ""
 "Šis ir visu direktoriju pakalpojumu saraksts, kas ir konfigurēti "
-"izmantošanai ar X.509 un „OpenPGP“."
+"izmantošanai ar X.509."
 
 #: ui/directoryserviceswidget.cpp:202
 #, kde-format
@@ -1480,8 +1480,8 @@ msgid ""
 "Click this button to add a directory service to the list of services. The "
 "change will only take effect once you acknowledge the configuration dialog."
 msgstr ""
-"Klikšķiniet, lai servisu sarakstam pievienotu direktoriju servisu. Izmaiņas "
-"stāsies spēkā tikai pēc konfigurācijas loga apstiprināšanas."
+"Klikšķiniet, lai pakalpojumu sarakstam pievienotu direktoriju pakalpojumu. "
+"Izmaiņas stāsies spēkā tikai pēc konfigurācijas loga apstiprināšanas."
 
 #: ui/directoryserviceswidget.cpp:221
 #, kde-format
@@ -1493,7 +1493,7 @@ msgstr "Rediģēt"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Click to edit the selected service."
-msgstr "Klikšķiniet, lai rediģēto atlasīto pakalpojumu."
+msgstr "Klikšķiniet, lai rediģētu atlasīto pakalpojumu."
 
 #: ui/directoryserviceswidget.cpp:224
 #, kde-format
@@ -1503,8 +1503,9 @@ msgid ""
 "service. The changes will only take effect once you acknowledge the "
 "configuration dialog."
 msgstr ""
-"Klikšķiniet šo pogu, lai rediģētu pašreiz atlasīta direktorija pakalpojumu. "
-"Izmaiņas stāsies spēkā tikai pēc konfigurācijas lodziņa apstiprināšanas."
+"Klikšķiniet šo pogu, lai rediģētu pašreiz atlasītā direktoriju pakalpojuma "
+"iestatījumus. Izmaiņas stāsies spēkā tikai pēc konfigurācijas lodziņa "
+"apstiprināšanas."
 
 #: ui/directoryserviceswidget.cpp:229
 #, kde-format
@@ -1554,7 +1555,7 @@ msgstr "Pašreizējā atribūtu kārtība:"
 #: ui/dnattributeorderconfigwidget.cpp:107
 #, kde-format
 msgid "available attributes"
-msgstr "Pieejamie atribūti:"
+msgstr "pieejamie atribūti"
 
 #: ui/dnattributeorderconfigwidget.cpp:114
 #: ui/dnattributeorderconfigwidget.cpp:115
@@ -1583,11 +1584,11 @@ msgstr "Noņemt no atribūtu kārtības"
 #: ui/dnattributeorderconfigwidget.cpp:141
 msgctxt "@action:button"
 msgid "Move to Top"
-msgstr "Pārvietot uz augšu"
+msgstr "Pārvietot pašā augšā"
 
 #: ui/dnattributeorderconfigwidget.cpp:142
 msgid "Move to top"
-msgstr "Pārvietot uz augšu"
+msgstr "Pārvietot pašā augšā"
 
 #: ui/dnattributeorderconfigwidget.cpp:148
 msgctxt "@action:button"
@@ -1610,16 +1611,16 @@ msgstr "Pārvietot lejup pa vienu"
 #: ui/dnattributeorderconfigwidget.cpp:162
 msgctxt "@action:button"
 msgid "Move to Bottom"
-msgstr "Pārvietot uz apakšu"
+msgstr "Pārvietot pašā apakšā"
 
 #: ui/dnattributeorderconfigwidget.cpp:163
 msgid "Move to bottom"
-msgstr "Pārvietot uz apakšu"
+msgstr "Pārvietot pašā apakšā"
 
 #: ui/dnattributeorderconfigwidget.cpp:193
 #, kde-format
 msgid "current attribute order"
-msgstr "pašreizējā atribūtu kartība"
+msgstr "pašreizējā atribūtu kārtība"
 
 #: ui/editdirectoryservicedialog.cpp:101
 #, kde-format
@@ -1710,7 +1711,7 @@ msgstr "Autentificēties ar lietotāju un paroli"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Authenticate to the LDAP server with your LDAP credentials."
-msgstr "Autentificēties LDAP serverī ar jūsu  LDAP pierakstīšanās datiem."
+msgstr "Autentificēties LDAP serverī ar saviem LDAP ierakstīšanās datiem."
 
 #: ui/editdirectoryservicedialog.cpp:159
 #, kde-format
@@ -1723,7 +1724,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "Enter your LDAP user resp. Bind DN for authenticating to the LDAP server."
 msgstr ""
-"Norādiet savu LDAP lietotāju. Sasaistiet DN autentifikācijai ar LDAP serveri."
+"Norādiet savu LDAP lietotāju jeb piesaistes DN autentifikācijai LDAP serverī."
 
 #: ui/editdirectoryservicedialog.cpp:164
 #, kde-format
@@ -1739,7 +1740,7 @@ msgid ""
 "directory.</warning>"
 msgstr ""
 "Norādiet savu paroli autentifikācijai LDAP serverī.<nl/><warning>Parole tiks "
-"saglabāta viegli lasāmā veidā konfigurācijas datnē jūsu mājas mapē.</warning>"
+"saglabāta atklātā tekstā konfigurācijas datnē jūsu mājas mapē.</warning>"
 
 #: ui/editdirectoryservicedialog.cpp:176
 #, kde-format
@@ -1754,7 +1755,7 @@ msgstr "Savienojuma drošība (nepieciešama „GnuPG“ 2.2.28. versija vai jau
 #: ui/editdirectoryservicedialog.cpp:183
 #, kde-format
 msgid "Use default connection (probably not TLS secured)"
-msgstr "Lietot noklusējuma konfigurāciju (iespējams bez droša TLS)"
+msgstr "Lietot noklusējuma savienojumu (iespējams, bez TLS aizsardzības)"
 
 #: ui/editdirectoryservicedialog.cpp:185
 #, kde-format
@@ -1763,9 +1764,9 @@ msgid ""
 "Use GnuPG's default to connect to the LDAP server. By default, GnuPG 2.3 and "
 "earlier use a plain, not TLS secured connection. <b>(Not recommended)</b>"
 msgstr ""
-"Izmantoto „GnuPG“ noklusējumu, lai pievienotos LDAP serverim. Pēc "
-"noklusējuma „GnuPG“ 2.3 un agrāki izmanto vienkārša teksta (ne ar TLS "
-"nodrošinātu) savienojumu. <b>(Nav ieteicams</b>"
+"Izmantot „GnuPG“ noklusējumu, lai savienotos ar LDAP serveri. Pēc "
+"noklusējuma „GnuPG“ 2.3 un agrākas versijas izmanto vienkāršu, ar TLS "
+"nenodrošinātu savienojumu. <b>(Nav ieteicams)</b>"
 
 #: ui/editdirectoryservicedialog.cpp:193
 #, kde-format
@@ -1779,7 +1780,7 @@ msgid ""
 "Use a plain, not TLS secured connection to connect to the LDAP server. "
 "<b>(Not recommended)</b>"
 msgstr ""
-"Savienojumam ar LDAP serveri izmantot vienkārša teksta, ne TLS nodrošinātu "
+"Savienojumam ar LDAP serveri izmantot vienkāršu, ar TLS nenodrošinātu "
 "savienojumu. <b>(Nav ieteicams)</b>"
 
 #: ui/editdirectoryservicedialog.cpp:201
@@ -1795,7 +1796,7 @@ msgid ""
 "to the LDAP server. <b>(Recommended)</b>"
 msgstr ""
 "Izmantot ar TLS nodrošinātu savienojumu (uzsākts ar STARTTLS), lai "
-"savienotos ar LDAP serveri. <b>Ieteiceams</b>"
+"savienotos ar LDAP serveri. <b>(Ieteicams)</b>"
 
 #: ui/editdirectoryservicedialog.cpp:210
 #, kde-format
@@ -1829,8 +1830,8 @@ msgid ""
 "<b>(Optional, can usually be left empty)</b> Enter the base DN for this LDAP "
 "server to limit searches to only that subtree of the directory."
 msgstr ""
-"<b>(Neobligāts, var atstāt tukšu)</b> Norādiet pamata DN šim LDAP serveris, "
-"lai ierobežotu meklēšanu tikai līdz attiecīgajam direktorija apakškokam."
+"<b>(Neobligāts, var atstāt tukšu)</b> Norādiet pamata DN šim LDAP serverim, "
+"lai ierobežotu meklēšanu tikai ar attiecīgajam direktorija apakškokam."
 
 #: ui/editdirectoryservicedialog.cpp:234
 #, kde-format
@@ -1884,7 +1885,7 @@ msgctxt "@label label text (required)"
 msgid "%1 (required)"
 msgstr "%1 (nepieciešams)"
 
-#: ui/formtextinput.cpp:126 utils/formatting.cpp:1867
+#: ui/formtextinput.cpp:126 utils/formatting.cpp:1882
 #, kde-format
 msgctxt "@info"
 msgid "Error: %1"
@@ -1987,7 +1988,7 @@ msgid ""
 "<qt><p>An error occurred while fetching the keys from the backend:</p><p><b>"
 "%1</b></p></qt>"
 msgstr ""
-"<qt><p>Gadījās kļūda, mēģinot no aizmugursistēmas ielādēt atslēgas:</p><p><b>"
+"<qt><p>Radās kļūda, mēģinot no aizmugursistēmas ielādēt atslēgas:</p><p><b>"
 "%1</b></p></qt>"
 
 #: ui/keyrequester.cpp:249 ui/keyrequester.cpp:282 ui/keyrequester.cpp:304
@@ -2026,7 +2027,7 @@ msgstr "Atlasiet izmantojamo „OpenPGP“ atslēgu."
 #: ui/keyrequester.cpp:427
 #, kde-format
 msgid "S/MIME Key Selection"
-msgstr "„OpenPGP“ atslēgas atlasīšana"
+msgstr "S/MIME atslēgas atlasīšana"
 
 #: ui/keyrequester.cpp:428
 #, kde-format
@@ -2062,7 +2063,7 @@ msgstr "Atslēga nav derīga."
 #: ui/keyselectiondialog.cpp:80
 #, kde-format
 msgid "The key is expired."
-msgstr "Atslēgas derīgums ir beidzies"
+msgstr "Atslēgas derīgums ir beidzies."
 
 #: ui/keyselectiondialog.cpp:84
 #, kde-format
@@ -2097,7 +2098,7 @@ msgstr "Atslēga nav paredzēta autentifikācijai."
 #: ui/keyselectiondialog.cpp:116
 #, kde-format
 msgid "The key is not secret."
-msgstr "Atslēga nav noslēpums."
+msgstr "Atslēga nav slepena."
 
 #: ui/keyselectiondialog.cpp:127 ui/keyselectiondialog.cpp:138
 #, kde-format
@@ -2123,12 +2124,12 @@ msgstr "nezināma"
 #: ui/keyselectiondialog.cpp:264
 #, kde-format
 msgid "OpenPGP key for <b>%1</b>"
-msgstr "„OpenPGP“ atslēga priekš <b>%1</b>"
+msgstr "„OpenPGP“ atslēga lietotājam <b>%1</b>"
 
 #: ui/keyselectiondialog.cpp:266
 #, kde-format
 msgid "S/MIME key for <b>%1</b>"
-msgstr "S/MIME atslēga priekš <b>%1</b>"
+msgstr "S/MIME atslēga lietotājam <b>%1</b>"
 
 #: ui/keyselectiondialog.cpp:273 utils/formatting.cpp:475
 #, kde-format
@@ -2188,8 +2189,8 @@ msgid ""
 "<qt><p>If you check this box your choice will be stored and you will not be "
 "asked again.</p></qt>"
 msgstr ""
-"<qt><p>Ja atzīmēsiet šo, jūsu izvēle tiks saglabāta un vairs netiks vaicāts."
-"</p></qt>"
+"<qt><p>Ja atzīmēsiet šo, jūsu izvēle tiks saglabāta un jums vairs nevaicās.</"
+"p></qt>"
 
 #: ui/keyselectiondialog.cpp:477
 #, kde-format
@@ -2207,13 +2208,13 @@ msgstr "Palaist &sertifikātu pārvaldnieku"
 #, kde-format
 msgid "No backends found for listing keys. Check your installation."
 msgstr ""
-"Nav atrasta neviena atslēgas uzskaitoša aizmugursistēma. Pārbaudiet "
+"Nav atrasta neviena aizmugursistēma atslēgu uzskaitīšanai. Pārbaudiet "
 "instalāciju."
 
 #: ui/keyselectiondialog.cpp:664
 #, kde-format
 msgid "Could not start certificate manager; please check your installation."
-msgstr "Neizdevās palaist sertifikātu pārvaldnieku. Pārbaudiet -instalāciju."
+msgstr "Neizdevās palaist sertifikātu pārvaldnieku. Pārbaudiet instalāciju."
 
 #: ui/keyselectiondialog.cpp:666
 #, kde-format
@@ -2304,7 +2305,7 @@ msgstr "E-pasta adrese"
 #: ui/nameandemailwidget.cpp:74
 #, kde-format
 msgid "Enter an email address."
-msgstr "Ierakstiet e-pasta adresi"
+msgstr "Ierakstiet e-pasta adresi."
 
 #: ui/nameandemailwidget.cpp:92
 #, kde-format
@@ -2316,7 +2317,9 @@ msgstr "Nosaukums nedrīkst saturēt <, > un @."
 msgctxt "text for screen readers"
 msgid ""
 "The name must not include less-than sign, greater-than sign, and at sign."
-msgstr "Nosaukums nevar saturēt „mazāks par“, „lielāks par“ zīmi un „et“ zīmi."
+msgstr ""
+"Nosaukums nedrīkst saturēt zīmi „mazāks par“, zīmi „lielāks par“ un zīmi "
+"„et“."
 
 #: ui/nameandemailwidget.cpp:96
 #, kde-format
@@ -2324,7 +2327,7 @@ msgid ""
 "The name must be in the format required by your organization and it must not "
 "include <, >, and @."
 msgstr ""
-"Nosaukumam jābūt formātā, ko atpazīst jūsu organizācija, un tas nedrīkst "
+"Nosaukumam jābūt formātā, ko pieprasa jūsu organizācija, un tas nedrīkst "
 "saturēt <, > un @."
 
 #: ui/nameandemailwidget.cpp:99
@@ -2334,8 +2337,8 @@ msgid ""
 "The name must be in the format required by your organization and it must not "
 "include less-than sign, greater-than sign, and at sign."
 msgstr ""
-"Nosaukumam jābūt formātā, ko atpazīst jūsu organizācija, un tas nedrīkst "
-"saturēt „mazāks par“, „lielāks par“ zīmi un „et“ zīmi."
+"Nosaukumam jābūt formātā, ko pieprasa jūsu organizācija, un tas nedrīkst "
+"saturēt zīmi „mazāks par“, zīmi „lielāks par“ un zīmi „et“."
 
 #: ui/nameandemailwidget.cpp:108
 #, kde-format
@@ -2391,7 +2394,7 @@ msgid ""
 msgstr ""
 "Ģenerēt jaunu atslēgu, izmantojot e-pasta adresi.<br/><br/>Atslēga ir "
 "nepieciešama, lai atšifrētu un parakstītu e-pasta vēstules. Jums lūgs "
-"ierakstīt paroli, kas aizsargās šo atslēgu, bet aizsargātā atslēga tiks "
+"ierakstīt paroli, kas aizsargās šo atslēgu, un aizsargātā atslēga tiks "
 "glabāta jūsu mājas mapē."
 
 #: ui/newkeyapprovaldialog.cpp:293
@@ -2404,7 +2407,7 @@ msgstr "Drošības apstiprinājums"
 #, kde-format
 msgctxt "@title:group"
 msgid "Crypto Protocol:"
-msgstr "Šifra protokols:"
+msgstr "Kriptogrāfijas protokols:"
 
 #: ui/newkeyapprovaldialog.cpp:300
 #, kde-format
@@ -2455,7 +2458,8 @@ msgid ""
 msgstr ""
 "Izveidot divas atsevišķas vēstules — vienu šifrētu saņēmējiem ar „OpenPGP“ "
 "atslēgām, bet otru citiem saņēmējiem ar S/MIME atslēgām. Tas ļauj apvienot "
-"abus atslēgu tipus, tomēr apgrūtina saņēmējiem atbildēt visiem adresātiem."
+"abus atslēgu tipus, tomēr var apgrūtināt saņēmējiem atbildēt visiem "
+"adresātiem."
 
 #: ui/newkeyapprovaldialog.cpp:330
 #, kde-format
@@ -2472,7 +2476,7 @@ msgstr "Vēstule tiks izveidota S/MIME formātā."
 #: ui/newkeyapprovaldialog.cpp:381
 #, kde-format
 msgid "Generating key for '%1'..."
-msgstr "Ģenerē atslēgu priekš „%1“..."
+msgstr "Ģenerē atslēgu lietotājam „%1“…"
 
 #: ui/newkeyapprovaldialog.cpp:381
 #, kde-format
@@ -2521,7 +2525,7 @@ msgid ""
 "the sender of this message."
 msgstr ""
 "Vēstules parakstīšana nodrošina kriptogrāfisku apstiprinājumu, ka tieši jūs "
-"esat vēstules sūtītājs"
+"esat vēstules sūtītājs."
 
 #: ui/newkeyapprovaldialog.cpp:634
 #, kde-format
@@ -2601,7 +2605,7 @@ msgstr "Ierakstiet vārdu un e-pasta adresi, ko izmantot šim sertifikātam."
 #: ui/openpgpcertificatecreationdialog.cpp:243
 #, kde-format
 msgid "Enter a name and/or an email address to use for the certificate."
-msgstr "Norādiet vārdu un/vai e-pasta adresi, ko izmanto šim sertifikātam."
+msgstr "Norādiet vārdu un/vai e-pasta adresi, ko izmantot šim sertifikātam."
 
 #: ui/openpgpcertificatecreationdialog.cpp:406
 #, kde-format
@@ -2629,7 +2633,7 @@ msgid ""
 "port number.</item><item>All other items represent readers that were found "
 "by GnuPG.</item></list></para>"
 msgstr ""
-"<para>Atlasiet viedkaršu lasītāju, ko „GnuPG“ izmantot.<list><item>Pirmais "
+"<para>Atlasiet viedkaršu lasītāju, kuru „GnuPG“ izmantos.<list><item>Pirmais "
 "vienums liks „GnuPG“ izmantot pirmo atrasto lasītāju.</item><item>Pēdējais "
 "vienums ļauj norādīt pielāgotu lasītāja ID vai lasītāja pieslēgvietas numuru."
 "</item><item>Visi pārējie vienumi ir „GnuPG“ atrastie lasītāji.</item></"
@@ -2675,7 +2679,7 @@ msgstr "Dilstoši"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy cell contents to clipboard"
-msgstr "Kopēt šūnas saturus starpliktuvē"
+msgstr "Kopēt šūnas saturu starpliktuvē"
 
 #: ui/useridselectioncombo.cpp:529
 #, kde-format
@@ -2759,7 +2763,7 @@ msgstr "%1 bitu %2"
 #: utils/formatting.cpp:358
 #, kde-format
 msgid "Signing (Qualified)"
-msgstr "Parakstīšana (kvalificēts)"
+msgstr "Parakstīšana (kvalificēta)"
 
 #: utils/formatting.cpp:360
 #, kde-format
@@ -2774,7 +2778,7 @@ msgstr "Šifrēšana"
 #: utils/formatting.cpp:367
 #, kde-format
 msgid "Certifying User IDs"
-msgstr "Apliecinošā lietotāja ID"
+msgstr "Lietotāja ID sertificēšana"
 
 #: utils/formatting.cpp:370
 #, kde-format
@@ -2799,7 +2803,7 @@ msgstr "Beidzies termiņš"
 #: utils/formatting.cpp:412
 #, kde-format
 msgid "User ID is certified."
-msgstr "Lietotāja ID ir apliecināts."
+msgstr "Lietotāja ID ir sertificēts."
 
 #: utils/formatting.cpp:418
 #, kde-format
@@ -2852,7 +2856,7 @@ msgstr "Digitālais nospiedums"
 #: utils/formatting.cpp:496
 #, kde-format
 msgid "Certification trust"
-msgstr "Sertifikāta uzticamība"
+msgstr "Sertificēšanas uzticamība"
 
 #: utils/formatting.cpp:498
 #, kde-format
@@ -2878,7 +2882,7 @@ msgstr "Glabāts"
 #, kde-format
 msgctxt "stored..."
 msgid "on SmartCard with serial no. %1"
-msgstr "Viedkartē ar sērijas nr. %1"
+msgstr "viedkartē ar sērijas nr. %1"
 
 #: utils/formatting.cpp:505
 #, kde-format
@@ -2922,7 +2926,7 @@ msgid ""
 "this group can lead to unexpected results."
 msgstr ""
 "Dažus no sertifikātiem šajā grupā nevar izmantot šifrēšanai. Šīs grupas "
-"izmantošana var nest neatbilstošus rezultātus."
+"izmantošana var radīt negaidītus rezultātus."
 
 #: utils/formatting.cpp:582
 #, kde-format
@@ -2995,7 +2999,7 @@ msgstr "neuzticams"
 #, kde-format
 msgctxt "marginal trust"
 msgid "marginal"
-msgstr "minimāla"
+msgstr "daļēja"
 
 #: utils/formatting.cpp:817 utils/formatting.cpp:864
 #, kde-format
@@ -3042,7 +3046,7 @@ msgstr "nederīgs"
 #, kde-format
 msgctxt "as in 'this subkey is ok'"
 msgid "OK"
-msgstr "Laba"
+msgstr "Kārtībā"
 
 #: utils/formatting.cpp:882
 #, kde-format
@@ -3094,7 +3098,7 @@ msgstr "%1 %2 (%3)"
 #: utils/formatting.cpp:1024
 #, kde-format
 msgid "Bad signature by unknown certificate %1: %2"
-msgstr "Nederīgs paraksts no nezināma sertifikāta %1: %2"
+msgstr "Slikts paraksts no nezināma sertifikāta %1: %2"
 
 #: utils/formatting.cpp:1026
 #, kde-format
@@ -3119,12 +3123,12 @@ msgstr "Labs paraksts no nezināma sertifikāta."
 #: utils/formatting.cpp:1040
 #, kde-format
 msgid "Good signature by %1."
-msgstr "Labas paraksts no %1."
+msgstr "Labs paraksts no %1."
 
 #: utils/formatting.cpp:1045
 #, kde-format
 msgid "Invalid signature by unknown certificate %1: %2"
-msgstr "Nederīgs paraksts no nederīga sertifikāta %1: %2"
+msgstr "Nederīgs paraksts no nezināma sertifikāta %1: %2"
 
 #: utils/formatting.cpp:1047
 #, kde-format
@@ -3165,18 +3169,17 @@ msgstr "Šis sertifikāts ir jauns jūsu atslēgu glabātavā."
 #: utils/formatting.cpp:1089
 #, kde-format
 msgid "New user-ids were added to this certificate by the import."
-msgstr ""
-"Šim sertifikātam caur importēšanas darbību ir pievienoti jauni lietotāja ID."
+msgstr "Šim sertifikātam importējot ir pievienoti jauni lietotāja ID."
 
 #: utils/formatting.cpp:1092
 #, kde-format
 msgid "New signatures were added to this certificate by the import."
-msgstr "Šim sertifikātam caur importēšanu ir pievienoti jauni paraksti."
+msgstr "Šim sertifikātam importējot ir pievienoti jauni paraksti."
 
 #: utils/formatting.cpp:1095
 #, kde-format
 msgid "New subkeys were added to this certificate by the import."
-msgstr "Šim sertifikātam caur importēšanu ir pievienotas jaunas apakšatslēgas."
+msgstr "Šim sertifikātam importējot ir pievienotas jaunas apakšatslēgas."
 
 #: utils/formatting.cpp:1098
 #, kde-format
@@ -3267,7 +3270,7 @@ msgid ""
 "The trust model indicates marginally that the certificate belongs to this "
 "recipient."
 msgstr ""
-"Uzticamības modelis netieši norāda, ka sertifikāts pieder šim saņēmējām."
+"Uzticamības modelis daļēji norāda, ka sertifikāts pieder šim saņēmējam."
 
 #: utils/formatting.cpp:1189
 #, kde-format
@@ -3562,7 +3565,8 @@ msgstr "ML-KEM 1024 (Brainpool P-512)"
 msgid ""
 "The signature is valid but the trust in the certificate's validity is only "
 "marginal."
-msgstr "Paraksts ir derīgs, bet uzticamība sertifikāta derīgumā ir minimāla."
+msgstr ""
+"Paraksts ir derīgs, bet uzticamība sertifikāta derīgumam ir tikai daļēja."
 
 #: utils/formatting.cpp:1504
 #, kde-format
@@ -3573,7 +3577,7 @@ msgstr "Paraksts ir derīgs un sertifikāts ir pilnībā uzticams."
 #, kde-format
 msgid ""
 "The signature is valid and the certificate's validity is ultimately trusted."
-msgstr "Paraksts ir derīgs un sertifikāts ir pavisam un pilnībā uzticams."
+msgstr "Paraksts ir derīgs, un sertifikāts ir neierobežoti uzticams."
 
 #: utils/formatting.cpp:1508
 #, kde-format
@@ -3585,7 +3589,7 @@ msgstr "Paraksts ir derīgs, bet sertifikāta derīgums <em>nav uzticams</em>."
 #: utils/formatting.cpp:1510
 #, kde-format
 msgid "The signature is valid but the certificate's validity is unknown."
-msgstr "Paraksts r derīgs, bet sertifikāta derīgums nav zināms."
+msgstr "Paraksts ir derīgs, bet sertifikāta derīgums nav zināms."
 
 #: utils/formatting.cpp:1513
 #, kde-format
@@ -3627,7 +3631,7 @@ msgctxt ""
 "%1 is a placeholder for the name of a compliance mode. E.g. NATO RESTRICTED "
 "compliant or VS-NfD compliant"
 msgid "The signature is %1."
-msgstr "Paraksts ir %1"
+msgstr "Paraksts ir %1."
 
 #: utils/formatting.cpp:1587
 #, kde-format
@@ -3702,7 +3706,7 @@ msgstr "CRL trūkst"
 #: utils/formatting.cpp:1637
 #, kde-format
 msgid "CRL too old"
-msgstr "CRl ir par vecu"
+msgstr "CRL ir par vecu"
 
 #: utils/formatting.cpp:1639
 #, kde-format
@@ -3717,10 +3721,10 @@ msgstr "Sistēmas kļūda"
 #: utils/formatting.cpp:1643
 #, kde-format
 msgid "Bad signature"
-msgstr "Nederīgs paraksts"
+msgstr "Slikts paraksts"
 
-#: utils/formatting.cpp:1694 utils/formatting.cpp:1758
-#: utils/formatting.cpp:1865
+#: utils/formatting.cpp:1694 utils/formatting.cpp:1765
+#: utils/formatting.cpp:1880
 #, kde-format
 msgid "The signature is invalid: %1"
 msgstr "Paraksts ir nederīgs: %1"
@@ -3730,7 +3734,25 @@ msgstr "Paraksts ir nederīgs: %1"
 msgid "You can search the certificate on a keyserver or import it from a file."
 msgstr "Varat meklēt sertifikātu atslēgu serverī vai to importēt no datnes."
 
-#: utils/formatting.cpp:1707 utils/formatting.cpp:1717
+#: utils/formatting.cpp:1705 utils/formatting.cpp:1923
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Technically, signature and data match, but the signing certificate is not "
+#| "marked as trusted. Therefore the data cannot be trusted to originate from "
+#| "the stated source."
+msgctxt "@info"
+msgid ""
+"Technically, signature and data match, but the signing certificate is not "
+"marked as trusted. It was obtained from a Web Key Directory (WKD), which "
+"suggests it belongs to a person controlling this email address. However, "
+"there is no further assurance that this matches the signer's real identity."
+msgstr ""
+"Tehniski paraksts un dati atbilst, tomēr parakstīšanas sertifikāts nav "
+"atzīmēts kā uzticams. Līdz ar to nevar uzticēties, ka datu izcelsme ir "
+"norādītais avots."
+
+#: utils/formatting.cpp:1714 utils/formatting.cpp:1724
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3740,19 +3762,19 @@ msgstr ""
 "Paraksts ir derīgs, tomēr tajā lietoto atslēgu neesat sertificējis jūs vai "
 "cita uzticama persona."
 
-#: utils/formatting.cpp:1709 utils/formatting.cpp:1748
+#: utils/formatting.cpp:1716 utils/formatting.cpp:1755
 #, kde-format
 msgctxt "@info"
 msgid ""
 "The signature is valid but the used certificate is not certified by a "
 "trustworthy Certificate Authority or the Certificate Authority is unknown."
 msgstr ""
-"Paraksts ir derīgs, tomēr tajā lietoto atslēgu nav sertificējusi "
-"sertificēšanas iestāde, vai arī attiecīgā sertificēšanas iestāde nav "
-"pazīstama."
+"Paraksts ir derīgs, tomēr tajā lietoto sertifikātu nav sertificējusi "
+"uzticama sertificēšanas iestāde, vai arī šī sertificēšanas iestāde nav "
+"zināma."
 
-#: utils/formatting.cpp:1712 utils/formatting.cpp:1732
-#: utils/formatting.cpp:1751
+#: utils/formatting.cpp:1719 utils/formatting.cpp:1739
+#: utils/formatting.cpp:1758
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3762,23 +3784,23 @@ msgstr ""
 "<strong>Uzmanību:</strong> nav nekādu pazīmju, ka šis paraksts tiešām "
 "piederētu norādītajam īpašniekam."
 
-#: utils/formatting.cpp:1718 utils/formatting.cpp:1728
+#: utils/formatting.cpp:1725 utils/formatting.cpp:1735
 #, kde-format
 msgctxt "@info"
 msgid ""
 "<strong>Warning:</strong> It is not certain that the signature belongs to "
 "the owner."
 msgstr ""
-"<strong>uzmanību:</strong> Nav zināms, vai paraksts tiešām pieder "
-"norādītajam īpašniekam"
+"<strong>Uzmanību:</strong> nav zināms, vai paraksts tiešām pieder "
+"norādītajam īpašniekam."
 
-#: utils/formatting.cpp:1724
+#: utils/formatting.cpp:1731
 #, kde-format
 msgctxt "@info"
 msgid "The signature is valid but it has expired."
 msgstr "Paraksts ir derīgs, bet tā derīguma termiņš ir beidzies."
 
-#: utils/formatting.cpp:1726 utils/formatting.cpp:1730
+#: utils/formatting.cpp:1733 utils/formatting.cpp:1737
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3788,32 +3810,32 @@ msgstr ""
 "Paraksts ir derīgs, bet tā derīguma termiņš ir beidzies un lietoto atslēgu "
 "neesat sertificējis jūs vai cita uzticama persona."
 
-#: utils/formatting.cpp:1741
+#: utils/formatting.cpp:1748
 #, kde-format
 msgctxt "@info"
 msgid "The signature is valid but the used key has expired."
 msgstr ""
 "Paraksts ir derīgs, bet lietotās atslēgas derīguma termiņš ir beidzies."
 
-#: utils/formatting.cpp:1743
+#: utils/formatting.cpp:1750
 #, kde-format
 msgctxt "@info"
 msgid "The signature is valid but the used key has been revoked."
-msgstr "Paraksts ir derīgs, bet lietotās atslēgas derīgums ir atsaukts."
+msgstr "Paraksts ir derīgs, bet lietotā atslēga ir atsaukta."
 
-#: utils/formatting.cpp:1744
+#: utils/formatting.cpp:1751
 #, kde-format
 msgctxt "@info"
 msgid "<strong>Warning:</strong> This could mean that the signature is forged."
 msgstr "<strong>Uzmanību:</strong> tas var nozīmēt, ka paraksts ir viltots."
 
-#: utils/formatting.cpp:1746
+#: utils/formatting.cpp:1753
 #, kde-format
 msgctxt "@info"
 msgid "The used key is not certified by you or any trusted person."
 msgstr "Izmantoto atslēgu nesertificējāt jūs vai cita uzticama persona."
 
-#: utils/formatting.cpp:1777
+#: utils/formatting.cpp:1784
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3823,7 +3845,7 @@ msgstr ""
 "Paraksta verifikācija izdevās: vēstule un paraksts atbilst un sertifikāts ir "
 "derīgs un uzticams."
 
-#: utils/formatting.cpp:1778
+#: utils/formatting.cpp:1785
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3833,53 +3855,53 @@ msgstr ""
 "Paraksta verifikācija izdevās: dati un paraksts atbilst un sertifikāts ir "
 "derīgs un uzticams."
 
-#: utils/formatting.cpp:1787
+#: utils/formatting.cpp:1794
 #, kde-format
 msgctxt "@info"
 msgid "Message and signature do not match."
 msgstr "Vēstule un paraksts neatbilst."
 
-#: utils/formatting.cpp:1789 utils/formatting.cpp:1795
+#: utils/formatting.cpp:1796 utils/formatting.cpp:1802
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate must not be trusted."
-msgstr "Parakstīšanas sertifikātam nevar uzticēties."
+msgstr "Parakstīšanas sertifikātam nedrīkst uzticēties."
 
-#: utils/formatting.cpp:1790 utils/formatting.cpp:1810
-#: utils/formatting.cpp:1830 utils/formatting.cpp:1838
-#: utils/formatting.cpp:1846 utils/formatting.cpp:1854
+#: utils/formatting.cpp:1797 utils/formatting.cpp:1817
+#: utils/formatting.cpp:1845 utils/formatting.cpp:1853
+#: utils/formatting.cpp:1861 utils/formatting.cpp:1869
 #, kde-format
 msgctxt "@info"
 msgid "The message cannot be trusted. Reason: %1"
 msgstr "Vēstule nav uzticama. Iemesls: %1"
 
-#: utils/formatting.cpp:1793
+#: utils/formatting.cpp:1800
 #, kde-format
 msgctxt "@info"
 msgid "Data and signature do not match."
-msgstr "Datums un paraksts neatbilst."
+msgstr "Dati un paraksts neatbilst."
 
-#: utils/formatting.cpp:1796 utils/formatting.cpp:1811
-#: utils/formatting.cpp:1831 utils/formatting.cpp:1839
-#: utils/formatting.cpp:1847 utils/formatting.cpp:1855
+#: utils/formatting.cpp:1803 utils/formatting.cpp:1818
+#: utils/formatting.cpp:1846 utils/formatting.cpp:1854
+#: utils/formatting.cpp:1862 utils/formatting.cpp:1870
 #, kde-format
 msgctxt "@info"
 msgid "The data cannot be trusted. Reason: %1"
-msgstr "Datumam nevar uzticēties. Iemesls: %1"
+msgstr "Datiem nevar uzticēties. Iemesls: %1"
 
-#: utils/formatting.cpp:1800
+#: utils/formatting.cpp:1807
 #, kde-format
 msgctxt "@info"
 msgid "The signature claims to be from %1 and is dated %2."
 msgstr "Paraksts apgalvo, ka izcelsme ir %1 un datums ir %2."
 
-#: utils/formatting.cpp:1804
+#: utils/formatting.cpp:1811
 #, kde-format
 msgctxt "@info"
 msgid "The signature claims to be from %1."
 msgstr "Paraksts apgalvo, ka to ir pievienojis %1."
 
-#: utils/formatting.cpp:1809
+#: utils/formatting.cpp:1816
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3887,51 +3909,71 @@ msgid ""
 "not available."
 msgstr "Parakstu nevar verificēt, jo atbilstošais sertifikāts nav pieejams."
 
-#: utils/formatting.cpp:1815
+#: utils/formatting.cpp:1822
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate’s fingerprint is %1."
 msgstr "Parakstīšanas sertifikāta digitālais nospiedums ir %1."
 
-#: utils/formatting.cpp:1820
+#: utils/formatting.cpp:1827
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate’s serial number and issuer are %1."
 msgstr "Parakstīšanas sertifikāta sērijas numurs un izdevējs ir %1."
 
-#: utils/formatting.cpp:1828
+#: utils/formatting.cpp:1835
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "It cannot be verified whether the message originates from the stated "
+#| "source."
+msgctxt "@info"
+msgid ""
+"There is limited trust that the message originates from the stated source."
+msgstr "Nevar verificēt, vai vēstules izcelsme atbilst norādītajam avotam."
+
+#: utils/formatting.cpp:1836
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "It cannot be verified whether the data originates from the stated source."
+msgctxt "@info"
+msgid "There is limited trust that the data originates from the stated source."
+msgstr "Nav iespējams verificēt, vai datu izcelsme ir norādītais avots."
+
+#: utils/formatting.cpp:1843
 #, kde-format
 msgctxt "@info"
 msgid ""
 "It cannot be verified whether the message originates from the stated source."
 msgstr "Nevar verificēt, vai vēstules izcelsme atbilst norādītajam avotam."
 
-#: utils/formatting.cpp:1829
+#: utils/formatting.cpp:1844
 #, kde-format
 msgctxt "@info"
 msgid ""
 "It cannot be verified whether the data originates from the stated source."
 msgstr "Nav iespējams verificēt, vai datu izcelsme ir norādītais avots."
 
-#: utils/formatting.cpp:1837
+#: utils/formatting.cpp:1852
 #, kde-format
 msgctxt "@info"
 msgid "The signature has expired."
 msgstr "Paraksta derīguma termiņš ir beidzies."
 
-#: utils/formatting.cpp:1845
+#: utils/formatting.cpp:1860
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate has expired."
 msgstr "Parakstīšanas sertifikāta derīguma termiņš ir beidzies."
 
-#: utils/formatting.cpp:1853
+#: utils/formatting.cpp:1868
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate has been revoked."
-msgstr "Parakstīšanas sertifikāta derīgums ir atsaukts"
+msgstr "Parakstīšanas sertifikāta derīgums ir atsaukts."
 
-#: utils/formatting.cpp:1894
+#: utils/formatting.cpp:1909
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3939,9 +3981,9 @@ msgid ""
 "needed to verify the message."
 msgstr ""
 "Parakstīšanas sertifikāts neatrodas jūsu sertifikātu sarakstā, tomēr tas ir "
-"nepieciešamas vēstules verificēšanai."
+"nepieciešams vēstules verificēšanai."
 
-#: utils/formatting.cpp:1896
+#: utils/formatting.cpp:1911
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3951,7 +3993,25 @@ msgstr ""
 "Parakstīšanas sertifikāts neatrodas jūsu sertifikātu sarakstā, tomēr tas ir "
 "nepieciešams datu verificēšanai."
 
-#: utils/formatting.cpp:1903
+#: utils/formatting.cpp:1918
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Technically, signature and message match, but the signing certificate is "
+#| "not marked as trusted. Therefore the message cannot be trusted to "
+#| "originate from the stated source."
+msgctxt "@info"
+msgid ""
+"Technically, signature and message match, but the signing certificate is not "
+"marked as trusted. It was obtained from a Web Key Directory (WKD), which "
+"suggests it belongs to a person controlling this email address. However, "
+"there is no further assurance that this matches the sender's real identity."
+msgstr ""
+"Tehniski paraksts un vēstule atbilst, tomēr parakstīšanas sertifikāts nav "
+"atzīmēts kā uzticams. Līdz ar to nevar uzticēties, ka vēstules izcelsme ir "
+"norādītais avots."
+
+#: utils/formatting.cpp:1930
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3963,7 +4023,7 @@ msgstr ""
 "atzīmēts kā uzticams. Līdz ar to nevar uzticēties, ka vēstules izcelsme ir "
 "norādītais avots."
 
-#: utils/formatting.cpp:1907
+#: utils/formatting.cpp:1934
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3975,7 +4035,7 @@ msgstr ""
 "atzīmēts kā uzticams. Līdz ar to nevar uzticēties, ka datu izcelsme ir "
 "norādītais avots."
 
-#: utils/formatting.cpp:1915
+#: utils/formatting.cpp:1942
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3983,11 +4043,11 @@ msgid ""
 "can be trusted. Therefore the message cannot be trusted. Technically, "
 "signature and message match."
 msgstr ""
-"Gadījumā, kas sertifikātam ir beidzies derīguma termiņš, nav iespējams "
+"Gadījumā, ja sertifikātam ir beidzies derīguma termiņš, nav iespējams "
 "novērtēt, vai sertifikāts ir uzticams. Līdz ar to vēstulei nevar uzticēties. "
 "Tehniski paraksts un vēstule sakrīt."
 
-#: utils/formatting.cpp:1917
+#: utils/formatting.cpp:1944
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3997,7 +4057,7 @@ msgstr ""
 "Ja sertifikāts bija derīgs un uzticams, kad saņēmāt vēstuli, vēstule "
 "visdrīzāk ir derīga."
 
-#: utils/formatting.cpp:1920
+#: utils/formatting.cpp:1947
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4005,21 +4065,21 @@ msgid ""
 "can be trusted. Therefore the data cannot be trusted. Technically, signature "
 "and data match."
 msgstr ""
-"Gadījumā, kas sertifikātam ir beidzies derīguma termiņš, nav iespējams "
+"Gadījumā, ja sertifikātam ir beidzies derīguma termiņš, nav iespējams "
 "novērtēt, vai sertifikāts ir uzticams. Līdz ar to datiem nevar uzticēties. "
 "Tehniski paraksts un dati sakrīt."
 
-#: utils/formatting.cpp:1922
+#: utils/formatting.cpp:1949
 #, kde-format
 msgctxt "@info"
 msgid ""
 "If the certificate was valid and trusted when you received the data, the "
 "data is likely valid."
 msgstr ""
-"Ja sertifikāts bija derīgs un uzticams, kad saņēmāt datus, vēstule visdrīzāk "
-"ir derīga."
+"Ja sertifikāts bija derīgs un uzticams, kad saņēmāt datus, dati visdrīzāk ir "
+"derīgi."
 
-#: utils/formatting.cpp:1927
+#: utils/formatting.cpp:1954
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4031,7 +4091,7 @@ msgstr ""
 "iespējams, izmanto kāda trešā puse. Līdz ar to vēstulei nevar uzticēties. "
 "Tehniski paraksts un vēstule sakrīt."
 
-#: utils/formatting.cpp:1930
+#: utils/formatting.cpp:1957
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4041,7 +4101,7 @@ msgstr ""
 "Iespējams, ka vēstuli saņēmāt laikā, kad sertifikāts joprojām bija derīgs un "
 "uzticams. Tādā gadījumā vēstule var būt derīga."
 
-#: utils/formatting.cpp:1934
+#: utils/formatting.cpp:1961
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4053,7 +4113,7 @@ msgstr ""
 "iespējams, izmanto kāda trešā puse. Līdz ar to datiem nevar uzticēties. "
 "Tehniski paraksts un dati sakrīt."
 
-#: utils/formatting.cpp:1937
+#: utils/formatting.cpp:1964
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4063,7 +4123,7 @@ msgstr ""
 "Iespējams, ka datus saņēmāt laikā, kad sertifikāts joprojām bija derīgs un "
 "uzticams. Tādā gadījumā dati var būt derīgi."
 
-#: utils/formatting.cpp:1945
+#: utils/formatting.cpp:1972
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4074,10 +4134,10 @@ msgid ""
 msgstr ""
 "Vēstule vai paraksts ir mainīts. Tas var notikt kā negadījums (piemēram, "
 "kļūda sūtīšanas procesā), nejauši (piemēram, vēstule ir nejauši izmainīta "
-"pēc parakstīšanas vai to ir izmainījusi e-pasta programma) vai speciāli "
-"(speciāla manipulācija)."
+"pēc parakstīšanas vai to ir izmainījusi e-pasta programma) vai tīši "
+"(apzināta manipulācija)."
 
-#: utils/formatting.cpp:1950
+#: utils/formatting.cpp:1977
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4088,10 +4148,10 @@ msgid ""
 msgstr ""
 "Dati vai paraksts ir mainīts. Tas var notikt kā negadījums (piemēram, kļūda "
 "sūtīšanas procesā), nejauši (piemēram, dati ir nejauši izmainīti pēc "
-"parakstīšanas vai to ir izmainījusi e-pasta programma) vai speciāli "
-"(speciāla manipulācija)."
+"parakstīšanas vai to ir izmainījusi e-pasta programma) vai tīši (apzināta "
+"manipulācija)."
 
-#: utils/formatting.cpp:1979
+#: utils/formatting.cpp:2006
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4101,7 +4161,7 @@ msgstr ""
 "Meklējiet sertifikātu serverī vai palūdziet to sūtītājam. Pēc sertifikāta "
 "importēšanas vēstuli atkal pārbaudiet."
 
-#: utils/formatting.cpp:1980
+#: utils/formatting.cpp:2007
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4111,7 +4171,7 @@ msgstr ""
 "Meklējiet sertifikātu serverī vai palūdziet to sūtītājam. Pēc sertifikāta "
 "importēšanas datus atkal pārbaudiet."
 
-#: utils/formatting.cpp:1986
+#: utils/formatting.cpp:2014
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4121,17 +4181,17 @@ msgstr ""
 "Verificējiet sertifikāta digitālo nospiedumu un to sertificējiet. Pēc tam "
 "vēlreiz verificējiet vēstuli."
 
-#: utils/formatting.cpp:1987
+#: utils/formatting.cpp:2015
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Verify the certificate’s Root-CA fingerprint and trust it. Then verify the "
 "message again."
 msgstr ""
-"Verificējiet vēstules „Root-CA“ digitālo nospiedumu un tam uzticieties. Pēc "
-"tam vēlreiz verificējiet vēstuli."
+"Verificējiet sertifikāta „Root-CA“ digitālo nospiedumu un tam uzticieties. "
+"Pēc tam vēlreiz verificējiet vēstuli."
 
-#: utils/formatting.cpp:1990
+#: utils/formatting.cpp:2018
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4141,17 +4201,17 @@ msgstr ""
 "Verificējiet sertifikāta digitālo nospiedumu un to sertificējiet. Pēc tam "
 "vēlreiz verificējiet datus."
 
-#: utils/formatting.cpp:1991
+#: utils/formatting.cpp:2019
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Verify the certificate’s Root-CA fingerprint and trust it. Then verify the "
 "data again."
 msgstr ""
-"Verificējiet vēstules „Root-CA“ digitālo nospiedumu un tam uzticieties. Pēc "
-"tam vēlreiz verificējiet datus."
+"Verificējiet sertifikāta „Root-CA“ digitālo nospiedumu un tam uzticieties. "
+"Pēc tam vēlreiz verificējiet datus."
 
-#: utils/formatting.cpp:1999
+#: utils/formatting.cpp:2027
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4161,7 +4221,7 @@ msgstr ""
 "Meklējiet atjauninātu sertifikātu serverī vai palūdziet to sūtītājam. Pēc "
 "sertifikāta importēšanas vēstuli atkal pārbaudiet."
 
-#: utils/formatting.cpp:2001 utils/formatting.cpp:2014
+#: utils/formatting.cpp:2029 utils/formatting.cpp:2042
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4172,7 +4232,7 @@ msgstr ""
 "un, ja nepieciešams, lūdziet parakstītāju atkārtoti nosūtīt vēstuli, kas "
 "būtu parakstīta ar pašreizējo sertifikātu."
 
-#: utils/formatting.cpp:2006
+#: utils/formatting.cpp:2034
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4182,7 +4242,7 @@ msgstr ""
 "Meklējiet atjauninātu sertifikātu serverī vai palūdziet to sūtītājam. Pēc "
 "sertifikāta importēšanas datus atkal pārbaudiet."
 
-#: utils/formatting.cpp:2008 utils/formatting.cpp:2018
+#: utils/formatting.cpp:2036 utils/formatting.cpp:2046
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4193,13 +4253,13 @@ msgstr ""
 "un, ja nepieciešams, lūdziet parakstītāju atkārtoti nosūtīt datus, kas būtu "
 "parakstīti ar pašreizējo sertifikātu."
 
-#: utils/formatting.cpp:2022
+#: utils/formatting.cpp:2050
 #, kde-format
 msgctxt "@info"
 msgid "Ask the sender to resend the message."
 msgstr "Lūdziet sūtītājam vēstuli nosūtīt no jauna."
 
-#: utils/formatting.cpp:2023
+#: utils/formatting.cpp:2051
 #, kde-format
 msgctxt "@info"
 msgid "Ask the sender to resend the data."

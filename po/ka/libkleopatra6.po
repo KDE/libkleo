@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkleo\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-18 01:06+0000\n"
 "PO-Revision-Date: 2026-10-20 06:29+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -1783,7 +1783,7 @@ msgctxt "@label label text (required)"
 msgid "%1 (required)"
 msgstr "%1 (აუცილებელია)"
 
-#: ui/formtextinput.cpp:126 utils/formatting.cpp:1867
+#: ui/formtextinput.cpp:126 utils/formatting.cpp:1882
 #, kde-format
 msgctxt "@info"
 msgid "Error: %1"
@@ -3605,8 +3605,8 @@ msgstr "სისტემური შეცდომა"
 msgid "Bad signature"
 msgstr "არასწორი ხელმოწერა"
 
-#: utils/formatting.cpp:1694 utils/formatting.cpp:1758
-#: utils/formatting.cpp:1865
+#: utils/formatting.cpp:1694 utils/formatting.cpp:1765
+#: utils/formatting.cpp:1880
 #, kde-format
 msgid "The signature is invalid: %1"
 msgstr "ხელმოწერა არასწორია: %1"
@@ -3618,7 +3618,25 @@ msgstr ""
 "შეგიძლიათ, სერტიფიკატი, გასაღებების სერვერზე მოძებნოთ, ან ფაილიდან "
 "შემოიტანოთ."
 
-#: utils/formatting.cpp:1707 utils/formatting.cpp:1717
+#: utils/formatting.cpp:1705 utils/formatting.cpp:1923
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Technically, signature and data match, but the signing certificate is not "
+#| "marked as trusted. Therefore the data cannot be trusted to originate from "
+#| "the stated source."
+msgctxt "@info"
+msgid ""
+"Technically, signature and data match, but the signing certificate is not "
+"marked as trusted. It was obtained from a Web Key Directory (WKD), which "
+"suggests it belongs to a person controlling this email address. However, "
+"there is no further assurance that this matches the signer's real identity."
+msgstr ""
+"ტექნიკურად ხელმოწერა და მონაცემები ემთხვევა, მაგრამ ხელმოწერის სერტიფიკატი "
+"სანდოდ არაა მონიშნული. ამიტომ მითითებული წყაროდან მიღებული მონაცემების ნდობა "
+"არ შეიძლება."
+
+#: utils/formatting.cpp:1714 utils/formatting.cpp:1724
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3628,7 +3646,7 @@ msgstr ""
 "ხელმოწერა სწორია, მაგრამ გამოყენებული გასაღები თქვენს ან სანდო პიროვნების "
 "მიერ სერტიფიცირებული არაა."
 
-#: utils/formatting.cpp:1709 utils/formatting.cpp:1748
+#: utils/formatting.cpp:1716 utils/formatting.cpp:1755
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3638,8 +3656,8 @@ msgstr ""
 "სერტიფიკატი სწორია, მაგრამ გამოყენებული სერტიფიკატი არაა სერტიფიცირებული "
 "სანდო სერტიფიკატის ავტორიტეტის მიერ ან სერტიფიკატის ავტორიტეტი უცნობია."
 
-#: utils/formatting.cpp:1712 utils/formatting.cpp:1732
-#: utils/formatting.cpp:1751
+#: utils/formatting.cpp:1719 utils/formatting.cpp:1739
+#: utils/formatting.cpp:1758
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3649,7 +3667,7 @@ msgstr ""
 "<strong>გაფრთხილება:</strong>ნიშანი, რომ სერტიფიკატი ამ მიმღებს ეკუთვნის, არ "
 "არსებობს."
 
-#: utils/formatting.cpp:1718 utils/formatting.cpp:1728
+#: utils/formatting.cpp:1725 utils/formatting.cpp:1735
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3659,13 +3677,13 @@ msgstr ""
 "<strong>გაფრთხილება:</strong> ის, რომ სერტიფიკატი მფლობელს ეკუთვნის, "
 "გარკვეული არაა."
 
-#: utils/formatting.cpp:1724
+#: utils/formatting.cpp:1731
 #, kde-format
 msgctxt "@info"
 msgid "The signature is valid but it has expired."
 msgstr "ხელმოწერა სწორია, მაგრამ მისი ვადა ამოწურულია."
 
-#: utils/formatting.cpp:1726 utils/formatting.cpp:1730
+#: utils/formatting.cpp:1733 utils/formatting.cpp:1737
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3675,33 +3693,33 @@ msgstr ""
 "ხელმოწერა სწორია, მაგრამ მისი ვადა ამოწურულია და გამოყენებული გასაღები "
 "თქვენს ან სანდო პიროვნების მიერ სერტიფიცირებული არაა."
 
-#: utils/formatting.cpp:1741
+#: utils/formatting.cpp:1748
 #, kde-format
 msgctxt "@info"
 msgid "The signature is valid but the used key has expired."
 msgstr "ხელმოწერა სწორია, მაგრამ გამოყენებული გასაღების ვადა ამოწურულია."
 
-#: utils/formatting.cpp:1743
+#: utils/formatting.cpp:1750
 #, kde-format
 msgctxt "@info"
 msgid "The signature is valid but the used key has been revoked."
 msgstr "ხელმოწერა სწორია, მაგრამ გამოყენებული გასაღები გაუქმდა."
 
-#: utils/formatting.cpp:1744
+#: utils/formatting.cpp:1751
 #, kde-format
 msgctxt "@info"
 msgid "<strong>Warning:</strong> This could mean that the signature is forged."
 msgstr ""
 "<strong>გაფრთხილება:</strong> ეს შეიძლება ნიშნავდეს, რომ ხელმოწერა ყალბია."
 
-#: utils/formatting.cpp:1746
+#: utils/formatting.cpp:1753
 #, kde-format
 msgctxt "@info"
 msgid "The used key is not certified by you or any trusted person."
 msgstr ""
 "გამოყენებული გასაღები თქვენს ან სანდო პიროვნების მიერ სერტიფიცირებული არაა."
 
-#: utils/formatting.cpp:1777
+#: utils/formatting.cpp:1784
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3711,7 +3729,7 @@ msgstr ""
 "ხელმოწერის გადამოწმება წარმატებული აღმოჩნდა: შეტყობინება და ხელმოწერა "
 "ემთხვევა, სერტიფიკატი კი სწორია და სანდო."
 
-#: utils/formatting.cpp:1778
+#: utils/formatting.cpp:1785
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3721,53 +3739,53 @@ msgstr ""
 "ხელმოწერის გადამოწმება წარმატებული აღმოჩნდა: მონაცემები და ხელმოწერა "
 "ემთხვევა, სერტიფიკატი კი სწორია და სანდო."
 
-#: utils/formatting.cpp:1787
+#: utils/formatting.cpp:1794
 #, kde-format
 msgctxt "@info"
 msgid "Message and signature do not match."
 msgstr "შეტყობინება და ხელმოწერა არ ემთხვევა."
 
-#: utils/formatting.cpp:1789 utils/formatting.cpp:1795
+#: utils/formatting.cpp:1796 utils/formatting.cpp:1802
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate must not be trusted."
 msgstr "ხელმოწერის სერტიფიკატი სანდო არ უნდა იყოს."
 
-#: utils/formatting.cpp:1790 utils/formatting.cpp:1810
-#: utils/formatting.cpp:1830 utils/formatting.cpp:1838
-#: utils/formatting.cpp:1846 utils/formatting.cpp:1854
+#: utils/formatting.cpp:1797 utils/formatting.cpp:1817
+#: utils/formatting.cpp:1845 utils/formatting.cpp:1853
+#: utils/formatting.cpp:1861 utils/formatting.cpp:1869
 #, kde-format
 msgctxt "@info"
 msgid "The message cannot be trusted. Reason: %1"
 msgstr "შეტყობინების ნდობა შეუძლებელია. მიზეზი: %1"
 
-#: utils/formatting.cpp:1793
+#: utils/formatting.cpp:1800
 #, kde-format
 msgctxt "@info"
 msgid "Data and signature do not match."
 msgstr "მონაცემები და ხელმოწერა არ ემთხვევა."
 
-#: utils/formatting.cpp:1796 utils/formatting.cpp:1811
-#: utils/formatting.cpp:1831 utils/formatting.cpp:1839
-#: utils/formatting.cpp:1847 utils/formatting.cpp:1855
+#: utils/formatting.cpp:1803 utils/formatting.cpp:1818
+#: utils/formatting.cpp:1846 utils/formatting.cpp:1854
+#: utils/formatting.cpp:1862 utils/formatting.cpp:1870
 #, kde-format
 msgctxt "@info"
 msgid "The data cannot be trusted. Reason: %1"
 msgstr "მონაცემების ნდობა შეუძლებელია. მიზეზი: %1"
 
-#: utils/formatting.cpp:1800
+#: utils/formatting.cpp:1807
 #, kde-format
 msgctxt "@info"
 msgid "The signature claims to be from %1 and is dated %2."
 msgstr "ხელმოწერა აცხადებს, რომ არის %1 და მისი თარიღია %2."
 
-#: utils/formatting.cpp:1804
+#: utils/formatting.cpp:1811
 #, kde-format
 msgctxt "@info"
 msgid "The signature claims to be from %1."
 msgstr "ხელმოწერა აცხადებს, რომ არის %1-დან."
 
-#: utils/formatting.cpp:1809
+#: utils/formatting.cpp:1816
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3777,19 +3795,40 @@ msgstr ""
 "ხელმოწერის გადამოწმება შეუძლებელია, რადგან შესაბამისი სერტიფიკატი "
 "მიუწვდომელია."
 
-#: utils/formatting.cpp:1815
+#: utils/formatting.cpp:1822
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate’s fingerprint is %1."
 msgstr "ხელმოწერის სერტიფიკატის ანაბეჭდია %1."
 
-#: utils/formatting.cpp:1820
+#: utils/formatting.cpp:1827
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate’s serial number and issuer are %1."
 msgstr "ხელმოწერის სერტიფიკატის სერიული ნომერი და გამომცემია %1."
 
-#: utils/formatting.cpp:1828
+#: utils/formatting.cpp:1835
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "It cannot be verified whether the message originates from the stated "
+#| "source."
+msgctxt "@info"
+msgid ""
+"There is limited trust that the message originates from the stated source."
+msgstr ""
+"შეუძლებელია გადამოწმება, მოდის, თუ არა შეტყობინება მითითებული წყაროდან."
+
+#: utils/formatting.cpp:1836
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "It cannot be verified whether the data originates from the stated source."
+msgctxt "@info"
+msgid "There is limited trust that the data originates from the stated source."
+msgstr "შეუძლებელია გადამოწმება, მოდის, თუ არა მონაცემები მითითებული წყაროდან."
+
+#: utils/formatting.cpp:1843
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3797,32 +3836,32 @@ msgid ""
 msgstr ""
 "შეუძლებელია გადამოწმება, მოდის, თუ არა შეტყობინება მითითებული წყაროდან."
 
-#: utils/formatting.cpp:1829
+#: utils/formatting.cpp:1844
 #, kde-format
 msgctxt "@info"
 msgid ""
 "It cannot be verified whether the data originates from the stated source."
 msgstr "შეუძლებელია გადამოწმება, მოდის, თუ არა მონაცემები მითითებული წყაროდან."
 
-#: utils/formatting.cpp:1837
+#: utils/formatting.cpp:1852
 #, kde-format
 msgctxt "@info"
 msgid "The signature has expired."
 msgstr "ხელმოწერის ვადა ამოწურულია."
 
-#: utils/formatting.cpp:1845
+#: utils/formatting.cpp:1860
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate has expired."
 msgstr "ხელმოწერის სერტიფიკატი ვადაგასულია."
 
-#: utils/formatting.cpp:1853
+#: utils/formatting.cpp:1868
 #, kde-format
 msgctxt "@info"
 msgid "The signing certificate has been revoked."
 msgstr "ხელმოწერის სერტიფიკატი გაუქმებულია."
 
-#: utils/formatting.cpp:1894
+#: utils/formatting.cpp:1909
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3832,7 +3871,7 @@ msgstr ""
 "თქვენი სერტიფიკატების სიაში ხელმოწერის სერტიფიკატი წარმოდგენილი არაა, მაგრამ "
 "ის საჭიროა შეტყობინების გადასამოწმებლად."
 
-#: utils/formatting.cpp:1896
+#: utils/formatting.cpp:1911
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3842,7 +3881,25 @@ msgstr ""
 "თქვენი სერტიფიკატების სიაში ხელმოწერის სერტიფიკატი წარმოდგენილი არაა, მაგრამ "
 "ის საჭიროა მონაცემების გადასამოწმებლად."
 
-#: utils/formatting.cpp:1903
+#: utils/formatting.cpp:1918
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Technically, signature and message match, but the signing certificate is "
+#| "not marked as trusted. Therefore the message cannot be trusted to "
+#| "originate from the stated source."
+msgctxt "@info"
+msgid ""
+"Technically, signature and message match, but the signing certificate is not "
+"marked as trusted. It was obtained from a Web Key Directory (WKD), which "
+"suggests it belongs to a person controlling this email address. However, "
+"there is no further assurance that this matches the sender's real identity."
+msgstr ""
+"ტექნიკურად ხელმოწერა და შეტყობინება ემთხვევა, მაგრამ ხელმოწერის სერტიფიკატი "
+"სანდოდ არაა მონიშნული. ამიტომ მითითებული წყაროდან მიღებული შეტყობინების "
+"ნდობა არ შეიძლება."
+
+#: utils/formatting.cpp:1930
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3854,7 +3911,7 @@ msgstr ""
 "სანდოდ არაა მონიშნული. ამიტომ მითითებული წყაროდან მიღებული შეტყობინების "
 "ნდობა არ შეიძლება."
 
-#: utils/formatting.cpp:1907
+#: utils/formatting.cpp:1934
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3866,7 +3923,7 @@ msgstr ""
 "სანდოდ არაა მონიშნული. ამიტომ მითითებული წყაროდან მიღებული მონაცემების ნდობა "
 "არ შეიძლება."
 
-#: utils/formatting.cpp:1915
+#: utils/formatting.cpp:1942
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3878,7 +3935,7 @@ msgstr ""
 "შეუძლებელია. ამიტომ შეტყობინების ნდობაც შეუძლებელია. ტექნიკურად მონაცემები "
 "და ხელმოწერა ემთხვევა."
 
-#: utils/formatting.cpp:1917
+#: utils/formatting.cpp:1944
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3888,7 +3945,7 @@ msgstr ""
 "თუ სერტიფიკატი სწორი და სანდო იყო მაშინ, როცა შეტყობინება მიიღეთ, დიდი "
 "შანსით მონაცემები სანდოა."
 
-#: utils/formatting.cpp:1920
+#: utils/formatting.cpp:1947
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3900,7 +3957,7 @@ msgstr ""
 "ამიტომ მონაცემების ნდობაც შეუძლებელია. ტექნიკურად მონაცემები და ხელმოწერა "
 "ემთხვევა."
 
-#: utils/formatting.cpp:1922
+#: utils/formatting.cpp:1949
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3910,7 +3967,7 @@ msgstr ""
 "თუ სერტიფიკატი სწორი და სანდო იყო მაშინ, როცა მონაცემები მიიღეთ, დიდი შანსით "
 "მონაცემები სანდოა."
 
-#: utils/formatting.cpp:1927
+#: utils/formatting.cpp:1954
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3922,7 +3979,7 @@ msgstr ""
 "პირების მიერ გამოიყენება. ამიტომ შეტყობინება სანდო არაა. ტექნიკურად "
 "ხელმოწერა და შეტყობინება ემთხვევა."
 
-#: utils/formatting.cpp:1930
+#: utils/formatting.cpp:1957
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3932,7 +3989,7 @@ msgstr ""
 "შესაძლებელია, შეტყობინება მაშინ მიიღეთ, როცა სერტიფიკატი ჯერ კიდევ სწორი და "
 "სანდო იყო. თუ ეს ისაა, რაც მოხდა, შეიძლება, შეტყობინება სანდო იყოს."
 
-#: utils/formatting.cpp:1934
+#: utils/formatting.cpp:1961
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3944,7 +4001,7 @@ msgstr ""
 "პირების მიერ გამოიყენება. ამიტომ მონაცემები სანდო არაა. ტექნიკურად ხელმოწერა "
 "და მონაცემები ემთხვევა."
 
-#: utils/formatting.cpp:1937
+#: utils/formatting.cpp:1964
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3954,7 +4011,7 @@ msgstr ""
 "შესაძლებელია, მონაცემები მაშინ მიიღეთ, როცა სერტიფიკატი ჯერ კიდევ სწორი და "
 "სანდო იყო. თუ ეს ისაა, რაც მოხდა, შეიძლება, მონაცემები სანდო იყოს."
 
-#: utils/formatting.cpp:1945
+#: utils/formatting.cpp:1972
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3968,7 +4025,7 @@ msgstr ""
 "შეტყობინებაში, შეიძლება, ელფოსტის კლიენტის მიერ), ან წინასწარგანზრახულად "
 "(წინასწარგანზრახული მანიპულაცია)."
 
-#: utils/formatting.cpp:1950
+#: utils/formatting.cpp:1977
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3982,7 +4039,7 @@ msgstr ""
 "ელფოსტაში, შეიძლება, ელფოსტის კლიენტის მიერ), ან წინასწარგანზრახულად "
 "(წინასწარგანზრახული მანიპულაცია)."
 
-#: utils/formatting.cpp:1979
+#: utils/formatting.cpp:2006
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -3992,7 +4049,7 @@ msgstr ""
 "მოძებნეთ სერტიფიკატი სერვერზე, ან სთხოვთ ის გამომგზავნს. სერტიფიკატის "
 "შემოტანის შემდეგ გადაამოწმეთ შეტყობინება კიდევ ერთხელ."
 
-#: utils/formatting.cpp:1980
+#: utils/formatting.cpp:2007
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4002,7 +4059,7 @@ msgstr ""
 "მოძებნეთ სერტიფიკატი სერვერზე, ან სთხოვთ ის გამომგზავნს. სერტიფიკატის "
 "შემოტანის შემდეგ გადაამოწმეთ მონაცემები კიდევ ერთხელ."
 
-#: utils/formatting.cpp:1986
+#: utils/formatting.cpp:2014
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4012,7 +4069,7 @@ msgstr ""
 "გადაამოწმეთ სერტიფიკატის ანაბეჭდი და მოახდინეთ მისი სერტიფიკაცია, შემდეგ კი "
 "გადაამოწმეთ შეტყობინება თავიდან."
 
-#: utils/formatting.cpp:1987
+#: utils/formatting.cpp:2015
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4022,7 +4079,7 @@ msgstr ""
 "სერტიფიკატის Root-CA ანაბეჭდის გადამოწმება და ნდობა. შემდეგ კი შეტყობინების "
 "თავიდან გადამოწმება."
 
-#: utils/formatting.cpp:1990
+#: utils/formatting.cpp:2018
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4032,7 +4089,7 @@ msgstr ""
 "სერტიფიკატის ანაბეჭდის გადამოწმება და მისი სერტიფიცირება, შემდეგ კი "
 "მონაცემების თავიდან გადამოწმება."
 
-#: utils/formatting.cpp:1991
+#: utils/formatting.cpp:2019
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4042,7 +4099,7 @@ msgstr ""
 "სერტიფიკატის Root-CA ანაბეჭდის გადამოწმება და ნდობა. შემდეგ კი მონაცემების "
 "თავიდან გადამოწმება."
 
-#: utils/formatting.cpp:1999
+#: utils/formatting.cpp:2027
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4052,7 +4109,7 @@ msgstr ""
 "მოძებნეთ განახლებული სერტიფიკატი სერვერზე, ან სთხოვეთ ის გამომგზავნს. "
 "სერტიფიკატის შემოტანის შემდეგ გადაამოწმეთ შეტყობინება კიდევ ერთხელ."
 
-#: utils/formatting.cpp:2001 utils/formatting.cpp:2014
+#: utils/formatting.cpp:2029 utils/formatting.cpp:2042
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4062,7 +4119,7 @@ msgstr ""
 "თუ ეჭვი გეპარებათ, დაუკავშირდით ხელმომწერს და გაარკვიეთ, რა ხდება და, თუ "
 "საჭიროა, სთხოვეთ, მონაცემები ახლანდელი სერტიფიკატით, თავიდან გამოგიგზავნოთ."
 
-#: utils/formatting.cpp:2006
+#: utils/formatting.cpp:2034
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4072,7 +4129,7 @@ msgstr ""
 "მოძებნეთ განახლებული სერტიფიკატი სერვერზე, ან სთხოვეთ ის გამომგზავნს. "
 "სერტიფიკატის შემოტანის შემდეგ გადაამოწმეთ მონაცემები კიდევ ერთხელ."
 
-#: utils/formatting.cpp:2008 utils/formatting.cpp:2018
+#: utils/formatting.cpp:2036 utils/formatting.cpp:2046
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4082,13 +4139,13 @@ msgstr ""
 "თუ ეჭვი გეპარებათ, დაუკავშირდით ხელმომწერს და გაარკვიეთ, რა ხდება და, თუ "
 "საჭიროა, სთხოვეთ, მონაცემები ახლანდელი სერტიფიკატით, თავიდან გამოგიგზავნოთ."
 
-#: utils/formatting.cpp:2022
+#: utils/formatting.cpp:2050
 #, kde-format
 msgctxt "@info"
 msgid "Ask the sender to resend the message."
 msgstr "გამომგზავნისთვის შეტყობინების თავიდან გამოგზავნის თხოვნა."
 
-#: utils/formatting.cpp:2023
+#: utils/formatting.cpp:2051
 #, kde-format
 msgctxt "@info"
 msgid "Ask the sender to resend the data."
