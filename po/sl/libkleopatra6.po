@@ -1,6 +1,6 @@
 # translation of libkleopatra.po to Slovenian
 # Translation of libkleopatra.po to Slovenian
-# $Id: libkleopatra6.po 1755900 2026-12-18 01:50:05Z scripty $
+# $Id: libkleopatra6.po 1755942 2026-12-19 01:43:51Z scripty $
 # $Source$
 #
 # Gregor Rakar <gregor.rakar@kiss.si>, 2004, 2005.
@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:06+0000\n"
-"PO-Revision-Date: 2026-10-20 12:24+0200\n"
+"PO-Revision-Date: 2026-12-18 08:41+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kleo/checksumdefinition.cpp:85
 #, kde-format
@@ -3756,12 +3756,7 @@ msgid "You can search the certificate on a keyserver or import it from a file."
 msgstr "Potrdilo lahko iščete na strežniku ključev ali ga uvozite iz datoteke."
 
 #: utils/formatting.cpp:1705 utils/formatting.cpp:1923
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and data match, but the signing certificate is not "
-#| "marked as trusted. Therefore the data cannot be trusted to originate from "
-#| "the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and data match, but the signing certificate is not "
@@ -3769,9 +3764,11 @@ msgid ""
 "suggests it belongs to a person controlling this email address. However, "
 "there is no further assurance that this matches the signer's real identity."
 msgstr ""
-"Tehnično gledano se podpis in podatki ujemata, vendar potrdilo za podpis ni "
-"označeno kot zaupanja vredno. Zato ni mogoče zaupati, da podatki izvirajo iz "
-"navedenega vira."
+"Tehnično gledano se podpis in podatki ujemajo, vendar podpisno potrdilo ni "
+"označeno kot zaupanja vredno. Pridobljeno je bilo iz imenika spletnih "
+"ključev (Web Key Directory – WKD), kar nakazuje, da pripada osebi, ki "
+"nadzoruje ta e-poštni naslov. Vendar pa ni nobenega dodatnega zagotovila, da "
+"to ustreza dejanski identiteti podpisnika."
 
 #: utils/formatting.cpp:1714 utils/formatting.cpp:1724
 #, kde-format
@@ -3941,24 +3938,17 @@ msgid "The signing certificate’s serial number and issuer are %1."
 msgstr "Serijska številka in izdajatelj podpisnega potrdila sta %1."
 
 #: utils/formatting.cpp:1835
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the message originates from the stated "
-#| "source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "There is limited trust that the message originates from the stated source."
-msgstr "Ni mogoče preveriti, ali sporočilo izvira iz navedenega vira."
+msgstr "Le omejeno zaupanje, da sporočilo izvira iz navedenega vira."
 
 #: utils/formatting.cpp:1836
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the data originates from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid "There is limited trust that the data originates from the stated source."
-msgstr "Ni mogoče preveriti, ali podatki izvirajo iz navedenega vira."
+msgstr "Le omejeno zaupanje, da podatki izvirajo iz navedenega vira."
 
 #: utils/formatting.cpp:1843
 #, kde-format
@@ -4013,12 +4003,7 @@ msgstr ""
 "podatkov."
 
 #: utils/formatting.cpp:1918
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and message match, but the signing certificate is "
-#| "not marked as trusted. Therefore the message cannot be trusted to "
-#| "originate from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and message match, but the signing certificate is not "
@@ -4026,9 +4011,11 @@ msgid ""
 "suggests it belongs to a person controlling this email address. However, "
 "there is no further assurance that this matches the sender's real identity."
 msgstr ""
-"Tehnično gledano se podpis in podatki ujemata, vendar potrdilo za podpis ni "
-"označeno kot zaupanja vredno. Zato sporočilu ni mogoče zaupati, da izvira iz "
-"navedenega vira."
+"Tehnično se podpis in sporočilo ujemata, vendar podpisno potrdilo ni "
+"označeno kot zaupanja vredno. Pridobljeno je bilo iz imenika Web Key "
+"Directory (WKD), kar nakazuje, da pripada osebi, ki nadzoruje ta e-poštni "
+"naslov. Vendar pa ni nadaljnjega zagotovila, da to ustreza dejanski "
+"identiteti pošiljatelja."
 
 #: utils/formatting.cpp:1930
 #, kde-format

@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: libkleo\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:06+0000\n"
-"PO-Revision-Date: 2026-11-21 17:34+0100\n"
+"PO-Revision-Date: 2026-12-18 11:15+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -3656,12 +3656,7 @@ msgstr ""
 "fitxer."
 
 #: utils/formatting.cpp:1705 utils/formatting.cpp:1923
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and data match, but the signing certificate is not "
-#| "marked as trusted. Therefore the data cannot be trusted to originate from "
-#| "the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and data match, but the signing certificate is not "
@@ -3670,8 +3665,10 @@ msgid ""
 "there is no further assurance that this matches the signer's real identity."
 msgstr ""
 "Tècnicament, la signatura i les dades coincideixen, però el certificat de "
-"signatura no està marcat com a fiable. Per tant, no es pot confiar que les "
-"dades s'originin des de la font indicada."
+"signatura no està marcat com a fiable. Es va obtenir d'un Directori de claus "
+"web («Web Key Directory», WKD), que suggereix que pertany a una persona que "
+"controla aquesta adreça de correu electrònic. No obstant això, no hi ha més "
+"garanties que això coincideixi amb la identitat real del signant."
 
 #: utils/formatting.cpp:1714 utils/formatting.cpp:1724
 #, kde-format
@@ -3845,26 +3842,21 @@ msgid "The signing certificate’s serial number and issuer are %1."
 msgstr "El número de sèrie i l'emissor del certificat de signatura són %1."
 
 #: utils/formatting.cpp:1835
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the message originates from the stated "
-#| "source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "There is limited trust that the message originates from the stated source."
 msgstr ""
-"No es pot verificar si el missatge s'origina a partir de la font indicada."
+"Hi ha una confiança limitada que el missatge s'origina a partir de la font "
+"indicada."
 
 #: utils/formatting.cpp:1836
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the data originates from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid "There is limited trust that the data originates from the stated source."
 msgstr ""
-"No es pot verificar si les dades s'originen a partir de la font indicada."
+"Hi ha una confiança limitada que les dades s'originen a partir de la font "
+"indicada."
 
 #: utils/formatting.cpp:1843
 #, kde-format
@@ -3921,12 +3913,7 @@ msgstr ""
 "certificats, però cal per a verificar les dades."
 
 #: utils/formatting.cpp:1918
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and message match, but the signing certificate is "
-#| "not marked as trusted. Therefore the message cannot be trusted to "
-#| "originate from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and message match, but the signing certificate is not "
@@ -3935,8 +3922,10 @@ msgid ""
 "there is no further assurance that this matches the sender's real identity."
 msgstr ""
 "Tècnicament, la signatura i el missatge coincideixen, però el certificat de "
-"signatura no està marcat com a fiable. Per tant, no es pot confiar que el "
-"missatge s'origini des de la font indicada."
+"signatura no està marcat com a fiable. Es va obtenir d'un Directori de claus "
+"web («Web Key Directory», WKD), que suggereix que pertany a una persona que "
+"controla aquesta adreça de correu electrònic. No obstant això, no hi ha més "
+"garanties que això coincideixi amb la identitat real del remitent."
 
 #: utils/formatting.cpp:1930
 #, kde-format

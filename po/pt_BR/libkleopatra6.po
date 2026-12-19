@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:06+0000\n"
-"PO-Revision-Date: 2026-10-20 07:25-0300\n"
+"PO-Revision-Date: 2026-12-18 08:43-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: kleo/checksumdefinition.cpp:85
 #, kde-format
@@ -3632,12 +3632,7 @@ msgstr ""
 "um arquivo."
 
 #: utils/formatting.cpp:1705 utils/formatting.cpp:1923
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and data match, but the signing certificate is not "
-#| "marked as trusted. Therefore the data cannot be trusted to originate from "
-#| "the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and data match, but the signing certificate is not "
@@ -3645,9 +3640,11 @@ msgid ""
 "suggests it belongs to a person controlling this email address. However, "
 "there is no further assurance that this matches the signer's real identity."
 msgstr ""
-"Tecnicamente, a assinatura e os dados correspondem, mas o certificado de "
-"assinatura não está marcado como confiável. Portanto, não se pode confiar "
-"que os dados provenham da fonte declarada."
+"Tecnicamente, a assinatura e os dados conferem, mas o certificado utilizado "
+"para assinar não está marcado como confiável. Ele foi obtido por meio de um "
+"Web Key Directory (WKD), o que sugere que pertence a uma pessoa que controla "
+"este endereço de e-mail. No entanto, não há garantia adicional de que isso "
+"corresponda à identidade real de quem assinou."
 
 #: utils/formatting.cpp:1714 utils/formatting.cpp:1724
 #, kde-format
@@ -3823,24 +3820,17 @@ msgid "The signing certificate’s serial number and issuer are %1."
 msgstr "O número de série e o emissor do certificado de assinatura são %1."
 
 #: utils/formatting.cpp:1835
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the message originates from the stated "
-#| "source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "There is limited trust that the message originates from the stated source."
-msgstr "Não é possível verificar se a mensagem provém da fonte declarada."
+msgstr "Há pouca confiança de que a mensagem provenha da fonte declarada."
 
 #: utils/formatting.cpp:1836
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the data originates from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid "There is limited trust that the data originates from the stated source."
-msgstr "Não é possível verificar se os dados provêm da fonte declarada."
+msgstr "Há pouca confiança de que os dados provenham da fonte declarada."
 
 #: utils/formatting.cpp:1843
 #, kde-format
@@ -3895,12 +3885,7 @@ msgstr ""
 "mas é necessário para verificar os dados."
 
 #: utils/formatting.cpp:1918
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and message match, but the signing certificate is "
-#| "not marked as trusted. Therefore the message cannot be trusted to "
-#| "originate from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and message match, but the signing certificate is not "
@@ -3908,9 +3893,11 @@ msgid ""
 "suggests it belongs to a person controlling this email address. However, "
 "there is no further assurance that this matches the sender's real identity."
 msgstr ""
-"Tecnicamente, a assinatura e a mensagem correspondem, mas o certificado de "
-"assinatura não está marcado como confiável. Portanto, não se pode confiar "
-"que a mensagem provenha da fonte declarada."
+"Tecnicamente, a assinatura e a mensagem conferem, mas o certificado "
+"utilizado para assinar não está marcado como confiável. Ele foi obtido por "
+"meio de um Web Key Directory (WKD), o que sugere que pertence a uma pessoa "
+"que controla este endereço de e-mail. No entanto, não há garantia adicional "
+"de que isso corresponda à identidade real do remetente."
 
 #: utils/formatting.cpp:1930
 #, kde-format

@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:06+0000\n"
-"PO-Revision-Date: 2026-10-20 11:20+0200\n"
+"PO-Revision-Date: 2026-12-18 07:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -3842,12 +3842,7 @@ msgstr ""
 "файла."
 
 #: utils/formatting.cpp:1705 utils/formatting.cpp:1923
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and data match, but the signing certificate is not "
-#| "marked as trusted. Therefore the data cannot be trusted to originate from "
-#| "the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and data match, but the signing certificate is not "
@@ -3856,8 +3851,9 @@ msgid ""
 "there is no further assurance that this matches the signer's real identity."
 msgstr ""
 "Формально подпись и данные совпадают, но сертификат подписи не помечен как "
-"доверенный. Поэтому нельзя быть уверенным, что данные получены из указанного "
-"источника."
+"доверенный. Он получен из веб-каталога ключей (WKD), а значит, скорее всего, "
+"принадлежит тому, кто распоряжается этим адресом электронной почты. Однако "
+"других подтверждений того, что это настоящий подписавший, нет."
 
 #: utils/formatting.cpp:1714 utils/formatting.cpp:1724
 #, kde-format
@@ -4033,24 +4029,19 @@ msgid "The signing certificate’s serial number and issuer are %1."
 msgstr "Серийный номер и издатель сертификата подписи: %1."
 
 #: utils/formatting.cpp:1835
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the message originates from the stated "
-#| "source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "There is limited trust that the message originates from the stated source."
-msgstr "Невозможно проверить, получено ли сообщение из указанного источника."
+msgstr ""
+"Доверие к тому, что сообщение получено из указанного источника, ограничено."
 
 #: utils/formatting.cpp:1836
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the data originates from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid "There is limited trust that the data originates from the stated source."
-msgstr "Невозможно проверить, получены ли данные из указанного источника."
+msgstr ""
+"Доверие к тому, что данные получены из указанного источника, ограничено."
 
 #: utils/formatting.cpp:1843
 #, kde-format
@@ -4105,12 +4096,7 @@ msgstr ""
 "проверки данных."
 
 #: utils/formatting.cpp:1918
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and message match, but the signing certificate is "
-#| "not marked as trusted. Therefore the message cannot be trusted to "
-#| "originate from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and message match, but the signing certificate is not "
@@ -4119,8 +4105,9 @@ msgid ""
 "there is no further assurance that this matches the sender's real identity."
 msgstr ""
 "Формально подпись и сообщение совпадают, но сертификат подписи не помечен "
-"как доверенный. Поэтому нельзя быть уверенным, что сообщение получено из "
-"указанного источника."
+"как доверенный. Он получен из веб-каталога ключей (WKD), а значит, скорее "
+"всего, принадлежит тому, кто распоряжается этим адресом электронной почты. "
+"Однако других подтверждений того, что это настоящий отправитель, нет."
 
 #: utils/formatting.cpp:1930
 #, kde-format

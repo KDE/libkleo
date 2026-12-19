@@ -9,14 +9,14 @@ msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:06+0000\n"
-"PO-Revision-Date: 2026-10-20 14:10+0200\n"
+"PO-Revision-Date: 2026-12-18 10:59+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #: kleo/checksumdefinition.cpp:85
@@ -3648,12 +3648,7 @@ msgstr ""
 "bestand."
 
 #: utils/formatting.cpp:1705 utils/formatting.cpp:1923
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and data match, but the signing certificate is not "
-#| "marked as trusted. Therefore the data cannot be trusted to originate from "
-#| "the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and data match, but the signing certificate is not "
@@ -3662,9 +3657,11 @@ msgid ""
 "there is no further assurance that this matches the signer's real identity."
 msgstr ""
 "Technisch gezien komen de handtekening en de gegevens overeen, maar het "
-"ondertekeningscertificaat is niet als vertrouwd gemarkeerd. Daarom kan er "
-"niet op worden vertrouwd dat de gegevens afkomstig zijn van de opgegeven "
-"bron."
+"certificaat dat voor de ondertekening is gebruikt, staat niet als vertrouwd "
+"aangemerkt. Het is verkregen via een Web Key Directory (WKD), wat erop wijst "
+"dat het toebehoort aan een persoon die zeggenschap heeft over dit e-"
+"mailadres. Er is echter geen verdere garantie dat dit ook overeenkomt met de "
+"werkelijke identiteit van de ondertekenaar."
 
 #: utils/formatting.cpp:1714 utils/formatting.cpp:1724
 #, kde-format
@@ -3841,28 +3838,19 @@ msgstr ""
 "Het serienummer en de uitgever van het ondertekeningscertificaat zijn %1."
 
 #: utils/formatting.cpp:1835
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the message originates from the stated "
-#| "source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "There is limited trust that the message originates from the stated source."
 msgstr ""
-"Het kan niet worden geverifieerd of het bericht afkomstig is van de vermelde "
-"bron."
+"Er is beperkt vertrouwen dat het bericht afkomstig is van de vermelde bron."
 
 #: utils/formatting.cpp:1836
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the data originates from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid "There is limited trust that the data originates from the stated source."
 msgstr ""
-"Het kan niet worden geverifieerd of de gegevens afkomstig zijn van de "
-"vermelde bron."
+"Er is beperkt vertrouwen dat de gegevens afkomstig zijn uit de vermelde bron."
 
 #: utils/formatting.cpp:1843
 #, kde-format
@@ -3921,12 +3909,7 @@ msgstr ""
 "nodig om de gegevens te verifiëren."
 
 #: utils/formatting.cpp:1918
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and message match, but the signing certificate is "
-#| "not marked as trusted. Therefore the message cannot be trusted to "
-#| "originate from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and message match, but the signing certificate is not "
@@ -3935,8 +3918,11 @@ msgid ""
 "there is no further assurance that this matches the sender's real identity."
 msgstr ""
 "Technisch gezien komen de handtekening en het bericht overeen, maar het "
-"ondertekeningscertificaat is niet als vertrouwd gemarkeerd. Daarom kan er "
-"niet op worden vertrouwd dat het bericht afkomstig is van de opgegeven bron."
+"ondertekeningscertificaat staat niet als vertrouwd gemarkeerd. Het is "
+"verkregen via een Web Key Directory (WKD), wat erop wijst dat het toebehoort "
+"aan een persoon die zeggenschap heeft over dit e-mailadres. Er is echter "
+"geen verdere garantie dat dit ook overeenkomt met de werkelijke identiteit "
+"van de afzender."
 
 #: utils/formatting.cpp:1930
 #, kde-format

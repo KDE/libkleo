@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:06+0000\n"
-"PO-Revision-Date: 2026-11-23 18:16+0300\n"
+"PO-Revision-Date: 2026-12-18 17:39+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -3606,12 +3606,7 @@ msgstr ""
 "aktarabilirsiniz."
 
 #: utils/formatting.cpp:1705 utils/formatting.cpp:1923
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and data match, but the signing certificate is not "
-#| "marked as trusted. Therefore the data cannot be trusted to originate from "
-#| "the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and data match, but the signing certificate is not "
@@ -3619,9 +3614,11 @@ msgid ""
 "suggests it belongs to a person controlling this email address. However, "
 "there is no further assurance that this matches the signer's real identity."
 msgstr ""
-"Teknik olarak imza ve veri eşleşiyor; ancak imzalama sertifikası güvenilir "
-"olarak işaretlenmiyor. Bu nedenle verinin belirtilen kaynaktan geldiğine "
-"güvenilemez."
+"Teknik olarak imza ve veriler eşleşiyor; ancak imzalama sertifikası "
+"güvenilir olarak işaretlenmiyor. Bu e-posta adresini denetleyen bir kişiye "
+"ait olduğunu düşündüren bir Web Anahtar Dizini’nden (WKD) elde edilmiştir. "
+"Ancak bunun imzalayanın gerçek kimliğiyle eşleştiğine dair başka bir güvence "
+"yoktur."
 
 #: utils/formatting.cpp:1714 utils/formatting.cpp:1724
 #, kde-format
@@ -3791,24 +3788,17 @@ msgid "The signing certificate’s serial number and issuer are %1."
 msgstr "İmzalama sertifikasının seri numarası ve vereni %1."
 
 #: utils/formatting.cpp:1835
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the message originates from the stated "
-#| "source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "There is limited trust that the message originates from the stated source."
-msgstr "İletinin belirtilen kaynaktan geldiği doğrulanamıyor."
+msgstr "İletinin belirtilen kaynaktan geldiğine dair güven sınırlıdır."
 
 #: utils/formatting.cpp:1836
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the data originates from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid "There is limited trust that the data originates from the stated source."
-msgstr "Verinin belirtilen kaynaktan geldiği doğrulanamıyor."
+msgstr "Verilerin belirtilen kaynaktan geldiğine dair güven sınırlıdır."
 
 #: utils/formatting.cpp:1843
 #, kde-format
@@ -3863,12 +3853,7 @@ msgstr ""
 "gerekli."
 
 #: utils/formatting.cpp:1918
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and message match, but the signing certificate is "
-#| "not marked as trusted. Therefore the message cannot be trusted to "
-#| "originate from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and message match, but the signing certificate is not "
@@ -3877,8 +3862,10 @@ msgid ""
 "there is no further assurance that this matches the sender's real identity."
 msgstr ""
 "Teknik olarak imza ve ileti eşleşiyor; ancak imzalama sertifikası güvenilir "
-"olarak işaretlenmiyor. Bu nedenle iletinin belirtilen kaynaktan geldiğine "
-"güvenilemez."
+"olarak işaretlenmiyor. Bu e-posta adresini denetleyen bir kişiye ait "
+"olduğunu düşündüren bir Web Anahtar Dizini’nden (WKD) elde edilmiştir. Ancak "
+"bunun imzalayanın gerçek kimliğiyle eşleştiğine dair başka bir güvence "
+"yoktur."
 
 #: utils/formatting.cpp:1930
 #, kde-format

@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:06+0000\n"
-"PO-Revision-Date: 2026-12-06 23:34+0100\n"
+"PO-Revision-Date: 2026-12-18 10:39+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: kleo/checksumdefinition.cpp:85
 #, kde-format
@@ -3669,12 +3669,7 @@ msgstr ""
 "Certifikát můžete hledat na serveru klíčů, nebo jej importovat ze souboru."
 
 #: utils/formatting.cpp:1705 utils/formatting.cpp:1923
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and data match, but the signing certificate is not "
-#| "marked as trusted. Therefore the data cannot be trusted to originate from "
-#| "the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and data match, but the signing certificate is not "
@@ -3683,8 +3678,10 @@ msgid ""
 "there is no further assurance that this matches the signer's real identity."
 msgstr ""
 "Technicky vzato se podpis a data shodují, ale podpisový certifikát není "
-"označen jako důvěryhodný. Nelze tedy s jistotou tvrdit, že data pocházejí z "
-"uvedeného zdroje."
+"označen jako důvěryhodný. Byl získán z adresáře Web Key Directory (WKD), což "
+"naznačuje, že patří osobě, která spravuje tuto e-mailovou adresu. Neexistuje "
+"však žádná další záruka, že se tato identita shoduje se skutečnou identitou "
+"podepisujícího."
 
 #: utils/formatting.cpp:1714 utils/formatting.cpp:1724
 #, kde-format
@@ -3854,24 +3851,17 @@ msgid "The signing certificate’s serial number and issuer are %1."
 msgstr "Sériové číslo certifikátu podpisu a jeho vydavatel jsou %1."
 
 #: utils/formatting.cpp:1835
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the message originates from the stated "
-#| "source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "There is limited trust that the message originates from the stated source."
-msgstr "Nelze ověřit, zda zpráva pochází z uvedeného zdroje."
+msgstr "Důvěra v to, že zpráva pochází z uvedeného zdroje, je omezená."
 
 #: utils/formatting.cpp:1836
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the data originates from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid "There is limited trust that the data originates from the stated source."
-msgstr "Nelze ověřit, zda data pocházejí z uvedeného zdroje."
+msgstr "Důvěra v to, že data pocházejí z uvedeného zdroje, je omezená."
 
 #: utils/formatting.cpp:1843
 #, kde-format
@@ -3926,12 +3916,7 @@ msgstr ""
 "potřebný k ověření údajů."
 
 #: utils/formatting.cpp:1918
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and message match, but the signing certificate is "
-#| "not marked as trusted. Therefore the message cannot be trusted to "
-#| "originate from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and message match, but the signing certificate is not "
@@ -3940,8 +3925,9 @@ msgid ""
 "there is no further assurance that this matches the sender's real identity."
 msgstr ""
 "Technicky vzato se podpis a zpráva shodují, ale podpisový certifikát není "
-"označen jako důvěryhodný. Nelze tedy s jistotou tvrdit, že zpráva pochází z "
-"uvedeného zdroje."
+"označen jako důvěryhodný. Byl získán z adresáře Web Key Directory (WKD), což "
+"naznačuje, že patří osobě, která spravuje tuto e-mailovou adresu. Neexistuje "
+"však žádná další záruka, že se to shoduje se skutečnou identitou odesílatele."
 
 #: utils/formatting.cpp:1930
 #, kde-format
