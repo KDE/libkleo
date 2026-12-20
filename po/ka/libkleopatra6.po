@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libkleo\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:06+0000\n"
-"PO-Revision-Date: 2026-10-20 06:29+0200\n"
+"PO-Revision-Date: 2026-12-19 06:14+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -3619,12 +3619,7 @@ msgstr ""
 "შემოიტანოთ."
 
 #: utils/formatting.cpp:1705 utils/formatting.cpp:1923
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and data match, but the signing certificate is not "
-#| "marked as trusted. Therefore the data cannot be trusted to originate from "
-#| "the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and data match, but the signing certificate is not "
@@ -3633,8 +3628,10 @@ msgid ""
 "there is no further assurance that this matches the signer's real identity."
 msgstr ""
 "ტექნიკურად ხელმოწერა და მონაცემები ემთხვევა, მაგრამ ხელმოწერის სერტიფიკატი "
-"სანდოდ არაა მონიშნული. ამიტომ მითითებული წყაროდან მიღებული მონაცემების ნდობა "
-"არ შეიძლება."
+"სანდოდ არაა მონიშნული. ის მიღებულია გასაღებების ვებკატალოგიდან (WKD), "
+"რომელიც მიანიშნებს, რომ ის ეკუთვნის პიროვნებას, რომელიც ამ ელფოსტის "
+"მისამართს მართავს. მაგრამ მეტი მტკიცებულება, რომ ეს ხელმომწერის ნამდვილ "
+"იდენტიფიკატორს ეკუთვნის, არ არსებობს."
 
 #: utils/formatting.cpp:1714 utils/formatting.cpp:1724
 #, kde-format
@@ -3808,25 +3805,17 @@ msgid "The signing certificate’s serial number and issuer are %1."
 msgstr "ხელმოწერის სერტიფიკატის სერიული ნომერი და გამომცემია %1."
 
 #: utils/formatting.cpp:1835
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the message originates from the stated "
-#| "source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "There is limited trust that the message originates from the stated source."
-msgstr ""
-"შეუძლებელია გადამოწმება, მოდის, თუ არა შეტყობინება მითითებული წყაროდან."
+msgstr "არსებობს შეზღუდული ნდობა, რომ შეტყობინება მოდის მითითებული წყაროდან."
 
 #: utils/formatting.cpp:1836
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the data originates from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid "There is limited trust that the data originates from the stated source."
-msgstr "შეუძლებელია გადამოწმება, მოდის, თუ არა მონაცემები მითითებული წყაროდან."
+msgstr "არსებობს შეზღუდული ნდობა, რომ მონაცემები მოდის მითითებული წყაროდან."
 
 #: utils/formatting.cpp:1843
 #, kde-format
@@ -3882,12 +3871,7 @@ msgstr ""
 "ის საჭიროა მონაცემების გადასამოწმებლად."
 
 #: utils/formatting.cpp:1918
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and message match, but the signing certificate is "
-#| "not marked as trusted. Therefore the message cannot be trusted to "
-#| "originate from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and message match, but the signing certificate is not "
@@ -3896,8 +3880,10 @@ msgid ""
 "there is no further assurance that this matches the sender's real identity."
 msgstr ""
 "ტექნიკურად ხელმოწერა და შეტყობინება ემთხვევა, მაგრამ ხელმოწერის სერტიფიკატი "
-"სანდოდ არაა მონიშნული. ამიტომ მითითებული წყაროდან მიღებული შეტყობინების "
-"ნდობა არ შეიძლება."
+"სანდოდ არაა მონიშნული. ის მიღებულია გასაღებების ვებკატალოგიდან (WKD), "
+"რომელიც მიანიშნებს, რომ ის ეკუთვნის პიროვნებას, რომელიც ამ ელფოსტის "
+"მისამართს მართავს. მაგრამ მეტი მტკიცებულება, რომ ეს ხელმომწერის ნამდვილ "
+"იდენტიფიკატორს ეკუთვნის, არ არსებობს."
 
 #: utils/formatting.cpp:1930
 #, kde-format

@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:06+0000\n"
-"PO-Revision-Date: 2026-10-31 20:08+0400\n"
+"PO-Revision-Date: 2026-12-19 08:31+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -3857,12 +3857,7 @@ msgid "You can search the certificate on a keyserver or import it from a file."
 msgstr "يمكنك البحث عن الشهادة في خادم مفاتيح أو استيرادها من ملف."
 
 #: utils/formatting.cpp:1705 utils/formatting.cpp:1923
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and data match, but the signing certificate is not "
-#| "marked as trusted. Therefore the data cannot be trusted to originate from "
-#| "the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and data match, but the signing certificate is not "
@@ -3870,8 +3865,10 @@ msgid ""
 "suggests it belongs to a person controlling this email address. However, "
 "there is no further assurance that this matches the signer's real identity."
 msgstr ""
-"تقنيًا، التوقيع والبيانات متطابقان، لكن شهادة التوقيع غير موسومة كموثوقة. "
-"لذلك لا يمكن الوثوق بأن البيانات صادرة من المصدر المذكور."
+"تقنيًا، التوقيع والبيانات متطابقان، لكن شهادة التوقيع غير موسومة كموثوقة. حُصل "
+"عليها من دليل مفاتيح الويب (WKD)، ما يشير إلى أنها تخص شخصًا يتحكم في عنوان "
+"البريد الإلكتروني هذا. لكن لا يوجد ضمان إضافي بأن هذا يطابق الهوية الحقيقية "
+"للموقّع."
 
 #: utils/formatting.cpp:1714 utils/formatting.cpp:1724
 #, kde-format
@@ -4036,24 +4033,17 @@ msgid "The signing certificate’s serial number and issuer are %1."
 msgstr "الرقم التسلسلي ومُصدِر شهادة التوقيع هما %1."
 
 #: utils/formatting.cpp:1835
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the message originates from the stated "
-#| "source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "There is limited trust that the message originates from the stated source."
-msgstr "تعذّر التحقق مما إذا كانت الرسالة صادرة من المصدر المذكور."
+msgstr "الثقة محدودة بأن الرسالة مصدرها المصدر المذكور."
 
 #: utils/formatting.cpp:1836
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the data originates from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid "There is limited trust that the data originates from the stated source."
-msgstr "تعذّر التحقق مما إذا كانت البيانات صادرة من المصدر المذكور."
+msgstr "الثقة محدودة بأن البيانات مصدرها المصدر المذكور."
 
 #: utils/formatting.cpp:1843
 #, kde-format
@@ -4106,12 +4096,7 @@ msgstr ""
 "شهادة التوقيع غير موجودة في قائمة شهاداتك، لكنها مطلوبة للتحقق من البيانات."
 
 #: utils/formatting.cpp:1918
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and message match, but the signing certificate is "
-#| "not marked as trusted. Therefore the message cannot be trusted to "
-#| "originate from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and message match, but the signing certificate is not "
@@ -4119,8 +4104,10 @@ msgid ""
 "suggests it belongs to a person controlling this email address. However, "
 "there is no further assurance that this matches the sender's real identity."
 msgstr ""
-"تقنيًا، التوقيع والرسالة متطابقان، لكن شهادة التوقيع غير موسومة كموثوقة. لذلك "
-"لا يمكن الوثوق بأن الرسالة صادرة من المصدر المذكور."
+"تقنيًا، التوقيع والرسالة متطابقان، لكن شهادة التوقيع غير موسومة كموثوقة. حُصل "
+"عليها من دليل مفاتيح الويب (WKD)، ما يشير إلى أنها تخص شخصًا يتحكم في عنوان "
+"البريد الإلكتروني هذا. لكن لا يوجد ضمان إضافي بأن هذا يطابق الهوية الحقيقية "
+"للمرسِل."
 
 #: utils/formatting.cpp:1930
 #, kde-format
