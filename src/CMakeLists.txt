@@ -105,6 +105,8 @@ target_sources(KPim${KF_MAJOR_VERSION}Libkleo PRIVATE
     utils/gnupg-registry.h
     utils/gnupg.cpp
     utils/gnupg.h
+    utils/guihelpers.cpp
+    utils/guihelpers.h
     utils/hex.cpp
     utils/hex.h
     utils/keyhelpers.cpp
@@ -308,6 +310,7 @@ ecm_generate_headers(libkleo_CamelCase_utils_HEADERS
     FileSystemWatcher
     Formatting
     GnuPG
+    GuiHelpers
     Hex
     KeyHelpers
     KeyUsage
