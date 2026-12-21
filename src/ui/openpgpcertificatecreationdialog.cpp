@@ -18,6 +18,7 @@
 #include "utils/compliance.h"
 #include "utils/expiration.h"
 #include "utils/gnupg.h"
+#include "utils/guihelpers.h"
 #include "utils/keyparameters.h"
 #include "utils/keyusage.h"
 
@@ -291,7 +292,9 @@ public:
         connect(ui.expander, &AnimatedExpander::startExpanding, q, [this]() {
             const auto sh = q->sizeHint();
             const auto margins = q->layout()->contentsMargins();
-            q->resize(std::max(sh.width(), ui.expander->contentWidth() + margins.left() + margins.right()), sh.height() + ui.expander->contentHeight());
+            Kleo::resizeAndKeepVisible(
+                q,
+                QSize{std::max(sh.width(), ui.expander->contentWidth() + margins.left() + margins.right()), sh.height() + ui.expander->contentHeight()});
         });
     }
 
@@ -460,7 +463,7 @@ OpenPGPCertificateCreationDialog::OpenPGPCertificateCreationDialog(QWidget *pare
 {
     const auto sh = sizeHint();
     const auto margins = layout()->contentsMargins();
-    resize(std::max(sh.width(), d->ui.expander->contentWidth() + margins.left() + margins.right()), sh.height());
+    Kleo::resizeAndKeepVisible(this, QSize{std::max(sh.width(), d->ui.expander->contentWidth() + margins.left() + margins.right()), sh.height()});
 }
 
 OpenPGPCertificateCreationDialog::~OpenPGPCertificateCreationDialog() = default;
