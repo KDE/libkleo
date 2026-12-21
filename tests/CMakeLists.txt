@@ -14,6 +14,7 @@ endmacro()
 
 
 add_kleo_test(test_cryptoconfig.cpp)
+add_kleo_test(test_expandingdialog.cpp)
 add_kleo_test(test_keyselectiondialog.cpp)
 add_kleo_test(test_keygen.cpp test_keygen.h)
 add_kleo_test(test_keylister.cpp test_keylister.h)
