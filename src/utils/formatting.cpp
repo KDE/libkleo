@@ -953,7 +953,7 @@ QString Formatting::formatKeyLink(const Key &key)
     if (key.isNull()) {
         return QString();
     }
-    return QStringLiteral("<a href=\"key:%1\">%2</a>").arg(QLatin1StringView(key.primaryFingerprint()), Formatting::prettyName(key));
+    return QStringLiteral("<a href=\"key:%1\">%2</a>").arg(QLatin1StringView(key.primaryFingerprint()), Formatting::prettyNameOrEMail(key));
 }
 
 QString Formatting::formatForComboBox(const GpgME::Key &key)
