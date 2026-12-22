@@ -165,7 +165,8 @@ private Q_SLOTS:
             << days{0} //
             << ExpiryChecker::OtherKeyExpired
             << QStringLiteral(
-                   "<p>The OpenPGP key for</p><p align=center><b>alice@autocrypt.example</b> (Key ID 0xF231550C4F47E38E)</p><p>expired less than a day "
+                   "<p>The OpenPGP key for</p><p align=center><a "
+                   "href=\"key:EB85BB5FA33A75E15E944E63F231550C4F47E38E\">alice@autocrypt.example</a></p><p>expired less than a day "
                    "ago.</p>");
         QTest::newRow("openpgp - own; 1 day ago") //
             << testKey("alice@autocrypt.example", GpgME::OpenPGP) //
@@ -174,7 +175,8 @@ private Q_SLOTS:
             << days{1} //
             << ExpiryChecker::OwnKeyExpired
             << QStringLiteral(
-                   "<p>Your OpenPGP encryption key</p><p align=center><b>alice@autocrypt.example</b> (Key ID 0xF231550C4F47E38E)</p><p>expired yesterday.</p>");
+                   "<p>Your OpenPGP encryption key</p><p align=center><a "
+                   "href=\"key:EB85BB5FA33A75E15E944E63F231550C4F47E38E\">alice@autocrypt.example</a></p><p>expired yesterday.</p>");
         QTest::newRow("openpgp - own signing; 2 days ago") //
             << testKey("alice@autocrypt.example", GpgME::OpenPGP) //
             << ExpiryChecker::CheckFlags{ExpiryChecker::OwnSigningKey} //
@@ -182,7 +184,8 @@ private Q_SLOTS:
             << days{2} //
             << ExpiryChecker::OwnKeyExpired
             << QStringLiteral(
-                   "<p>Your OpenPGP signing key</p><p align=center><b>alice@autocrypt.example</b> (Key ID 0xF231550C4F47E38E)</p><p>expired 2 days "
+                   "<p>Your OpenPGP signing key</p><p align=center><a "
+                   "href=\"key:EB85BB5FA33A75E15E944E63F231550C4F47E38E\">alice@autocrypt.example</a></p><p>expired 2 days "
                    "ago.</p>");
 
         QTest::newRow("smime - other; 0 days ago") //
@@ -192,8 +195,8 @@ private Q_SLOTS:
             << days{0} //
             << ExpiryChecker::OtherKeyExpired
             << QStringLiteral(
-                   "<p>The S/MIME certificate for</p><p align=center><b>CN=unittest cert,EMAIL=test@example.com,O=KDAB,C=US</b> (serial "
-                   "number 00D345203A186385C9)</p><p>expired less than a day ago.</p>");
+                   "<p>The S/MIME certificate for</p><p align=center><a href=\"key:24D2FCA22EB3B80A1E3771D14CC658E3212B49DC\">unittest cert</a></p><p>expired "
+                   "less than a day ago.</p>");
         QTest::newRow("smime - own; 1 day ago") //
             << testKey("test@example.com", GpgME::CMS) //
             << ExpiryChecker::CheckFlags{ExpiryChecker::OwnEncryptionKey} //
@@ -201,8 +204,8 @@ private Q_SLOTS:
             << days{1} //
             << ExpiryChecker::OwnKeyExpired
             << QStringLiteral(
-                   "<p>Your S/MIME encryption certificate</p><p align=center><b>CN=unittest cert,EMAIL=test@example.com,O=KDAB,C=US</b> "
-                   "(serial number 00D345203A186385C9)</p><p>expired yesterday.</p>");
+                   "<p>Your S/MIME encryption certificate</p><p align=center><a href=\"key:24D2FCA22EB3B80A1E3771D14CC658E3212B49DC\">unittest "
+                   "cert</a></p><p>expired yesterday.</p>");
         QTest::newRow("smime - own signing; 2 days ago") //
             << testKey("test@example.com", GpgME::CMS) //
             << ExpiryChecker::CheckFlags{ExpiryChecker::OwnSigningKey} //
@@ -210,8 +213,8 @@ private Q_SLOTS:
             << days{2} //
             << ExpiryChecker::OwnKeyExpired
             << QStringLiteral(
-                   "<p>Your S/MIME signing certificate</p><p align=center><b>CN=unittest cert,EMAIL=test@example.com,O=KDAB,C=US</b> "
-                   "(serial number 00D345203A186385C9)</p><p>expired 2 days ago.</p>");
+                   "<p>Your S/MIME signing certificate</p><p align=center><a href=\"key:24D2FCA22EB3B80A1E3771D14CC658E3212B49DC\">unittest "
+                   "cert</a></p><p>expired 2 days ago.</p>");
     }
 
     void expired()
@@ -250,30 +253,32 @@ private Q_SLOTS:
         QTest::addColumn<QString>("msgOwnSigningKey");
 
         // use the day 5 days before the expiration date of the test keys/certificates as fake date
-        QTest::newRow("openpgp")
-            << testKey("alice@autocrypt.example", GpgME::OpenPGP) //
-            << QDateTime{{2021, 1, 16}, {}, QTimeZone::UTC} //
-            << days{5}
-            << QStringLiteral(
-                   "<p>The OpenPGP key for</p><p align=center><b>alice@autocrypt.example</b> (Key ID 0xF231550C4F47E38E)</p><p>expires in 5 days.</p>")
-            << QStringLiteral(
-                   "<p>Your OpenPGP encryption key</p><p align=center><b>alice@autocrypt.example</b> (Key ID 0xF231550C4F47E38E)</p><p>expires in 5 "
-                   "days.</p>")
-            << QStringLiteral(
-                   "<p>Your OpenPGP signing key</p><p align=center><b>alice@autocrypt.example</b> (Key ID 0xF231550C4F47E38E)</p><p>expires in 5 "
-                   "days.</p>");
+        QTest::newRow("openpgp") << testKey("alice@autocrypt.example", GpgME::OpenPGP) //
+                                 << QDateTime{{2021, 1, 16}, {}, QTimeZone::UTC} //
+                                 << days{5}
+                                 << QStringLiteral(
+                                        "<p>The OpenPGP key for</p><p align=center><a "
+                                        "href=\"key:EB85BB5FA33A75E15E944E63F231550C4F47E38E\">alice@autocrypt.example</a></p><p>expires in 5 days.</p>")
+                                 << QStringLiteral(
+                                        "<p>Your OpenPGP encryption key</p><p align=center><a "
+                                        "href=\"key:EB85BB5FA33A75E15E944E63F231550C4F47E38E\">alice@autocrypt.example</a></p><p>expires in 5 "
+                                        "days.</p>")
+                                 << QStringLiteral(
+                                        "<p>Your OpenPGP signing key</p><p align=center><a "
+                                        "href=\"key:EB85BB5FA33A75E15E944E63F231550C4F47E38E\">alice@autocrypt.example</a></p><p>expires in 5 "
+                                        "days.</p>");
         QTest::newRow("smime") << testKey("test@example.com", GpgME::CMS) //
                                << QDateTime{{2013, 3, 20}, {}, QTimeZone::UTC} //
                                << days{5}
                                << QStringLiteral(
-                                      "<p>The S/MIME certificate for</p><p align=center><b>CN=unittest cert,EMAIL=test@example.com,O=KDAB,C=US</b> (serial "
-                                      "number 00D345203A186385C9)</p><p>expires in 5 days.</p>")
+                                      "<p>The S/MIME certificate for</p><p align=center><a href=\"key:24D2FCA22EB3B80A1E3771D14CC658E3212B49DC\">unittest "
+                                      "cert</a></p><p>expires in 5 days.</p>")
                                << QStringLiteral(
-                                      "<p>Your S/MIME encryption certificate</p><p align=center><b>CN=unittest cert,EMAIL=test@example.com,O=KDAB,C=US</b> "
-                                      "(serial number 00D345203A186385C9)</p><p>expires in 5 days.</p>")
+                                      "<p>Your S/MIME encryption certificate</p><p align=center><a "
+                                      "href=\"key:24D2FCA22EB3B80A1E3771D14CC658E3212B49DC\">unittest cert</a></p><p>expires in 5 days.</p>")
                                << QStringLiteral(
-                                      "<p>Your S/MIME signing certificate</p><p align=center><b>CN=unittest cert,EMAIL=test@example.com,O=KDAB,C=US</b> "
-                                      "(serial number 00D345203A186385C9)</p><p>expires in 5 days.</p>");
+                                      "<p>Your S/MIME signing certificate</p><p align=center><a href=\"key:24D2FCA22EB3B80A1E3771D14CC658E3212B49DC\">unittest "
+                                      "cert</a></p><p>expires in 5 days.</p>");
     }
 
     void nearexpiry()
@@ -543,8 +548,8 @@ private Q_SLOTS:
             << 1 // expect 1 signal emission because of a 2-certificate chain with 1 cert near expiry
             << QByteArray{"501F4DE8BE231B05"} // first signal emission references the certificate
             << QStringLiteral(
-                   "<p>The S/MIME certificate for</p><p align=center><b>CN=AddTrust External CA Root,OU=AddTrust External TTP Network,O=AddTrust AB,C=SE</b> "
-                   "(serial number 51260A931CE27F9CC3A55F79E072AE82)</p><p>expires in 5 days.</p>");
+                   "<p>The S/MIME certificate for</p><p align=center><a href=\"key:3193786A48BDF2D4D20B8FC6501F4DE8BE231B05\">AddTrust External CA "
+                   "Root</a></p><p>expires in 5 days.</p>");
         QTest::newRow("certificate near expiry; issuer not checked") //
             << testKey("3193786A48BDF2D4D20B8FC6501F4DE8BE231B05", GpgME::CMS) //
             << ExpiryChecker::CheckFlags{ExpiryChecker::CertificationKey} //
@@ -558,8 +563,8 @@ private Q_SLOTS:
             << 1 // expect 1 signal emission because certificate is near expiry
             << QByteArray{"501F4DE8BE231B05"} // signal emission references the certificate
             << QStringLiteral(
-                   "<p>The S/MIME certificate for</p><p align=center><b>CN=AddTrust External CA Root,OU=AddTrust External TTP Network,O=AddTrust AB,C=SE</b> "
-                   "(serial number 51260A931CE27F9CC3A55F79E072AE82)</p><p>expires in 5 days.</p>");
+                   "<p>The S/MIME certificate for</p><p align=center><a href=\"key:3193786A48BDF2D4D20B8FC6501F4DE8BE231B05\">AddTrust External CA "
+                   "Root</a></p><p>expires in 5 days.</p>");
         QTest::newRow("certificate okay; issuer near expiry") //
             << testKey("9E99817D12280C9677674430492EDA1DCE2E4C63", GpgME::CMS) //
             << ExpiryChecker::CheckFlags{ExpiryChecker::CertificationKey | ExpiryChecker::CheckChain} //
@@ -573,9 +578,9 @@ private Q_SLOTS:
             << 1 // expect 1 signal emission because of a 2-certificate chain with 1 cert near expiry
             << QByteArray{"501F4DE8BE231B05"} // first signal emission references the isser certificate
             << QStringLiteral(
-                   "<p>The intermediate CA certificate</p><p align=center><b>CN=AddTrust External CA Root,OU=AddTrust External TTP Network,O=AddTrust "
-                   "AB,C=SE</b></p><p>for S/MIME certificate</p><p align=center><b>CN=UTN - DATACorp SGC,L=Salt Lake "
-                   "City,SP=UT,OU=http://www.usertrust.com,O=The USERTRUST Network,C=US</b> (serial number 46EAF096054CC5E3FA65EA6E9F42C664)</p><p>expires in "
+                   "<p>The intermediate CA certificate</p><p align=center><b><a href=\"key:3193786A48BDF2D4D20B8FC6501F4DE8BE231B05\">AddTrust External CA "
+                   "Root</a></b></p><p>for S/MIME certificate</p><p align=center><a href=\"key:9E99817D12280C9677674430492EDA1DCE2E4C63\">UTN - DATACorp "
+                   "SGC</a></p><p>expires in "
                    "5 days.</p>");
         QTest::newRow("certificate okay; issuer not checked") //
             << testKey("9E99817D12280C9677674430492EDA1DCE2E4C63", GpgME::CMS) //
@@ -603,8 +608,8 @@ private Q_SLOTS:
             << 2 // expect 2 signal emissions because both certificates in the 2-certificate chain are either expired or near expiry
             << QByteArray{"492EDA1DCE2E4C63"} // first signal emission references the certificate
             << QStringLiteral(
-                   "<p>The S/MIME certificate for</p><p align=center><b>CN=UTN - DATACorp SGC,L=Salt Lake City,SP=UT,OU=http://www.usertrust.com,O=The "
-                   "USERTRUST Network,C=US</b> (serial number 46EAF096054CC5E3FA65EA6E9F42C664)</p><p>expires in 5 days.</p>");
+                   "<p>The S/MIME certificate for</p><p align=center><a href=\"key:9E99817D12280C9677674430492EDA1DCE2E4C63\">UTN - DATACorp "
+                   "SGC</a></p><p>expires in 5 days.</p>");
         QTest::newRow("certificate near expiry; issuer not checked")
             << testKey("9E99817D12280C9677674430492EDA1DCE2E4C63", GpgME::CMS) //
             << ExpiryChecker::CheckFlags{ExpiryChecker::CertificationKey} //
@@ -618,8 +623,8 @@ private Q_SLOTS:
             << 1 // expect 1 signal emission because certificate is near expiry
             << QByteArray{"492EDA1DCE2E4C63"} // first signal emission references the certificate
             << QStringLiteral(
-                   "<p>The S/MIME certificate for</p><p align=center><b>CN=UTN - DATACorp SGC,L=Salt Lake City,SP=UT,OU=http://www.usertrust.com,O=The "
-                   "USERTRUST Network,C=US</b> (serial number 46EAF096054CC5E3FA65EA6E9F42C664)</p><p>expires in 5 days.</p>");
+                   "<p>The S/MIME certificate for</p><p align=center><a href=\"key:9E99817D12280C9677674430492EDA1DCE2E4C63\">UTN - DATACorp "
+                   "SGC</a></p><p>expires in 5 days.</p>");
     }
 
     void certificateChain()

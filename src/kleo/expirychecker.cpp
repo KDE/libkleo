@@ -77,9 +77,7 @@ QString formatOpenPGPMessage(ExpiryChecker::Expiration expiration, ExpiryChecker
     const GpgME::Key key = expiration.certificate;
     const bool isOwnKey = flags & ExpiryChecker::OwnKey;
     const bool isSigningKey = flags & ExpiryChecker::SigningKey;
-    const auto keyInfo = ki18nc("<b>User ID of key</b> (Key ID key ID of key in hex notation)", "<b>%1</b> (Key ID 0x%2)")
-                             .subs(QString::fromUtf8(key.userID(0).id()))
-                             .subs(QString::fromLatin1(key.keyID()));
+    const auto keyInfo = Formatting::formatKeyLink(key);
     if (expiration.status == ExpiryChecker::Expired) {
         qCDebug(LIBKLEO_LOG) << "Key" << key << "expired" << expiration.duration.count() << "days ago";
         if (expiration.duration.count() == 0) {
@@ -138,9 +136,7 @@ QString formatSMIMEMessage(const GpgME::Key &orig_key, ExpiryChecker::Expiration
     const bool isOwnKey = flags & ExpiryChecker::OwnKey;
     const bool isSigningKey = flags & ExpiryChecker::SigningKey;
     const auto userCert = orig_key.isNull() ? key : orig_key;
-    const auto userCertInfo = ki18nc("<b>User ID of certificate</b> (serial number serial no. of certificate)", "<b>%1</b> (serial number %2)")
-                                  .subs(Formatting::prettyDN(userCert.userID(0).id()))
-                                  .subs(QString::fromLatin1(userCert.issuerSerial()));
+    const auto userCertInfo = Formatting::formatKeyLink(userCert);
     if (expiration.status == ExpiryChecker::Expired) {
         qCDebug(LIBKLEO_LOG) << "Certificate" << key << "expired" << expiration.duration.count() << "days ago";
         if (ca) {
@@ -163,7 +159,7 @@ QString formatSMIMEMessage(const GpgME::Key &orig_key, ExpiryChecker::Expiration
                             "<p>for S/MIME certificate</p><p align=center>%1</p>"
                             "<p>expired less than a day ago.</p>");
                     }
-                    return msg.subs(userCertInfo).subs(Formatting::prettyDN(key.userID(0).id())).toString();
+                    return msg.subs(userCertInfo).subs(Formatting::formatKeyLink(key)).toString();
                 }
                 KLocalizedString msg;
                 if (isSigningKey) {
@@ -191,7 +187,7 @@ QString formatSMIMEMessage(const GpgME::Key &orig_key, ExpiryChecker::Expiration
                         "<p>for S/MIME certificate</p><p align=center>%2</p>"
                         "<p>expired %1 days ago.</p>");
                 }
-                return msg.subs(expiration.duration.count()).subs(userCertInfo).subs(Formatting::prettyDN(key.userID(0).id())).toString();
+                return msg.subs(expiration.duration.count()).subs(userCertInfo).subs(Formatting::formatKeyLink(key)).toString();
             } else {
                 if (expiration.duration.count() == 0) {
                     KLocalizedString msg;
@@ -211,7 +207,7 @@ QString formatSMIMEMessage(const GpgME::Key &orig_key, ExpiryChecker::Expiration
                             "<p>for S/MIME certificate</p><p align=center>%1</p>"
                             "<p>expired less than a day ago.</p>");
                     }
-                    return msg.subs(userCertInfo).subs(Formatting::prettyDN(key.userID(0).id())).toString();
+                    return msg.subs(userCertInfo).subs(Formatting::formatKeyLink(key)).toString();
                 }
                 KLocalizedString msg;
                 if (isSigningKey) {
@@ -239,7 +235,7 @@ QString formatSMIMEMessage(const GpgME::Key &orig_key, ExpiryChecker::Expiration
                         "<p>for S/MIME certificate</p><p align=center>%2</p>"
                         "<p>expired %1 days ago.</p>");
                 }
-                return msg.subs(expiration.duration.count()).subs(userCertInfo).subs(Formatting::prettyDN(key.userID(0).id())).toString();
+                return msg.subs(expiration.duration.count()).subs(userCertInfo).subs(Formatting::formatKeyLink(key)).toString();
             }
         } else {
             if (expiration.duration.count() == 0) {
@@ -288,7 +284,7 @@ QString formatSMIMEMessage(const GpgME::Key &orig_key, ExpiryChecker::Expiration
                         "<p>for S/MIME certificate</p><p align=center>%2</p>"
                         "<p>expires today.</p>");
                 }
-                return msg.subs(userCertInfo).subs(Formatting::prettyDN(key.userID(0).id())).toString();
+                return msg.subs(userCertInfo).subs(Formatting::formatKeyLink(key)).toString();
             }
             KLocalizedString msg;
             if (isSigningKey) {
@@ -316,7 +312,7 @@ QString formatSMIMEMessage(const GpgME::Key &orig_key, ExpiryChecker::Expiration
                     "<p>for S/MIME certificate</p><p align=center>%2</p>"
                     "<p>expires in %1 days.</p>");
             }
-            return msg.subs(expiration.duration.count()).subs(userCertInfo).subs(Formatting::prettyDN(key.userID(0).id())).toString();
+            return msg.subs(expiration.duration.count()).subs(userCertInfo).subs(Formatting::formatKeyLink(key)).toString();
         }
         if (expiration.duration.count() == 0) {
             KLocalizedString msg;
@@ -363,7 +359,7 @@ QString formatSMIMEMessage(const GpgME::Key &orig_key, ExpiryChecker::Expiration
                 "<p>for S/MIME certificate</p><p align=center>%2</p>"
                 "<p>expires in %1 days.</p>");
         }
-        return msg.subs(expiration.duration.count()).subs(userCertInfo).subs(Formatting::prettyDN(key.userID(0).id())).toString();
+        return msg.subs(expiration.duration.count()).subs(userCertInfo).subs(Formatting::formatKeyLink(key)).toString();
     }
     if (expiration.duration.count() == 0) {
         KLocalizedString msg;
