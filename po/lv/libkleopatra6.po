@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 01:03+0000\n"
-"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"PO-Revision-Date: 2026-12-20 10:32+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -3735,12 +3735,7 @@ msgid "You can search the certificate on a keyserver or import it from a file."
 msgstr "Varat meklēt sertifikātu atslēgu serverī vai to importēt no datnes."
 
 #: utils/formatting.cpp:1705 utils/formatting.cpp:1923
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and data match, but the signing certificate is not "
-#| "marked as trusted. Therefore the data cannot be trusted to originate from "
-#| "the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and data match, but the signing certificate is not "
@@ -3749,8 +3744,10 @@ msgid ""
 "there is no further assurance that this matches the signer's real identity."
 msgstr ""
 "Tehniski paraksts un dati atbilst, tomēr parakstīšanas sertifikāts nav "
-"atzīmēts kā uzticams. Līdz ar to nevar uzticēties, ka datu izcelsme ir "
-"norādītais avots."
+"atzīmēts kā uzticams. Tas iegūts no tīmekļa atslēgu direktorija (WKD), un "
+"tas liecina, ka sertifikāts pieder personai, kura pārvalda šo e-pasta "
+"adresi. Tomēr nav nekādu papildu garantiju, ka tas atbilst parakstītāja "
+"patiesajai identitātei."
 
 #: utils/formatting.cpp:1714 utils/formatting.cpp:1724
 #, kde-format
@@ -3922,24 +3919,18 @@ msgid "The signing certificate’s serial number and issuer are %1."
 msgstr "Parakstīšanas sertifikāta sērijas numurs un izdevējs ir %1."
 
 #: utils/formatting.cpp:1835
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the message originates from the stated "
-#| "source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "There is limited trust that the message originates from the stated source."
-msgstr "Nevar verificēt, vai vēstules izcelsme atbilst norādītajam avotam."
+msgstr ""
+"Uzticamība tam, ka vēstules izcelsme ir norādītais avots, ir ierobežota."
 
 #: utils/formatting.cpp:1836
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "It cannot be verified whether the data originates from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid "There is limited trust that the data originates from the stated source."
-msgstr "Nav iespējams verificēt, vai datu izcelsme ir norādītais avots."
+msgstr "Uzticamība tam, ka datu izcelsme ir norādītais avots, ir ierobežota."
 
 #: utils/formatting.cpp:1843
 #, kde-format
@@ -3994,12 +3985,7 @@ msgstr ""
 "nepieciešams datu verificēšanai."
 
 #: utils/formatting.cpp:1918
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Technically, signature and message match, but the signing certificate is "
-#| "not marked as trusted. Therefore the message cannot be trusted to "
-#| "originate from the stated source."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Technically, signature and message match, but the signing certificate is not "
@@ -4008,8 +3994,10 @@ msgid ""
 "there is no further assurance that this matches the sender's real identity."
 msgstr ""
 "Tehniski paraksts un vēstule atbilst, tomēr parakstīšanas sertifikāts nav "
-"atzīmēts kā uzticams. Līdz ar to nevar uzticēties, ka vēstules izcelsme ir "
-"norādītais avots."
+"atzīmēts kā uzticams. Tas iegūts no tīmekļa atslēgu direktorija (WKD), un "
+"tas liecina, ka sertifikāts pieder personai, kura pārvalda šo e-pasta "
+"adresi. Tomēr nav nekādu papildu garantiju, ka tas atbilst sūtītāja "
+"patiesajai identitātei."
 
 #: utils/formatting.cpp:1930
 #, kde-format
