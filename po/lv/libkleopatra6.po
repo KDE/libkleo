@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: libkleopatra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 01:03+0000\n"
-"PO-Revision-Date: 2026-12-20 10:32+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -131,7 +131,7 @@ msgstr "Pasta adrese"
 
 #: kleo/dnattributes.cpp:75
 msgid "Mobile phone number"
-msgstr "Mobīlais telefons"
+msgstr "Mobilais telefons"
 
 #: kleo/dnattributes.cpp:76
 msgid "Telephone number"
@@ -1250,7 +1250,7 @@ msgstr "Birkas"
 #: models/useridlistmodel.cpp:109
 #, kde-format
 msgid "Trust Signature For"
-msgstr "Uzticamības paraksts priekš"
+msgstr "Uzticamības paraksta domēns"
 
 #: ui/auditlogviewer.cpp:45
 #, kde-format
@@ -1504,7 +1504,7 @@ msgid ""
 "configuration dialog."
 msgstr ""
 "Klikšķiniet šo pogu, lai rediģētu pašreiz atlasītā direktoriju pakalpojuma "
-"iestatījumus. Izmaiņas stāsies spēkā tikai pēc konfigurācijas lodziņa "
+"iestatījumus. Izmaiņas stāsies spēkā tikai pēc konfigurācijas dialoglodziņa "
 "apstiprināšanas."
 
 #: ui/directoryserviceswidget.cpp:229
@@ -1527,7 +1527,7 @@ msgid ""
 "change will only take effect once you acknowledge the configuration dialog."
 msgstr ""
 "Klikšķiniet, lai noņemtu atlasīto direktoriju pakalpojumu. Izmaiņas stāsies "
-"spēkā tikai pēc konfigurācijas lodziņa apstiprināšanas."
+"spēkā tikai pēc konfigurācijas dialoglodziņa apstiprināšanas."
 
 #: ui/directoryserviceswidget.cpp:357 ui/directoryserviceswidget.cpp:374
 #, kde-format
@@ -1860,12 +1860,12 @@ msgstr "Rediģēt direktoriju pakalpojumu"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Open file dialog"
-msgstr "Atvērt datnes lodziņu"
+msgstr "Atvērt datnes dialoglodziņu"
 
 #: ui/filenamerequester.cpp:80
 #, kde-format
 msgid "Open file dialog"
-msgstr "Atvērt datnes lodziņu"
+msgstr "Atvērt datnes dialoglodziņu"
 
 #: ui/formtextinput.cpp:25
 #, kde-format
@@ -2542,7 +2542,7 @@ msgid ""
 msgstr ""
 "Neatlasīt atslēgu šim saņēmējam.<br/><br/>Saņēmējs saņems šifrētu e-pasta "
 "vēstuli, bet to varēs atšifrēt tikai ar citām atslēgām, kas ir atlasītas "
-"šajā lodziņā."
+"šajā dialoglodziņā."
 
 #: ui/newkeyapprovaldialog.cpp:754
 #, kde-format
@@ -4288,49 +4288,40 @@ msgstr "Pirmslaicīgas beigas ievades plūsmas heksadecimālā rakstzīmē"
 #~ msgstr "Apstiprināt identitāti „%1“ kā:"
 
 #, fuzzy
-#~| msgid "All Certificates"
 #~ msgid "All certificates"
 #~ msgstr "Visi sertifikāti"
 
 #, fuzzy
-#~| msgid "All Certificates"
 #~ msgid "Signature created with unavailable certificate: %1"
 #~ msgstr "Visi sertifikāti"
 
 #, fuzzy
-#~| msgid "unknown"
 #~ msgid "Unknown"
 #~ msgstr "nezināma"
 
 #, fuzzy
-#~| msgid "User ID"
 #~ msgctxt "@title:column"
 #~ msgid "User IDs"
 #~ msgstr "Lietotāja ID"
 
 #, fuzzy
-#~| msgid "Trusted Certificates"
 #~ msgid "Fully Trusted Certificates"
 #~ msgstr "Uzticamie sertifikāti"
 
 #, fuzzy
-#~| msgid "Trusted Certificates"
 #~ msgid "Not Certified Certificates"
 #~ msgstr "Uzticamie sertifikāti"
 
 #, fuzzy
-#~| msgid "Trusted Certificates"
 #~ msgid "Not Validated Certificates"
 #~ msgstr "Uzticamie sertifikāti"
 
 #, fuzzy
-#~| msgid "User ID"
 #~ msgctxt "@title:column"
 #~ msgid "User-IDs"
 #~ msgstr "Lietotāja ID"
 
 #, fuzzy
-#~| msgid "User ID"
 #~ msgid "User-ID"
 #~ msgstr "Lietotāja ID"
 
@@ -4338,7 +4329,6 @@ msgstr "Pirmslaicīgas beigas ievades plūsmas heksadecimālā rakstzīmē"
 #~ msgstr "GpgConf kļūda"
 
 #, fuzzy
-#~| msgid "Certificate Manager Error"
 #~ msgid "Certificate Manager and Unified Crypto GUI"
 #~ msgstr "Sertifikātu pārvaldnieka kļūda"
 
@@ -4370,7 +4360,6 @@ msgstr "Pirmslaicīgas beigas ievades plūsmas heksadecimālā rakstzīmē"
 #~ msgstr "Šifrēšanas kļūda"
 
 #, fuzzy
-#~| msgid "All Certificates"
 #~ msgctxt ""
 #~ "%1 is a placeholder for the name of a compliance mode. E.g. NATO "
 #~ "RESTRICTED compliant or VS-NfD compliant"
@@ -4378,7 +4367,6 @@ msgstr "Pirmslaicīgas beigas ievades plūsmas heksadecimālā rakstzīmē"
 #~ msgstr "Visi sertifikāti"
 
 #, fuzzy
-#~| msgid "All Certificates"
 #~ msgctxt ""
 #~ "%1 is a placeholder for the name of a compliance mode. E.g. NATO "
 #~ "RESTRICTED compliant or VS-NfD compliant"
@@ -4389,13 +4377,11 @@ msgstr "Pirmslaicīgas beigas ievades plūsmas heksadecimālā rakstzīmē"
 #~ msgstr "nekad"
 
 #, fuzzy
-#~| msgid "ftp"
 #~ msgctxt "@action:button accessible name for 'Move to top'"
 #~ msgid "top"
 #~ msgstr "ftp"
 
 #, fuzzy
-#~| msgid "Move to bottom"
 #~ msgctxt "@action:button accessible name for 'Move to bottom'"
 #~ msgid "bottom"
 #~ msgstr "Pārvietot uz apakšējo"
@@ -4448,7 +4434,6 @@ msgstr "Pirmslaicīgas beigas ievades plūsmas heksadecimālā rakstzīmē"
 #~ msgstr "Direktoija pakalpojumu konfigurācija"
 
 #, fuzzy
-#~| msgid "OpenPGP Key Selection"
 #~ msgid "OpenPGP Keyserver:"
 #~ msgstr "OpenPGP atslēgas izvēle"
 
@@ -4475,7 +4460,6 @@ msgstr "Pirmslaicīgas beigas ievades plūsmas heksadecimālā rakstzīmē"
 #~ msgstr "Rādīt lietotājvārdu un paroli"
 
 #, fuzzy
-#~| msgid "Configure GnuPG Backend"
 #~ msgctxt "@title:window"
 #~ msgid "Configure GnuPG Backend"
 #~ msgstr "Konfigurēt GnuPG aizmuguri"
@@ -4487,24 +4471,20 @@ msgstr "Pirmslaicīgas beigas ievades plūsmas heksadecimālā rakstzīmē"
 #~ msgstr "Lietot atlsēgu serveri no"
 
 #, fuzzy
-#~| msgid "Configure Keyservers"
 #~ msgctxt "@title:window"
 #~ msgid "Configure Keyservers"
 #~ msgstr "Konfigurēt atslēgas serverus"
 
 #, fuzzy
-#~| msgid "X.509"
 #~ msgctxt "X.509/CMS encryption standard"
 #~ msgid "X.509"
 #~ msgstr "X.509"
 
 #, fuzzy
-#~| msgid "Recipient:"
 #~ msgid "Ignore recipient"
 #~ msgstr "Saņēmējs:"
 
 #, fuzzy
-#~| msgid "All Certificates"
 #~ msgid "VS-NfD-compliant Certificates"
 #~ msgstr "Visi sertifikāti"
 
@@ -4520,9 +4500,6 @@ msgstr "Pirmslaicīgas beigas ievades plūsmas heksadecimālā rakstzīmē"
 #~ msgstr "Shēma"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select the access protocol (scheme) that the directory service is "
-#~| "available through."
 #~ msgid ""
 #~ "Select the access scheme (scheme) that the directory service is available "
 #~ "through."
@@ -4545,27 +4522,22 @@ msgstr "Pirmslaicīgas beigas ievades plūsmas heksadecimālā rakstzīmē"
 #~ "sertifikātus."
 
 #, fuzzy
-#~| msgid "None (no debugging at all)"
 #~ msgid "0 - None (no debugging at all)"
 #~ msgstr "Nav (nekādas atkļūdošanas)"
 
 #, fuzzy
-#~| msgid "Basic (some basic debug messages)"
 #~ msgid "1 - Basic (some basic debug messages)"
 #~ msgstr "Pamata (daži pamata atkļūdošanas paziņojumi)"
 
 #, fuzzy
-#~| msgid "Advanced (more verbose debug messages)"
 #~ msgid "2 - Advanced (more verbose debug messages)"
 #~ msgstr "Paplašināta (vairāk atkļūdošanas paziņojumu)"
 
 #, fuzzy
-#~| msgid "Expert (even more detailed messages)"
 #~ msgid "3 - Expert (even more detailed messages)"
 #~ msgstr "Eksperta (vēl detalizētāki paziņojumi)"
 
 #, fuzzy
-#~| msgid "Guru (all of the debug messages you can get)"
 #~ msgid "4 - Guru (all of the debug messages you can get)"
 #~ msgstr "Guru (visi pieejamie atkļūdošanas paziņojumi)"
 
